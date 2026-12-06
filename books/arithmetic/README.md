@@ -6,7 +6,7 @@
 
 This book will help you understand numbers, calculate with them and use them sensibly in everyday life. It will not ask you to memorise steps without knowing why they work.
 
-We will use simple explanations, small examples, short activities and carefully labelled mathematical figures. Number lines, place-value charts, arrays, area models and other diagrams will be placed beside the ideas they explain. You will also be asked to draw and interpret diagrams, make predictions, find mistakes and check your own answers.
+We will use simple explanations, real situations, short activities and carefully labelled mathematical figures. Number lines, place-value charts, arrays, area models and other diagrams will be tied to examples such as coins, pencils, eggs, school supplies and gardens. You will also be asked to draw and interpret diagrams, make predictions, find mistakes and check your own answers.
 
 ## How the book is organised
 
@@ -58,24 +58,27 @@ This chapter brings together number notation, place value, zero, reading large n
 
 ### Chapter 2 — Addition and subtraction
 
-This chapter teaches the two operations together. It covers combining, taking away, finding a difference, regrouping, missing numbers, mental methods, unit conversions, estimating sums and differences, and checking one operation with the other. Four figures show part-whole relationships, number-line movement, addition regrouping and subtraction exchange.
+This chapter teaches the two operations together. It covers combining, taking away, finding a difference, regrouping, missing numbers, mental methods, unit conversions, estimating sums and differences, and checking one operation with the other. Seven figures show coins and spending, pencils as parts and a whole, number-line movement, addition regrouping with notebook stock, and base-ten exchanges for two subtraction examples.
 
 ### Chapter 3 — Multiplication and division
 
-This chapter teaches equal groups, arrays, multiplication properties, mental and written multiplication, division as sharing and grouping, remainders, division by zero, place-value division, estimation and checking with inverse operations. Four figures show arrays, an area model, the two meanings of division and place-value division.
+This chapter teaches equal groups, arrays, multiplication properties, mental and written multiplication, division as sharing and grouping, remainders, division by zero, place-value division, estimation and checking with inverse operations. Four figures show an egg-tray array, a school-garden area model, biscuit sharing and packing, and place-value division.
 
 ## The way we teach
 
 Lessons should be short, clear and active. A normal section introduces one idea, shows a small example, then asks the reader to try something. Answers to these in-lesson activities are hidden in expandable sections.
 
-The full chapter exercise collection comes after the teaching. Questions are grouped by topic, and each topic has three stages—Basic, Intermediate and Challenge—so readers can practise one idea at a time and build confidence before attempting harder reasoning. There is no fixed question count: every question should add useful practice, and visual skills should be practised through drawing and interpreting diagrams. Hints, the answer key and full solutions are kept in separate sections.
+The full chapter exercise collection comes after the teaching. Questions are grouped by topic, and each topic has three stages—Core practice, Independent practice and Challenges. Core practice checks understanding, Independent practice builds fluency and method choice, and Challenges develop reasoning, explanation and creation. There is no fixed question count: every question should add useful practice, and visual skills should be practised through drawing and interpreting diagrams. Hints, the answer key and full solutions are kept in separate sections.
+
+The interactive activities are written as self-contained HTML files in [docs/activities](../../docs/activities/). The repository includes a GitHub Pages deployment workflow. To publish the live activity site, set **Settings → Pages → Source → GitHub Actions** once; until the deployment succeeds, the HTML files can be downloaded and opened in a browser.
 
 See [our teaching style](../../TEACHING-STYLE.md) for the standard used across all books.
 
 ## Status
 
 - The book is in progress.
-- Chapters 1, 2 and 3 are working drafts with author self-checks and embedded mathematical figures (three in Chapter 1, four in Chapter 2 and four in Chapter 3). Each now includes diagram-based practice.
+- Chapters 1, 2 and 3 are working drafts with author self-checks, embedded mathematical figures (three in Chapter 1, seven in Chapter 2 and four in Chapter 3), and diagram-based practice.
+- Interactive HTML activities have been added for all three chapters. The live website is not yet verified as deployed.
 - The chapters have author self-checks, not independent specialist review or learner testing.
 - The remaining subjects and chapters are not yet written.
 
