@@ -77,6 +77,10 @@ A simple part-whole picture is:
 \end{array}
 \]
 
+![Part-whole diagram showing 14 pencils split into 8 and 6](../figures/ch02-part-whole.svg)
+
+*Figure 1. Addition joins the parts; subtraction finds a missing part.*
+
 Subtraction can find a missing part. If the whole is 14 and one part is 8, the missing part is 6.
 
 A number line shows the same idea as a distance:
@@ -86,6 +90,10 @@ A number line shows the same idea as a distance:
 \]
 
 There are 6 steps from 8 to 14, so the difference is 6.
+
+![Number line showing a move six steps forward from 8 to 14 and six steps back](../figures/ch02-numberline-add-subtract.svg)
+
+*Figure 2. Addition and subtraction can describe opposite journeys along the same number line.*
 
 ### Try it now
 
@@ -295,6 +303,10 @@ Think of the exchange like this:
 
 You are not creating extra value. You are writing the same amount in a different way.
 
+![Step-by-step regrouping in 438 plus 276](../figures/ch02-addition-regrouping.svg)
+
+*Figure 3. Fourteen ones become one ten and four ones; eleven tens become one hundred and one ten.*
+
 ### Small activity
 
 Calculate 268 + 157. Before checking the answer, estimate it: is it near 300, 400 or 500?
@@ -385,6 +397,10 @@ Then exchange one ten for ten ones:
 \]
 
 The total is still 502. Only the way it is grouped has changed.
+
+![Place-value exchanges used to calculate 502 minus 278](../figures/ch02-subtraction-exchange.svg)
+
+*Figure 4. Exchange one hundred for ten tens, then one ten for ten ones.*
 
 Now subtract:
 
@@ -747,6 +763,12 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **60.** Make your own short everyday problem that uses both addition and subtraction. Solve it and check the answer.
 
+**61.** Draw a number line to show 13 + 5. Use the same line to show how 18 − 5 returns to 13. Label the direction of each move.
+
+**62.** Draw a part-whole diagram for 36, split into 20 and 16. Use it to write one addition fact and two subtraction facts.
+
+**63.** Show 604 − 278 in a place-value chart. Record each exchange before subtracting, then find the answer.
+
 ---
 
 # Hints
@@ -811,6 +833,9 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 58. Add the three prices exactly.
 59. Change 5 metres into centimetres before subtracting.
 60. Write what you start with, what changes, and what remains.
+61. Start at 13 and move five spaces to the right. Then start at 18 and move five spaces to the left.
+62. Put 36 in the whole box and 20 and 16 in the two part boxes. The whole equals the sum of the parts.
+63. Exchange one hundred for ten tens, then one ten for ten ones. Keep track of the value; do not change the total.
 
 ---
 
@@ -876,6 +901,9 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 58. 2,009 currency units.
 59. 265 cm.
 60. Answers vary; the addition and subtraction should reverse each other when checked.
+61. 13 + 5 = 18; 18 − 5 = 13.
+62. 20 + 16 = 36; 36 − 20 = 16; 36 − 16 = 20.
+63. 604 becomes 5 hundreds, 10 tens and 4 ones after exchanging one hundred. Exchange one ten to get 5 hundreds, 9 tens and 14 ones. Subtract: 14 − 8 = 6, 9 − 7 = 2 and 5 − 2 = 3. The answer is 326.
 
 ---
 
@@ -1000,6 +1028,12 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 **59.** 5 metres = 500 centimetres. 2 metres 35 centimetres = 235 centimetres. Subtract: 500 − 235 = 265 centimetres.
 
 **60.** Answers vary. Example: A person has 30 rupees, receives 20 more and then spends 15. The amount left is 30 + 20 − 15 = 35 rupees. Check: 35 + 15 = 50, which is the amount after receiving the 20.
+
+**61.** Start at 13 on a number line. Move five spaces to the right: 14, 15, 16, 17, 18. So 13 + 5 = 18. Now start at 18 and move five spaces to the left: 17, 16, 15, 14, 13. So 18 − 5 = 13. The second journey reverses the first.
+
+**62.** Put 36 in the whole box and 20 and 16 in the two part boxes. The addition fact is 20 + 16 = 36. The subtraction facts are 36 − 20 = 16 and 36 − 16 = 20. The diagram shows that addition joins the parts and subtraction finds one missing part.
+
+**63.** Start with 6 hundreds, 0 tens and 4 ones. Exchange one hundred for ten tens: 5 hundreds, 10 tens and 4 ones. Exchange one ten for ten ones: 5 hundreds, 9 tens and 14 ones. Now subtract 2 hundreds, 7 tens and 8 ones. The result is 3 hundreds, 2 tens and 6 ones: 326.
 
 
 ---
