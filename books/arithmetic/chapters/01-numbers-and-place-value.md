@@ -393,15 +393,15 @@ Try every question before looking at the hints or answers.
 
 **36.** A whole number rounds to 3,200 to the nearest hundred. What is the largest possible whole number?
 
-## C. Estimation and checking
+## C. Rounding, estimation and number sense
 
 **37.** Round 48,731 to the nearest thousand.
 
 **38.** Round 48,731 to the nearest hundred.
 
-**39.** Which whole numbers round to 250 to the nearest ten? Give the smallest and largest.
+**39.** Which whole numbers round to 2,500 to the nearest hundred? Give the smallest and largest.
 
-**40.** Which whole numbers round to 3,200 to the nearest hundred? Give the smallest and largest.
+**40.** Which whole numbers round to 32,000 to the nearest thousand? Give the smallest and largest.
 
 **41.** A journey is 19,460 metres long. Round this distance to the nearest hundred metres and to the nearest thousand metres.
 
@@ -485,8 +485,8 @@ Try every question before looking at the hints or answers.
 36. Find the upper halfway point between 3,200 and 3,300.
 37. Look at the hundreds digit.
 38. Look at the tens digit.
-39. Find the halfway points around 250.
-40. Find the halfway points around 3,200.
+39. Find the halfway points around 2,500.
+40. Find the halfway points around 32,000.
 41. Round once to hundreds and once to thousands.
 42. The halfway point between 19,000 and 20,000 is 19,500.
 
@@ -551,8 +551,8 @@ Try every question before looking at the hints or answers.
 36. 3,249.
 37. 49,000.
 38. 48,700.
-39. 245 through 254.
-40. 3,150 through 3,249.
+39. 2,450 through 2,549.
+40. 31,500 through 32,499.
 41. 19,500 m and 19,000 m.
 42. No. 19,460 is below the halfway point 19,500, so it rounds down to 19,000.
 
@@ -655,9 +655,9 @@ Try every question before looking at the hints or answers.
 
 **38.** To round 48,731 to the nearest hundred, look at the tens digit. It is 3, so keep the hundreds digit: \(48,731\approx48,700\).
 
-**39.** The halfway points around 250 are 245 and 255. Under the round-half-up rule, 245 rounds to 250, while 255 rounds to 260. So the whole numbers are 245 through 254.
+**39.** The halfway points around 2,500 are 2,450 and 2,550. Under the round-half-up rule, 2,450 rounds to 2,500, while 2,550 rounds to 2,600. So the whole numbers are 2,450 through 2,549.
 
-**40.** The halfway points around 3,200 are 3,150 and 3,250. The first rounds up to 3,200, but 3,250 rounds up to 3,300. So the whole numbers are 3,150 through 3,249.
+**40.** The halfway points around 32,000 are 31,500 and 32,500. The first rounds up to 32,000, but 32,500 rounds up to 33,000. So the whole numbers are 31,500 through 32,499.
 
 **41.** To the nearest hundred, 19,460 m becomes 19,500 m. To the nearest thousand, it becomes 19,000 m because the hundreds digit is 4.
 
