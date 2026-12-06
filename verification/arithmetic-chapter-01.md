@@ -12,8 +12,10 @@
 - Reworked the Challenge-level rounding items to test midpoint reasoning, the round-half-up convention and error analysis rather than relying only on routine rounding calculations.
 - Checked the new rounding intervals, including 245–254 for 250 to the nearest ten and 31,500–32,499 for 32,000 to the nearest thousand.
 - Checked the individual-number estimation examples and removed estimates of sums and differences from this chapter so those are taught after the operations in Chapter 2.
-- Grouped the 60 exercise questions by topic, with Basic, Intermediate and Challenge levels inside each topic.
-- Checked that all questions, hints, answer-key entries and full solutions were reordered together and remain matched.
+- Added three labelled SVG figures: a place-value chart for 4,582, a visual comparison of 56,090 and 56,900, and a number line for the 1,250 midpoint case. Checked their mathematical labels, alternative text, captions and Markdown references.
+- Added three diagram-based questions asking learners to construct a place-value chart, mark a midpoint on a number line and represent a rounding interval.
+- Grouped the 63 exercise questions by topic, with Basic, Intermediate and Challenge levels inside each topic. The three additional questions practise drawing and interpreting diagrams.
+- Checked that all 63 questions, 63 hints, 63 answer-key entries and 63 full solutions are present and remain matched.
 - Checked the expandable lesson activities for matching prompts and answers.
 
 ## Limitations
