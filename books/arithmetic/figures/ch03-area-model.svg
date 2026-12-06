@@ -1,19 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="t d">
-<title id="t">Area model for 23 times 14</title><desc id="d">A rectangle with side lengths 23 and 14 is split into widths 20 and 3 and heights 10 and 4. The four areas are 200, 30, 80 and 12, which add to 322.</desc>
-<rect width="1000" height="500" rx="22" fill="#f8fafc"/>
-<text x="500" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">23 × 14 as a rectangle split into easier parts</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="t d">
+<title id="t">Find the area of a 23 metre by 14 metre school garden</title><desc id="d">A school garden is 23 metres by 14 metres. Split its length into 20 metres and 3 metres, and its width into 10 metres and 4 metres. The four smaller garden areas are 200, 30, 80 and 12 square metres, for a total of 322 square metres.</desc>
+<rect width="1200" height="650" rx="24" fill="#f8fafc"/>
+<text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#172554">A school garden is 23 m long and 14 m wide</text>
+<text x="600" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#475569">Split the garden into smaller rectangles whose areas are easier to calculate</text>
 <g font-family="Arial,sans-serif" text-anchor="middle">
-<text x="500" y="90" font-size="24" font-weight="700" fill="#334155">23 = 20 + 3</text>
-<text x="180" y="165" font-size="24" font-weight="700" fill="#334155">14</text>
-<rect x="280" y="130" width="430" height="170" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
-<rect x="710" y="130" width="65" height="170" fill="#fce7f3" stroke="#be185d" stroke-width="3"/>
-<rect x="280" y="300" width="430" height="68" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
-<rect x="710" y="300" width="65" height="68" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
-<text x="495" y="220" font-size="33" font-weight="700" fill="#1e3a8a">20 × 10 = 200</text>
-<text x="743" y="220" font-size="23" font-weight="700" fill="#9d174d">3 × 10</text><text x="743" y="250" font-size="22" fill="#9d174d">= 30</text>
-<text x="495" y="343" font-size="27" font-weight="700" fill="#166534">20 × 4 = 80</text>
-<text x="743" y="331" font-size="20" font-weight="700" fill="#92400e">3 × 4</text><text x="743" y="357" font-size="20" fill="#92400e">= 12</text>
-<text x="495" y="405" font-size="22" fill="#334155">14 = 10 + 4</text>
-<text x="500" y="452" font-size="27" font-weight="700" fill="#166534">200 + 30 + 80 + 12 = 322</text>
-<text x="500" y="485" font-size="24" font-weight="700" fill="#172554">23 × 14 = 322</text>
-</g></svg>
+<text x="330" y="138" font-size="22" font-weight="700" fill="#334155">23 m = 20 m + 3 m</text>
+<text x="85" y="325" font-size="21" font-weight="700" fill="#334155" transform="rotate(-90 85 325)">14 m = 10 m + 4 m</text>
+<rect x="150" y="165" width="430" height="250" fill="#bbf7d0" stroke="#166534" stroke-width="3"/>
+<rect x="150" y="165" width="365" height="179" fill="#86efac" stroke="#166534" stroke-width="2"/>
+<rect x="515" y="165" width="65" height="179" fill="#d9f99d" stroke="#166534" stroke-width="2"/>
+<rect x="150" y="344" width="365" height="71" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<rect x="515" y="344" width="65" height="71" fill="#fed7aa" stroke="#92400e" stroke-width="2"/>
+<text x="332" y="245" font-size="28" font-weight="700" fill="#14532d">Main planting bed</text>
+<text x="332" y="282" font-size="22" fill="#14532d">20 m × 10 m</text>
+<text x="548" y="242" font-size="18" font-weight="700" fill="#365314">3 m</text>
+<text x="330" y="390" font-size="19" font-weight="700" fill="#92400e">4 m strip</text>
+<text x="548" y="386" font-size="16" font-weight="700" fill="#92400e">4 m</text>
+<text x="332" y="455" font-size="20" fill="#334155">The drawing is a labelled model, not an exact scale drawing.</text>
+</g>
+<g font-family="Arial,sans-serif">
+<text x="650" y="145" font-size="23" font-weight="700" fill="#334155">Calculate each section</text>
+<rect x="650" y="165" width="490" height="54" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/><text x="675" y="199" font-size="22" font-weight="700" fill="#1d4ed8">20 m × 10 m</text><text x="1085" y="199" font-size="22" font-weight="700" text-anchor="end" fill="#1d4ed8">200 m²</text><rect x="650" y="232" width="490" height="54" rx="12" fill="#fce7f3" stroke="#9d174d" stroke-width="1.6"/><text x="675" y="266" font-size="22" font-weight="700" fill="#9d174d">3 m × 10 m</text><text x="1085" y="266" font-size="22" font-weight="700" text-anchor="end" fill="#9d174d">30 m²</text><rect x="650" y="299" width="490" height="54" rx="12" fill="#dcfce7" stroke="#166534" stroke-width="1.6"/><text x="675" y="333" font-size="22" font-weight="700" fill="#166534">20 m × 4 m</text><text x="1085" y="333" font-size="22" font-weight="700" text-anchor="end" fill="#166534">80 m²</text><rect x="650" y="366" width="490" height="54" rx="12" fill="#fef3c7" stroke="#92400e" stroke-width="1.6"/><text x="675" y="400" font-size="22" font-weight="700" fill="#92400e">3 m × 4 m</text><text x="1085" y="400" font-size="22" font-weight="700" text-anchor="end" fill="#92400e">12 m²</text>
+</g>
+<rect x="650" y="445" width="490" height="100" rx="18" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
+<text x="895" y="484" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#166534">200 + 30 + 80 + 12</text>
+<text x="895" y="523" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#14532d">Total area = 322 m²</text>
+</svg>
