@@ -83,7 +83,7 @@ A simple part-whole picture is:
 
 ![Part-whole diagram showing 14 pencils split into 8 and 6](../figures/ch02-part-whole.svg)
 
-*Figure 1. Addition joins the parts; subtraction finds a missing part.*
+*Figure 2. A stationery shop combines eight pencils from one box and six from another.*
 
 Subtraction can find a missing part. If the whole is 14 and one part is 8, the missing part is 6.
 
@@ -97,7 +97,7 @@ There are 6 steps from 8 to 14, so the difference is 6.
 
 ![Number line showing a move six steps forward from 8 to 14 and six steps back](../figures/ch02-numberline-add-subtract.svg)
 
-*Figure 2. Addition and subtraction can describe opposite journeys along the same number line.*
+*Figure 3. If a person has eight rupees and receives six more, the balance moves from ₹8 to ₹14; spending six reverses the move.*
 
 ### Try it now
 
@@ -321,7 +321,7 @@ You are not creating extra value. You are writing the same amount in a different
 
 ![Step-by-step regrouping in 438 plus 276](../figures/ch02-addition-regrouping.svg)
 
-*Figure 3. Fourteen ones become one ten and four ones; eleven tens become one hundred and one ten.*
+*Figure 5. A school store combines 438 notebooks and 276 notebooks. Ten loose notebooks form a bundle of ten; ten bundles form a hundred.*
 
 ### Small activity
 
@@ -342,7 +342,7 @@ Before using columns, think about the objects you have and what you need to remo
 
 ![Base-ten blocks show how to exchange while calculating 532 minus 178](../figures/ch02-subtraction-532-178.svg)
 
-*Figure 4. First exchange one hundred for ten tens. Then exchange one ten for ten ones. The blocks show the same total in a different grouping.*
+*Figure 6. A school sends 178 exercise books from a stock of 532. The base-ten blocks show each exchange without changing the total.*
 
 Subtraction works with the same place values. Sometimes we need to **exchange** one larger unit for ten smaller units.
 
@@ -424,7 +424,7 @@ The total is still 502. Only the way it is grouped has changed.
 
 ![Place-value exchanges used to calculate 502 minus 278](../figures/ch02-subtraction-exchange.svg)
 
-*Figure 4. Exchange one hundred for ten tens, then one ten for ten ones.*
+*Figure 7. When there are no tens to begin with, one hundred can be exchanged for ten tens, then one ten for ten ones.*
 
 Now subtract:
 
@@ -663,7 +663,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **10.** Does 20 − 7 give the same answer as 7 − 20? Give both answers and explain what the negative sign means in the second answer.
 
-### Level 3 — Challenges
+### Level 3 — Challengess
 
 **11.** A learner says that 14 − 6 and 6 − 14 must be equal because addition can be done in any order. Is the learner correct? Explain.
 
@@ -699,7 +699,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **24.** Explain why the 4 in 45 must be placed in the tens column when adding 45 to 302.
 
-### Level 3 — Challenges
+### Level 3 — Challengess
 
 **25.** Calculate 205,019 + 34,982.
 
@@ -733,7 +733,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **37.** Calculate 4,000 − 2,675, then check your answer by addition.
 
-### Level 3 — Challenges
+### Level 3 — Challengess
 
 **38.** A learner says 20,000 − 8,750 = 12,250. Check the calculation and explain the mistake.
 
@@ -765,7 +765,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **49.** Estimate 6,203 − 2,088 by rounding to the nearest hundred. Then calculate the exact difference.
 
-### Level 3 — Challenges
+### Level 3 — Challengess
 
 **50.** Check 243 + 156 = 399 using subtraction.
 
@@ -791,7 +791,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **58.** Three items cost 498, 503 and 1,008 currency units. Find the exact total.
 
-### Level 3 — Challenges
+### Level 3 — Challengess
 
 **59.** A rope is 5 metres long. A piece of 2 metres 35 centimetres is cut off. How much rope remains? Give the answer in centimetres.
 
