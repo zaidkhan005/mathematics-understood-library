@@ -1,22 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" role="img" aria-labelledby="t d">
-<title id="t">A three-by-four array and a four-by-three array both contain twelve dots</title><desc id="d">The left array has three rows of four dots. The right array has four rows of three dots. Both contain twelve dots.</desc>
-<rect width="1100" height="390" rx="22" fill="#f8fafc"/>
-<text x="550" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">One array, two ways to count</text>
-<g fill="#2563eb">
-<circle cx="160" cy="120" r="15"/><circle cx="220" cy="120" r="15"/><circle cx="280" cy="120" r="15"/><circle cx="340" cy="120" r="15"/>
-<circle cx="160" cy="180" r="15"/><circle cx="220" cy="180" r="15"/><circle cx="280" cy="180" r="15"/><circle cx="340" cy="180" r="15"/>
-<circle cx="160" cy="240" r="15"/><circle cx="220" cy="240" r="15"/><circle cx="280" cy="240" r="15"/><circle cx="340" cy="240" r="15"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" role="img" aria-labelledby="t d">
+<title id="t">Eggs arranged in rows in two egg trays</title><desc id="d">The same twelve eggs can be seen as three rows of four eggs or four rows of three eggs. Turning the tray changes the row and column counts, but not the total number of eggs.</desc>
+<rect width="1100" height="400" rx="22" fill="#f8fafc"/>
+<text x="550" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">A baker arranges 12 eggs in a tray</text>
+<text x="260" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#475569">3 rows with 4 eggs in each row</text>
+<text x="825" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#475569">4 rows with 3 eggs in each row</text>
+<rect x="70" y="105" width="380" height="210" rx="26" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/>
+<rect x="640" y="105" width="370" height="250" rx="26" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/>
+<g>
+<ellipse cx="145" cy="155" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="138" cy="147" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="227" cy="155" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="220" cy="147" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="309" cy="155" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="302" cy="147" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="391" cy="155" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="384" cy="147" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="145" cy="220" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="138" cy="212" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="227" cy="220" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="220" cy="212" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="309" cy="220" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="302" cy="212" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="391" cy="220" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="384" cy="212" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="145" cy="285" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="138" cy="277" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="227" cy="285" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="220" cy="277" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="309" cy="285" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="302" cy="277" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="391" cy="285" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="384" cy="277" rx="5" ry="8" fill="#ffffff" opacity=".9"/>
+<ellipse cx="730" cy="145" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="723" cy="137" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="820" cy="145" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="813" cy="137" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="910" cy="145" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="903" cy="137" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="730" cy="207" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="723" cy="199" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="820" cy="207" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="813" cy="199" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="910" cy="207" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="903" cy="199" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="730" cy="269" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="723" cy="261" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="820" cy="269" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="813" cy="261" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="910" cy="269" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="903" cy="261" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="730" cy="331" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="723" cy="323" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="820" cy="331" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="813" cy="323" rx="5" ry="8" fill="#ffffff" opacity=".9"/><ellipse cx="910" cy="331" rx="22" ry="27" fill="#fffdf6" stroke="#94a3b8" stroke-width="2.3"/><ellipse cx="903" cy="323" rx="5" ry="8" fill="#ffffff" opacity=".9"/>
 </g>
 <g font-family="Arial,sans-serif" text-anchor="middle">
-<text x="250" y="305" font-size="25" font-weight="700" fill="#1e40af">3 rows × 4 columns</text>
-<text x="250" y="341" font-size="23" fill="#334155">3 × 4 = 12</text>
-<text x="550" y="191" font-size="48" font-weight="700" fill="#64748b">=</text>
-<g transform="translate(680 80)" fill="#0f766e">
-<circle cx="80" cy="45" r="15"/><circle cx="145" cy="45" r="15"/><circle cx="210" cy="45" r="15"/>
-<circle cx="80" cy="105" r="15"/><circle cx="145" cy="105" r="15"/><circle cx="210" cy="105" r="15"/>
-<circle cx="80" cy="165" r="15"/><circle cx="145" cy="165" r="15"/><circle cx="210" cy="165" r="15"/>
-<circle cx="80" cy="225" r="15"/><circle cx="145" cy="225" r="15"/><circle cx="210" cy="225" r="15"/>
+<text x="260" y="350" font-size="26" font-weight="700" fill="#1e40af">3 × 4 = 12 eggs</text>
+<text x="825" y="385" font-size="26" font-weight="700" fill="#0f766e">4 × 3 = 12 eggs</text>
+<text x="550" y="225" font-size="46" font-weight="700" fill="#64748b">↔</text>
 </g>
-<text x="825" y="305" font-size="25" font-weight="700" fill="#0f766e">4 rows × 3 columns</text>
-<text x="825" y="341" font-size="23" fill="#334155">4 × 3 = 12</text>
-</g></svg>
+</svg>
