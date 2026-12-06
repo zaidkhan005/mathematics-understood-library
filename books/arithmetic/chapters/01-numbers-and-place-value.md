@@ -364,139 +364,100 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **8.** Write 12,345,678 using Indian grouping.
 
-**9.** In 7,306, what is the value of 3?
-
-**10.** Write 4,020 as thousands, hundreds, tens and ones.
-
-**11.** Write “six thousand and thirty-two” as a numeral.
-
-**12.** How many digits are in 1,000,000?
+**9.** Write “six thousand and thirty-two” as a numeral.
 
 ### Level 2 — Independent practice
 
-**13.** Which is greater: 80,099 or 80,900?
+**10.** Which is greater: 80,099 or 80,900?
 
-**14.** Put these in ascending order: 405, 450, 4,005, 540.
+**11.** Put these in ascending order: 405, 450, 4,005, 540.
 
-**15.** In 905,040, which place is occupied by the digit 5?
-
-**16.** A box has 8 pencils and another has 5 pencils. What number tells you how many pencils there are altogether? What unit or object is being counted?
+**12.** A box has 8 pencils and another has 5 pencils. What number tells you how many pencils there are altogether? What unit or object is being counted?
 
 ### Level 3 — Challenges
 
-**17.** Write 2,04,06,015 in words using the Indian system.
+**13.** Write 2,04,06,015 in words using the Indian system.
 
-**18.** Which is larger: 9,999 or 10,000? Explain without adding them.
+**14.** Which is larger: 9,999 or 10,000? Explain without adding them.
 
 ## Topic 2 — Rounding whole numbers and rounding intervals
 
 ### Level 1 — Core practice
 
-**19.** Round 347 to the nearest ten.
+**15.** Round 347 to the nearest ten.
 
-**20.** Which is closer to 342: 340 or 350? Find the distance from 342 to each number and explain your choice.
+**16.** Which is closer to 342: 340 or 350? Find the distance from 342 to each number and explain your choice.
 
-**21.** Round 6,842 to the nearest hundred.
+**17.** Round 6,842 to the nearest hundred.
 
-**22.** Round 6,872 to the nearest hundred.
+**18.** Round 6,872 to the nearest hundred.
 
-**23.** Round 995 to the nearest ten.
+**19.** Round 995 to the nearest ten.
 
-**24.** Round 10,049 to the nearest hundred.
+**20.** Round 10,049 to the nearest hundred.
 
-**25.** Round 15,499 to the nearest thousand.
+**21.** Round 1,237,456 to the nearest hundred-thousand.
 
-**26.** Round 1,237,456 to the nearest hundred-thousand.
-
-**27.** Round 75,000 to the nearest ten-thousand.
-
-**28.** Round 48,731 to the nearest thousand.
-
-**29.** Round 48,731 to the nearest hundred.
-
-**30.** Round 2,345 to the nearest ten.
+**22.** Round 75,000 to the nearest ten-thousand.
 
 ### Level 2 — Independent practice
 
-**31.** Round 9,950 to the nearest hundred.
+**23.** Round 9,950 to the nearest hundred.
 
-**32.** Round 10,050 to the nearest hundred.
+**24.** Round 10,050 to the nearest hundred.
 
-**33.** Round 15,500 to the nearest thousand.
+**25.** Round 999,499 to the nearest thousand.
 
-**34.** Round 999,499 to the nearest thousand.
+**26.** Round 999,500 to the nearest thousand.
 
-**35.** Round 999,500 to the nearest thousand.
+**27.** Round 1,250 to the nearest hundred.
 
-**36.** Round 5,555,555 to the nearest million.
+**28.** Which whole numbers round to 2,500 to the nearest hundred? Give the smallest and largest.
 
-**37.** Round 1,250 to the nearest hundred.
-
-**38.** A whole number rounds to 250 to the nearest ten. What is the smallest possible whole number?
-
-**39.** A whole number rounds to 3,200 to the nearest hundred. What is the largest possible whole number?
-
-**40.** Which whole numbers round to 2,500 to the nearest hundred? Give the smallest and largest.
-
-**41.** Which whole numbers round to 32,000 to the nearest thousand? Give the smallest and largest.
-
-**42.** 3,450 is exactly halfway between two hundreds. Explain why it is halfway, then use round half up to decide the rounded value.
-
-**43.** Compare 50,050 rounded to the nearest hundred and to the nearest thousand. Why are the two answers different?
+**29.** Compare 50,050 rounded to the nearest hundred and to the nearest thousand. Why are the two answers different?
 
 ### Level 3 — Challenges
 
-**44.** A learner says 19,460 rounds to 20,000 to the nearest thousand because 460 is close to 500. Is the learner correct? Explain.
+**30.** A learner says 19,460 rounds to 20,000 to the nearest thousand because 460 is close to 500. Is the learner correct? Explain.
 
-**45.** Give one situation where an exact answer is necessary.
+**31.** Create your own rounding question. State the number, the place to round to and the answer.
 
-**46.** Create your own rounding question. State the number, the place to round to and the answer.
+**32.** A learner rounds 2,499 to 3,000 to the nearest thousand because it is close to 2,500. What is wrong with this reasoning? Give the correct rounded value and the halfway point.
 
-**47.** A learner rounds 2,499 to 3,000 to the nearest thousand because it is close to 2,500. What is wrong with this reasoning? Give the correct rounded value and the halfway point.
-
-**48.** Two learners round 2,500 to the nearest thousand. One says 2,000; the other says 3,000. Explain why this is a halfway case and which answer follows round half up.
-
-**49.** Explain why 50,500 is exactly halfway between two thousands, then use round half up to round it.
-
-**50.** What is the smallest whole number that rounds to 50,000 to the nearest thousand?
-
-**51.** What is the largest whole number that rounds to 50,000 to the nearest thousand?
-
-**52.** Give two different whole numbers that both round to 1,200 to the nearest hundred.
+**33.** Two learners round 2,500 to the nearest thousand. One says 2,000; the other says 3,000. Explain why this is a halfway case and which answer follows round half up.
 
 ## Topic 3 — Estimation, measurement and precision in everyday life
 
 ### Level 1 — Core practice
 
-**53.** A journey is 19,460 metres long. Round this distance to the nearest hundred metres and to the nearest thousand metres.
+**34.** A journey is 19,460 metres long. Round this distance to the nearest hundred metres and to the nearest thousand metres.
 
-**54.** A water tank contains 1,250 litres. Write the number 1,250 in expanded form and explain what litres tells you.
+**35.** A water tank contains 1,250 litres. Write the number 1,250 in expanded form and explain what litres tells you.
 
-**55.** A journey is 12,049 metres. What is this distance to the nearest kilometre?
+**36.** A journey is 12,049 metres. What is this distance to the nearest kilometre?
 
 ### Level 2 — Independent practice
 
-**56.** A person says that 4,900 is exactly 5,000 because it rounds to 5,000 to the nearest thousand. Is that correct? Explain.
+**37.** A person says that 4,900 is exactly 5,000 because it rounds to 5,000 to the nearest thousand. Is that correct? Explain.
 
-**57.** A city population is only roughly estimated as 1,250,000. Why might writing it as an exact count be misleading?
+**38.** A city population is only roughly estimated as 1,250,000. Why might writing it as an exact count be misleading?
 
-**58.** Why is it useful to say “rounded to the nearest thousand” instead of only saying “rounded”?
+**39.** Why is it useful to say “rounded to the nearest thousand” instead of only saying “rounded”?
 
-**59.** Give one situation where an estimate is more useful than an exact answer.
+**40.** Give one situation where an estimate is more useful than an exact answer.
 
 ### Level 3 — Challenges
 
-**60.** A person says that 7,980 is exactly 8,000. Are they correct? Explain.
+**41.** Draw a place-value chart for 5,042. Show each digit and the value it contributes to the number.
 
-**61.** Draw a place-value chart for 5,042. Show each digit and the value it contributes to the number.
+**42.** Draw a number line from 1,200 to 1,300. Mark 1,250 and explain why it is exactly halfway between the two endpoints.
 
-**62.** Draw a number line from 1,200 to 1,300. Mark 1,250 and explain why it is exactly halfway between the two endpoints.
-
-**63.** Use a number line or interval sketch to show every whole number that rounds to 250 to the nearest ten under round half up. Explain why one endpoint is included and the other is not.
+**43.** Use a number line or interval sketch to show every whole number that rounds to 250 to the nearest ten under round half up. Explain why one endpoint is included and the other is not.
 
 ---
 
 # Hints
+
 
 1. Think about a value and the symbols used to show it.
 2. Find the hundreds, tens and thousands places from the right.
@@ -506,65 +467,46 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 6. Compare their values, not the number of written digits.
 7. Keep the same digits, but change the comma positions.
 8. Group the digits in threes from the right, then in pairs.
-9. The 3 is in the hundreds place.
-10. Show each non-zero place and keep the empty places.
-11. Write the thousands group and the last three digits.
-12. Count the zeros after the 1.
-13. Compare from the left.
-14. Start with the numbers that have fewer digits.
-15. Separate the number into groups of three.
-16. Add the two counts.
-17. Separate the crore, lakh, thousand and last-three-digit groups.
-18. Compare their digit counts.
-19. Look at the ones digit.
-20. Find how many units 342 is above 340 and how many units it is below 350.
-21. Look at the tens digit.
-22. Look at the tens digit.
-23. The ones digit is exactly halfway.
-24. Look at the tens digit.
+9. Write the thousands group and the last three digits.
+10. Compare from the left.
+11. Start with the numbers that have fewer digits.
+12. Add the two counts.
+13. Separate the crore, lakh, thousand and last-three-digit groups.
+14. Compare their digit counts.
+15. Look at the ones digit.
+16. Find how many units 342 is above 340 and how many units it is below 350.
+17. Look at the tens digit.
+18. Look at the tens digit.
+19. The ones digit is exactly halfway.
+20. Look at the tens digit.
+21. Look at the ten-thousands digit.
+22. 75,000 lies halfway between two ten-thousands.
+23. Round up from 9 hundreds.
+24. This is a halfway case.
 25. Look at the hundreds digit.
-26. Look at the ten-thousands digit.
-27. 75,000 lies halfway between two ten-thousands.
-28. Look at the hundreds digit.
-29. Look at the tens digit.
-30. Look at the ones digit.
-31. Round up from 9 hundreds.
-32. This is a halfway case.
-33. This is a halfway case.
-34. Look at the hundreds digit.
-35. This is a halfway case that causes a carry.
-36. Look at the hundred-thousands digit.
-37. Look at the tens digit.
-38. Find the lower halfway point between 240 and 250.
-39. Find the upper halfway point between 3,200 and 3,300.
-40. Find the halfway points around 2,500.
-41. Find the halfway points around 32,000.
-42. Find the distance from 3,450 to each neighbouring hundred.
-43. Find the nearest hundred and the nearest thousand separately.
-44. The halfway point between 19,000 and 20,000 is 19,500.
-45. Think of paying a bill or recording an exact count.
-46. Choose any number and a rounding place.
-47. Find the halfway point between 2,000 and 3,000. Is 2,499 below or above it?
-48. Compare the distances from 2,500 to 2,000 and 3,000.
-49. Find the two thousands that surround 50,500 and compare the distances.
-50. Find the halfway point below 50,000.
-51. Find the whole number just before the halfway point above 50,000.
-52. The interval begins at the halfway point below 1,200; the upper halfway point is not included.
-53. Round once to hundreds and once to thousands.
-54. Separate the thousands, hundreds, tens and ones.
-55. One kilometre is 1,000 metres.
-56. A rounded number is an estimate, not an exact replacement for the original number.
-57. Think about what the source actually knows.
-58. The rounding place tells the reader how much detail has been kept.
-59. Think of a quick budget or time estimate.
-60. Compare the exact value with the rounded value.
-61. Put the digits 5, 0, 4 and 2 in the thousands, hundreds, tens and ones columns. Then write the value contributed by each digit.
-62. Place 1,200 at the left, 1,300 at the right and 1,250 exactly in the middle. Label both distances as 50.
-63. Mark 245 and 255 as the halfway boundaries. Under round half up, 245 rounds to 250 but 255 rounds to 260.
+26. This is a halfway case that causes a carry.
+27. Look at the tens digit.
+28. Find the halfway points around 2,500.
+29. Find the nearest hundred and the nearest thousand separately.
+30. The halfway point between 19,000 and 20,000 is 19,500.
+31. Choose any number and a rounding place.
+32. Find the halfway point between 2,000 and 3,000. Is 2,499 below or above it?
+33. Compare the distances from 2,500 to 2,000 and 3,000.
+34. Round once to hundreds and once to thousands.
+35. Separate the thousands, hundreds, tens and ones.
+36. One kilometre is 1,000 metres.
+37. A rounded number is an estimate, not an exact replacement for the original number.
+38. Think about what the source actually knows.
+39. The rounding place tells the reader how much detail has been kept.
+40. Think of a quick budget or time estimate.
+41. Put the digits 5, 0, 4 and 2 in the thousands, hundreds, tens and ones columns. Then write the value contributed by each digit.
+42. Place 1,200 at the left, 1,300 at the right and 1,250 exactly in the middle. Label both distances as 50.
+43. Mark 245 and 255 as the halfway boundaries. Under round half up, 245 rounds to 250 but 255 rounds to 260.
 
 ---
 
 # Answer Key
+
 
 1. A number is the value; the way we write it is a numeral. Example: the number five can be written as 5 or V.
 2. 6,000.
@@ -574,65 +516,46 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 6. Yes, as ordinary numbers; leading zeros do not change the value.
 7. 12,345,678.
 8. 1,23,45,678.
-9. 300.
-10. 4,000 + 0 + 20 + 0.
-11. 6,032.
-12. Seven digits.
-13. 80,900.
-14. 405, 450, 540, 4,005.
-15. Thousands place.
-16. 13 pencils.
-17. Two crore, four lakh, six thousand, fifteen.
-18. 10,000; it has five digits while 9,999 has four.
-19. 350.
-20. 340 is closer. It is 2 away from 342, while 350 is 8 away.
-21. 6,800.
-22. 6,900.
-23. 1,000.
-24. 10,000.
-25. 15,000.
-26. 1,200,000.
-27. 80,000.
-28. 49,000.
-29. 48,700.
-30. 2,350.
-31. 10,000.
-32. 10,100.
-33. 16,000.
-34. 999,000.
-35. 1,000,000.
-36. 6,000,000.
-37. 1,300.
-38. 245.
-39. 3,249.
-40. 2,450 through 2,549.
-41. 31,500 through 32,499.
-42. 3,500. It is 50 away from both 3,400 and 3,500, so round half up chooses 3,500.
-43. Nearest hundred: 50,100. Nearest thousand: 50,000. The two rounding places have different halfway points.
-44. No. 19,460 is below the halfway point 19,500, so it rounds down to 19,000.
-45. Paying the exact bill or recording an exact inventory count.
-46. Answers vary; check that the answer follows the stated rounding rule.
-47. 2,000. The halfway point is 2,500, and 2,499 is below it.
-48. 3,000. The number is exactly halfway between 2,000 and 3,000; round half up chooses the higher value.
-49. 51,000. It is 500 away from both 50,000 and 51,000, so round half up chooses 51,000.
-50. 49,500.
-51. 50,499.
-52. For example, 1,150 and 1,249.
-53. 19,500 m and 19,000 m.
-54. 1,000 + 200 + 50; litres is the unit of volume.
-55. 12 kilometres.
-56. No. It is close to 5,000, but it is still exactly 4,900. Rounding does not change the original number.
-57. The source is uncertain, so the exact-looking count may suggest more certainty than the information supports.
-58. The rounding place tells us how precise the estimate is. “Nearest thousand” means the answer has been rounded in steps of 1,000; “nearest ten” keeps more detail.
-59. Estimating the cost of a shopping basket before reaching the checkout.
-60. No. 7,980 is close to 8,000, but it is not exactly equal to 8,000.
-61. The chart shows 5,000 + 0 + 40 + 2 = 5,042. The zero marks an empty hundreds place.
-62. 1,250 is 50 greater than 1,200 and 50 less than 1,300. It is the midpoint.
-63. The whole numbers are 245 through 254. The lower endpoint is included because 245 rounds up to 250. The upper endpoint is excluded because 255 rounds up to 260.
+9. 6,032.
+10. 80,900.
+11. 405, 450, 540, 4,005.
+12. 13 pencils.
+13. Two crore, four lakh, six thousand, fifteen.
+14. 10,000; it has five digits while 9,999 has four.
+15. 350.
+16. 340 is closer. It is 2 away from 342, while 350 is 8 away.
+17. 6,800.
+18. 6,900.
+19. 1,000.
+20. 10,000.
+21. 1,200,000.
+22. 80,000.
+23. 10,000.
+24. 10,100.
+25. 999,000.
+26. 1,000,000.
+27. 1,300.
+28. 2,450 through 2,549.
+29. Nearest hundred: 50,100. Nearest thousand: 50,000. The two rounding places have different halfway points.
+30. No. 19,460 is below the halfway point 19,500, so it rounds down to 19,000.
+31. Answers vary; check that the answer follows the stated rounding rule.
+32. 2,000. The halfway point is 2,500, and 2,499 is below it.
+33. 3,000. The number is exactly halfway between 2,000 and 3,000; round half up chooses the higher value.
+34. 19,500 m and 19,000 m.
+35. 1,000 + 200 + 50; litres is the unit of volume.
+36. 12 kilometres.
+37. No. It is close to 5,000, but it is still exactly 4,900. Rounding does not change the original number.
+38. The source is uncertain, so the exact-looking count may suggest more certainty than the information supports.
+39. The rounding place tells us how precise the estimate is. “Nearest thousand” means the answer has been rounded in steps of 1,000; “nearest ten” keeps more detail.
+40. Estimating the cost of a shopping basket before reaching the checkout.
+41. The chart shows 5,000 + 0 + 40 + 2 = 5,042. The zero marks an empty hundreds place.
+42. 1,250 is 50 greater than 1,200 and 50 less than 1,300. It is the midpoint.
+43. The whole numbers are 245 through 254. The lower endpoint is included because 245 rounds up to 250. The upper endpoint is excluded because 255 rounds up to 260.
 
 ---
 
 # Full Solutions
+
 
 **1.** A number is the value. A numeral is how we write it. For example, five is the number and 5 is one numeral for it.
 
@@ -650,118 +573,78 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **8.** Indian grouping gives 1,23,45,678.
 
-**9.** The 3 is in the hundreds place: 3 × 100 = 300.
+**9.** Six thousand and thirty-two is 6,032.
 
-**10.** \(4,020=4,000+0+20+0\).
+**10.** Both start with 80. At the hundreds place, 80,900 has 9 and 80,099 has 0. So 80,900 is greater.
 
-**11.** Six thousand and thirty-two is 6,032.
+**11.** The order is 405, 450, 540, 4,005. The first three have three digits; 4,005 has four.
 
-**12.** There are seven digits: 1 followed by six zeros.
+**12.** \(8+5=13\). There are 13 pencils.
 
-**13.** Both start with 80. At the hundreds place, 80,900 has 9 and 80,099 has 0. So 80,900 is greater.
+**13.** 2,04,06,015 is two crore, four lakh, six thousand, fifteen.
 
-**14.** The order is 405, 450, 540, 4,005. The first three have three digits; 4,005 has four.
+**14.** 10,000 is greater because it has five digits; 9,999 has four.
 
-**15.** In 905,040, the groups are 905 | 040. The 5 is in the thousands place.
+**15.** The ones digit is 7, so increase the tens digit: 347 rounds to 350.
 
-**16.** \(8+5=13\). There are 13 pencils.
+**16.** The distance from 342 to 340 is 2. The distance from 342 to 350 is 8. Since 2 is smaller than 8, 340 is closer. This gives a reason for rounding down rather than relying only on a digit rule.
 
-**17.** 2,04,06,015 is two crore, four lakh, six thousand, fifteen.
+**17.** The tens digit is 4, so 6,842 rounds down to 6,800.
 
-**18.** 10,000 is greater because it has five digits; 9,999 has four.
+**18.** The tens digit is 7, so 6,872 rounds up to 6,900.
 
-**19.** The ones digit is 7, so increase the tens digit: 347 rounds to 350.
+**19.** To the nearest ten, 995 is halfway between 990 and 1,000. Round up to 1,000.
 
-**20.** The distance from 342 to 340 is 2. The distance from 342 to 350 is 8. Since 2 is smaller than 8, 340 is closer. This gives a reason for rounding down rather than relying only on a digit rule.
+**20.** The tens digit is 4, so 10,049 rounds to 10,000.
 
-**21.** The tens digit is 4, so 6,842 rounds down to 6,800.
+**21.** The ten-thousands digit is 3, so 1,237,456 rounds to 1,200,000.
 
-**22.** The tens digit is 7, so 6,872 rounds up to 6,900.
+**22.** 75,000 is halfway between 70,000 and 80,000. Using round half up, 75,000 rounds to 80,000.
 
-**23.** To the nearest ten, 995 is halfway between 990 and 1,000. Round up to 1,000.
+**23.** To the nearest hundred, 9,950 is halfway between 9,900 and 10,000. Round up to 10,000.
 
-**24.** The tens digit is 4, so 10,049 rounds to 10,000.
+**24.** The tens digit is 5, so 10,050 rounds up to 10,100.
 
-**25.** The hundreds digit is 4, so 15,499 rounds to 15,000.
+**25.** The hundreds digit is 4, so 999,499 rounds to 999,000.
 
-**26.** The ten-thousands digit is 3, so 1,237,456 rounds to 1,200,000.
+**26.** The hundreds digit is 5, so 999,500 rounds up to 1,000,000.
 
-**27.** 75,000 is halfway between 70,000 and 80,000. Using round half up, 75,000 rounds to 80,000.
+**27.** 1,250 is halfway between 1,200 and 1,300. Round up to 1,300.
 
-**28.** To round 48,731 to the nearest thousand, look at the hundreds digit. It is 7, so increase the thousands part: \(48,731\approx49,000\).
+**28.** The halfway points around 2,500 are 2,450 and 2,550. Under the round-half-up rule, 2,450 rounds to 2,500, while 2,550 rounds to 2,600. So the whole numbers are 2,450 through 2,549.
 
-**29.** To round 48,731 to the nearest hundred, look at the tens digit. It is 3, so keep the hundreds digit: \(48,731\approx48,700\).
+**29.** To the nearest hundred, 50,050 is halfway between 50,000 and 50,100, so round half up gives 50,100. To the nearest thousand, it is closer to 50,000 than to 51,000, so it rounds to 50,000. The rounding place changes which multiples we compare.
 
-**30.** The ones digit is 5, so round up: 2,345 becomes 2,350.
+**30.** No. The halfway point is 19,500. Since 19,460 is below it, the number rounds down to 19,000.
 
-**31.** To the nearest hundred, 9,950 is halfway between 9,900 and 10,000. Round up to 10,000.
+**31.** Answers vary. Example: round 684 to the nearest hundred. The tens digit is 8, so the answer is 700.
 
-**32.** The tens digit is 5, so 10,050 rounds up to 10,100.
+**32.** The halfway point between 2,000 and 3,000 is 2,500. Since 2,499 is below 2,500, it is closer to 2,000. The learner has treated “close to the halfway point” as if it were the halfway point. The correct answer is 2,000.
 
-**33.** The hundreds digit is 5, so 15,500 rounds up to 16,000.
+**33.** The distances are equal: 2,500 − 2,000 = 500 and 3,000 − 2,500 = 500. This is a tie. Round half up chooses the higher value, so 2,500 rounds to 3,000.
 
-**34.** The hundreds digit is 4, so 999,499 rounds to 999,000.
+**34.** To the nearest hundred, 19,460 m becomes 19,500 m. To the nearest thousand, it becomes 19,000 m because the hundreds digit is 4.
 
-**35.** The hundreds digit is 5, so 999,500 rounds up to 1,000,000.
+**35.** \(1,250=1,000+200+50\). Litres tells us the amount is a volume.
 
-**36.** The hundred-thousands digit is 5, so 5,555,555 rounds up to 6,000,000.
+**36.** 12,049 metres is 12.049 kilometres, which rounds to 12 kilometres.
 
-**37.** 1,250 is halfway between 1,200 and 1,300. Round up to 1,300.
+**37.** Rounding 4,900 to the nearest thousand gives 5,000, but the original number remains 4,900. A rounded value is an estimate, not an exact equality.
 
-**38.** 245 is the smallest whole number that rounds to 250 to the nearest ten.
+**38.** A rough estimate cannot support an exact count. “About 1.25 million” is more honest if the source is uncertain.
 
-**39.** 3,249 is the largest whole number that rounds to 3,200 to the nearest hundred. 3,250 would round up to 3,300.
+**39.** The rounding place tells the reader how much detail remains. For example, 20,000 rounded to the nearest thousand is less precise than 19,500 rounded to the nearest hundred.
 
-**40.** The halfway points around 2,500 are 2,450 and 2,550. Under the round-half-up rule, 2,450 rounds to 2,500, while 2,550 rounds to 2,600. So the whole numbers are 2,450 through 2,549.
+**40.** Example: estimating a shopping total helps you check whether you have enough money before paying.
 
-**41.** The halfway points around 32,000 are 31,500 and 32,500. The first rounds up to 32,000, but 32,500 rounds up to 33,000. So the whole numbers are 31,500 through 32,499.
+**41.** The place-value chart has 5 in the thousands column, 0 in the hundreds column, 4 in the tens column and 2 in the ones column. Their values are 5,000, 0, 40 and 2. Adding them gives 5,042.
 
-**42.** 3,450 is 50 more than 3,400 and 50 less than 3,500. It is exactly halfway between the two hundreds. Under round half up, choose the higher value: 3,500.
+**42.** A number line from 1,200 to 1,300 has a midpoint at 1,250. The distance from 1,200 to 1,250 is 50, and the distance from 1,250 to 1,300 is also 50. Therefore 1,250 is exactly halfway.
 
-**43.** To the nearest hundred, 50,050 is halfway between 50,000 and 50,100, so round half up gives 50,100. To the nearest thousand, it is closer to 50,000 than to 51,000, so it rounds to 50,000. The rounding place changes which multiples we compare.
-
-**44.** No. The halfway point is 19,500. Since 19,460 is below it, the number rounds down to 19,000.
-
-**45.** Example: a shop must calculate the exact amount due on a bill, not merely an estimate.
-
-**46.** Answers vary. Example: round 684 to the nearest hundred. The tens digit is 8, so the answer is 700.
-
-**47.** The halfway point between 2,000 and 3,000 is 2,500. Since 2,499 is below 2,500, it is closer to 2,000. The learner has treated “close to the halfway point” as if it were the halfway point. The correct answer is 2,000.
-
-**48.** The distances are equal: 2,500 − 2,000 = 500 and 3,000 − 2,500 = 500. This is a tie. Round half up chooses the higher value, so 2,500 rounds to 3,000.
-
-**49.** 50,500 is 500 more than 50,000 and 500 less than 51,000. It is exactly halfway between them. Round half up chooses the higher value, 51,000.
-
-**50.** The halfway point below 50,000 is 49,500. Under the round-half-up rule, 49,500 rounds up to 50,000. It is the smallest whole number that does so.
-
-**51.** The halfway point above 50,000 is 50,500. That number rounds up to 51,000, so the largest whole number that still rounds to 50,000 is 50,499.
-
-**52.** To round to 1,200 to the nearest hundred, a whole number can range from 1,150 through 1,249. Examples include 1,150 and 1,249.
-
-**53.** To the nearest hundred, 19,460 m becomes 19,500 m. To the nearest thousand, it becomes 19,000 m because the hundreds digit is 4.
-
-**54.** \(1,250=1,000+200+50\). Litres tells us the amount is a volume.
-
-**55.** 12,049 metres is 12.049 kilometres, which rounds to 12 kilometres.
-
-**56.** Rounding 4,900 to the nearest thousand gives 5,000, but the original number remains 4,900. A rounded value is an estimate, not an exact equality.
-
-**57.** A rough estimate cannot support an exact count. “About 1.25 million” is more honest if the source is uncertain.
-
-**58.** The rounding place tells the reader how much detail remains. For example, 20,000 rounded to the nearest thousand is less precise than 19,500 rounded to the nearest hundred.
-
-**59.** Example: estimating a shopping total helps you check whether you have enough money before paying.
-
-**60.** No. 7,980 is 20 less than 8,000. It may be rounded to 8,000 at a suitable place, but it is not exactly 8,000.
-
-**61.** The place-value chart has 5 in the thousands column, 0 in the hundreds column, 4 in the tens column and 2 in the ones column. Their values are 5,000, 0, 40 and 2. Adding them gives 5,042.
-
-**62.** A number line from 1,200 to 1,300 has a midpoint at 1,250. The distance from 1,200 to 1,250 is 50, and the distance from 1,250 to 1,300 is also 50. Therefore 1,250 is exactly halfway.
-
-**63.** The numbers that round to 250 are 245, 246, ..., 254. The number 245 is included because round half up sends it to 250. The number 255 is not included because it is halfway between 250 and 260 and rounds up to 260. Thus the interval of whole numbers is 245 through 254.
-
+**43.** The numbers that round to 250 are 245, 246, ..., 254. The number 245 is included because round half up sends it to 250. The number 255 is not included because it is halfway between 250 and 260 and rounds up to 260. Thus the interval of whole numbers is 245 through 254.
 
 ---
+
 
 ## You are ready to move on when…
 
