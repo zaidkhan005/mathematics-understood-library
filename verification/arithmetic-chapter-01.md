@@ -15,8 +15,8 @@
 - Added three labelled SVG figures: a place-value chart for 4,582, a visual comparison of 56,090 and 56,900, and a number line for the 1,250 midpoint case. Checked their mathematical labels, alternative text, captions and Markdown references.
 - Added three diagram-based questions asking learners to construct a place-value chart, mark a midpoint on a number line and represent a rounding interval.
 - Grounded the place-value chart and number comparison in a library book-count context, and the midpoint number line in a shop-bill example.
-- Grouped the 63 exercise questions by topic, with Core practice, Independent practice and Challenges inside each topic. The question count is not a target; each item should add practice, reasoning or a new representation.
-- Checked that all 63 questions, 63 hints, 63 answer-key entries and 63 full solutions are present and remain matched.
+- Removed repeated routine place-value and rounding exercises while retaining coverage of each idea. The revised problem set has 43 questions across the three topics, grouped into Core practice, Independent practice and Challenges.
+- Checked that all 43 questions, 43 hints, 43 answer-key entries and 43 full solutions are present, sequentially numbered and matched after removing the repetitive items.
 - Added a standalone Chapter 1 HTML activity with a prediction question about place value and an interactive rounding choice, each with immediate feedback and a no-script explanation.
 - Checked the activity file for unique target IDs, matching labels and controls, one script block, no-script fallbacks and responsive CSS. The activity has not yet been browser-tested or learner-tested.
 
