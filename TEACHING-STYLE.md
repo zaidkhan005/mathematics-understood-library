@@ -65,7 +65,12 @@ Do not say only “carry the 1” or “borrow from the next column”. Explain 
 
 - Questions should test different kinds of understanding, not repeat the same calculation with changed numbers.
 - Include explanation, error-spotting, method choice, practical problems and new situations.
-- Organise a large set into clear levels such as core practice, fluency, reasoning and challenge.
+- Divide end-of-chapter questions into three clear difficulty levels: Level 1 — Basic, Level 2 — Intermediate and Level 3 — Challenge.
+- Level 1 should check core understanding and familiar one-step skills.
+- Level 2 should ask learners to apply ideas in less familiar or multi-step situations.
+- Level 3 should emphasise explanation, comparisons, error spotting, investigations and demanding applications.
+- Make the progression real: do not place a routine question in the Challenge level merely to fill a count.
+- Keep each question's hint, answer and worked solution matched when questions are reordered.
 - Do not keep a question merely to reach a target count; every question should teach, test or deepen something.
 - Keep the problem set separate from hints, answers and full solutions.
 - The learner should be able to attempt all questions before opening any help.
