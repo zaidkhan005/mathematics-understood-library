@@ -16,7 +16,7 @@ Closely connected topics are taught together. Addition and subtraction share a c
 
 1. [Numbers, place value and estimation](chapters/01-numbers-and-place-value.md)
 2. [Addition and subtraction](chapters/02-addition-and-subtraction.md)
-3. Multiplication and division
+3. [Multiplication and division](chapters/03-multiplication-and-division.md)
 4. Factors, multiples and divisibility
 5. Prime numbers, common factors and common multiples
 
@@ -60,6 +60,10 @@ This chapter brings together number notation, place value, zero, reading large n
 
 This chapter teaches the two operations together. It covers combining, taking away, finding a difference, regrouping, missing numbers, mental methods, unit conversions, estimating sums and differences, and checking one operation with the other.
 
+### Chapter 3 — Multiplication and division
+
+This chapter teaches equal groups, arrays, multiplication properties, mental and written multiplication, division as sharing and grouping, remainders, division by zero, place-value division, estimation and checking with inverse operations.
+
 ## The way we teach
 
 Lessons should be short, clear and active. A normal section introduces one idea, shows a small example, then asks the reader to try something. Answers to these in-lesson activities are hidden in expandable sections.
@@ -71,7 +75,7 @@ See [our teaching style](../../TEACHING-STYLE.md) for the standard used across a
 ## Status
 
 - The book is in progress.
-- Chapters 1 and 2 are revised working drafts with author self-checks.
+- Chapters 1, 2 and 3 are working drafts with author self-checks.
 - The chapters have author self-checks, not independent specialist review or learner testing.
 - The remaining subjects and chapters are not yet written.
 
