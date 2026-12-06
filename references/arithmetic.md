@@ -18,3 +18,14 @@ This register records sources consulted while developing the Arithmetic manuscri
 - These sources are useful introductory references, not an exhaustive scholarly treatment of numeral systems or the history of mathematics.
 - No historical claim about the origin or transmission of positional decimal notation is made in Chapter 1. Such claims require dedicated historical sources and careful treatment in a later historical note.
 - Any later use of external figures, tables, wording or exercises must receive a separate copyright and licence review. The presence of a source in this register does not grant permission to reproduce its material.
+
+
+## Chapter 2: Estimation, rounding and numerical reasonableness
+
+3. **Bureau International des Poids et Mesures (BIPM), *The International System of Units (SI Brochure)*, 9th edition, version 4.01 (2026), §§5.4.4–5.4.5.**  
+   https://doi.org/10.59161/AUEZ1291  
+   Consulted for SI guidance on grouping long numbers, presenting quantity values and expressing measurement uncertainty. The brochure states that groups of three digits may be separated by spaces and discusses the expression of uncertainty in a reported quantity.
+
+4. **IEEE, *IEEE Standard for Floating-Point Arithmetic*, IEEE Std 754-2019, especially clauses 4.3.1 and 5.9.**  
+   https://standards.ieee.org/ieee/c95.1/6210/  
+   Consulted to verify that computing standards specify multiple rounding modes, including ties-to-even for particular operations. This is a floating-point computing standard; it is not presented as the universal rounding convention for all hand calculations or all contexts.
