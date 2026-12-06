@@ -22,7 +22,8 @@
 
 ## Limitations
 
-- The repository's GitHub Pages source must be set to **GitHub Actions** before the site can be deployed.
+- A deployment was attempted (workflow run 5) but failed at `actions/configure-pages` with a 404 because the repository does not yet have a Pages site configured. The artifact upload and publish steps were skipped.
+- The repository's GitHub Pages source must be set to **GitHub Actions** before the site can be deployed. The action's automatic enablement option requires a token other than the default `GITHUB_TOKEN`.
 - The live URL and the successful completion of a Pages deployment have not been verified.
 - The activities have not been tested in a real browser, with assistive technology, on multiple devices, or with learners.
 - No learner testing, classroom trial or learning-effectiveness study has been conducted.
