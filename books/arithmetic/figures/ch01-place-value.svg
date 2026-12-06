@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" role="img" aria-labelledby="t d">
 <title id="t">Place value in 4,582</title><desc id="d">Four cards show 4 thousands equals 4,000, 5 hundreds equals 500, 8 tens equals 80, and 2 ones equals 2. Each place to the left is ten times the place to its right.</desc>
 <rect width="1100" height="360" rx="22" fill="#f8fafc"/>
-<text x="550" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">The value of each digit in 4,582</text>
+<text x="550" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">A library has 4,582 books: what is each digit worth?</text>
 <g font-family="Arial,sans-serif" text-anchor="middle">
 <g transform="translate(45 82)"><rect width="220" height="190" rx="18" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/><text x="110" y="38" font-size="20" fill="#1e40af">THOUSANDS</text><text x="110" y="105" font-size="58" font-weight="700" fill="#1e3a8a">4</text><text x="110" y="151" font-size="25" font-weight="700" fill="#1e40af">4,000</text></g>
 <g transform="translate(315 82)"><rect width="220" height="190" rx="18" fill="#dcfce7" stroke="#86efac" stroke-width="2"/><text x="110" y="38" font-size="20" fill="#166534">HUNDREDS</text><text x="110" y="105" font-size="58" font-weight="700" fill="#14532d">5</text><text x="110" y="151" font-size="25" font-weight="700" fill="#166534">500</text></g>
