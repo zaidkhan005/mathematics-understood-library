@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-labelledby="t d">
 <title id="t">Addition and subtraction on a number line</title><desc id="d">The upper arrow moves from eight to fourteen by six steps for eight plus six. The lower arrow moves back from fourteen to eight by six steps for fourteen minus six.</desc>
 <rect width="1000" height="400" rx="22" fill="#f8fafc"/>
-<text x="500" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">The same distance can be travelled in either direction</text>
+<text x="500" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">A wallet balance changes along a number line</text>
 <g stroke="#334155" stroke-width="4" stroke-linecap="round">
 <line x1="100" y1="165" x2="784" y2="165"/>
 <line x1="100" y1="305" x2="784" y2="305"/>
@@ -11,13 +11,13 @@
 <path d="M100 291 v28 M214 291 v28 M328 291 v28 M442 291 v28 M556 291 v28 M670 291 v28 M784 291 v28"/>
 </g>
 <g font-family="Arial,sans-serif" font-size="21" fill="#334155" text-anchor="middle">
-<text x="100" y="210">8</text><text x="214" y="210">9</text><text x="328" y="210">10</text><text x="442" y="210">11</text><text x="556" y="210">12</text><text x="670" y="210">13</text><text x="784" y="210">14</text>
-<text x="100" y="351">8</text><text x="214" y="351">9</text><text x="328" y="351">10</text><text x="442" y="351">11</text><text x="556" y="351">12</text><text x="670" y="351">13</text><text x="784" y="351">14</text>
+<text x="100" y="210">₹8</text><text x="214" y="210">₹9</text><text x="328" y="210">₹10</text><text x="442" y="210">₹11</text><text x="556" y="210">₹12</text><text x="670" y="210">₹13</text><text x="784" y="210">₹14</text>
+<text x="100" y="351">₹8</text><text x="214" y="351">₹9</text><text x="328" y="351">₹10</text><text x="442" y="351">₹11</text><text x="556" y="351">₹12</text><text x="670" y="351">₹13</text><text x="784" y="351">₹14</text>
 </g>
 <path d="M100 127 Q442 58 784 127" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
 <path d="M784 127 l-18 -10 v20 z" fill="#2563eb"/>
-<text x="442" y="83" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#1d4ed8">+6: 8 → 14</text>
+<text x="442" y="83" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#1d4ed8">+₹6: ₹8 → ₹14</text>
 <path d="M784 267 Q442 210 100 267" fill="none" stroke="#ea580c" stroke-width="6" stroke-linecap="round"/>
 <path d="M100 267 l18 -10 v20 z" fill="#ea580c"/>
-<text x="442" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#c2410c">−6: 14 → 8</text>
+<text x="442" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#c2410c">−₹6: ₹14 → ₹8</text>
 </svg>
