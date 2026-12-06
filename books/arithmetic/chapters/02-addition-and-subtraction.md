@@ -374,19 +374,25 @@ Try:
 532-178.
 \]
 
-You cannot take 8 ones from 2 ones using only the 2 ones shown. But 532 has 3 tens. Exchange one ten for 10 ones:
+You cannot take 8 ones from 2 ones using only the 2 ones shown. The picture above shows the exchanges one at a time.
 
-- 3 tens become 2 tens.
-- 2 ones become 12 ones.
-
-Now 12 − 8 = 4.
-
-For the tens, 2 tens are not enough to take away 7 tens. Exchange one hundred for 10 tens:
+First exchange one hundred for ten tens:
 
 - 5 hundreds become 4 hundreds.
-- 2 tens become 12 tens.
+- 3 tens become 13 tens.
 
-Now 12 − 7 = 5, and 4 hundreds − 1 hundred = 3 hundreds.
+Now exchange one ten for ten ones:
+
+- 13 tens become 12 tens.
+- 2 ones become 12 ones.
+
+The value is still 532. Now subtract one place at a time:
+
+- Ones: 12 − 8 = 4.
+- Tens: 12 − 7 = 5.
+- Hundreds: 4 − 1 = 3.
+
+So the answer is 354.
 
 Therefore:
 
