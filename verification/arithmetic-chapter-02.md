@@ -1,36 +1,25 @@
-# Verification record — Arithmetic, Chapter 2
+# Self-check record — Chapter 2
 
-**Manuscript:** [Estimation, rounding and numerical reasonableness](../books/arithmetic/chapters/02-estimation-and-rounding.md)  
-**Record status:** Initial author self-check; not an independent specialist review.
-
-## Scope checked
-
-- Distinction between exact values and estimates.
-- The declared round-half-up convention for positive whole-number ties.
-- Rounding to tens, hundreds, thousands and larger places.
-- Carrying across runs of 9s.
-- Sums and differences estimated by rounding.
-- Effects of rounding intermediate values.
-- Rounding intervals and included/excluded endpoints.
-- Correspondence among the 60 problems, hints, answer key and full solutions.
+**Chapter:** [Addition and subtraction](../books/arithmetic/chapters/02-addition-and-subtraction.md)  
+**Status:** Initial author self-check. Not an independent review.
 
 ## Checks performed
 
-- Recomputed the worked rounding examples.
-- Recomputed exact sums and differences used in estimate comparisons.
-- Checked halfway cases against the stated round-half-up convention.
-- Checked endpoints of rounding intervals, including half-up boundary behaviour.
-- Checked that each problem has a corresponding hint, answer and worked solution or model response.
-- Checked that the problem set, hints, answer key and full solutions appear as separate sections in the prescribed order.
-- Consulted the BIPM SI Brochure for digit grouping and the expression of measurement uncertainty.
-- Consulted IEEE Std 754-2019 to substantiate that computing standards define multiple rounding modes, including ties-to-even for specified operations.
+- Checked addition as combining and subtraction as taking away, comparing and finding a missing amount.
+- Checked the inverse relationship between addition and subtraction.
+- Recomputed the place-value addition and subtraction examples.
+- Rechecked regrouping in addition and exchange in subtraction, including subtraction across a zero.
+- Recomputed the mental arithmetic examples.
+- Recomputed every unit conversion and measurement problem.
+- Checked the 60 exercise questions, hints, answer key and full solutions for numbering and section order.
+- Checked that every problem has an answer and a corresponding hint and full solution or model response.
+- Checked the expandable lesson checks for matching questions and answers.
 
-## Limitations and remaining checks
+## Limitations
 
-- This is an author self-check, not an independent mathematical or specialist review.
-- No external learner testing, classroom trial or empirical effectiveness study has been conducted.
-- The chapter's arithmetic and boundary cases should receive independent review.
-- Accessibility and final print-layout checks remain outstanding.
-- The discussion introduces measurement uncertainty but does not yet develop significant figures or a full theory of measurement uncertainty; those topics require later treatment.
+- This is an author self-check, not independent specialist review.
+- No learner testing, classroom trial or learning-effectiveness study has been conducted.
+- Negative-number subtraction, fractions, decimals and other number systems are outside this chapter's scope.
+- Final layout, accessibility and specialist review remain outstanding.
 
-Do not describe this chapter as externally validated or learner-tested.
+Do not describe this chapter as learner-tested or externally validated.
