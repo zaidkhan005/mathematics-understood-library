@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="t d">
+<title id="t">Regrouping in 438 plus 276</title><desc id="d">Ones add to fourteen, so write four ones and regroup one ten. The tens then add to eleven, so write one ten and regroup one hundred. The hundreds add to seven. The answer is 714.</desc>
+<rect width="1100" height="460" rx="22" fill="#f8fafc"/>
+<text x="550" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">438 + 276: regroup the same value into larger places</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g transform="translate(65 90)">
+<rect width="280" height="220" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="140" y="38" font-size="21" font-weight="700" fill="#334155">ONES</text>
+<text x="140" y="95" font-size="40" font-weight="700" fill="#0f172a">8 + 6 = 14</text>
+<rect x="35" y="125" width="210" height="66" rx="12" fill="#fef3c7"/>
+<text x="140" y="153" font-size="20" fill="#92400e">Write 4 ones</text><text x="140" y="180" font-size="20" font-weight="700" fill="#92400e">Regroup 1 ten</text>
+</g>
+<g transform="translate(410 90)">
+<rect width="280" height="220" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="140" y="38" font-size="21" font-weight="700" fill="#334155">TENS</text>
+<text x="140" y="95" font-size="40" font-weight="700" fill="#0f172a">3 + 7 + 1 = 11</text>
+<rect x="35" y="125" width="210" height="66" rx="12" fill="#dcfce7"/>
+<text x="140" y="153" font-size="20" fill="#166534">Write 1 ten</text><text x="140" y="180" font-size="20" font-weight="700" fill="#166534">Regroup 1 hundred</text>
+</g>
+<g transform="translate(755 90)">
+<rect width="280" height="220" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="140" y="38" font-size="21" font-weight="700" fill="#334155">HUNDREDS</text>
+<text x="140" y="95" font-size="40" font-weight="700" fill="#0f172a">4 + 2 + 1 = 7</text>
+<rect x="35" y="125" width="210" height="66" rx="12" fill="#dbeafe"/>
+<text x="140" y="166" font-size="23" font-weight="700" fill="#1e40af">7 hundreds</text>
+</g>
+<text x="550" y="370" font-size="25" font-weight="700" fill="#334155">14 ones = 1 ten + 4 ones</text>
+<text x="550" y="405" font-size="25" font-weight="700" fill="#334155">11 tens = 1 hundred + 1 ten</text>
+<text x="550" y="445" font-size="31" font-weight="700" fill="#166534">438 + 276 = 714</text>
+</g></svg>
