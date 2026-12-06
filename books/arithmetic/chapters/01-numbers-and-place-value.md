@@ -442,15 +442,15 @@ These questions ask you to explain, compare methods, spot errors or solve more d
 
 **51.** Create your own rounding question. State the number, the place to round to and the answer.
 
-**52.** Round 3,450 to the nearest hundred.
+**52.** 3,450 is exactly halfway between two hundreds. Explain why it is halfway, then use round half up to decide the rounded value.
 
-**53.** Round 2,499 to the nearest thousand.
+**53.** A learner rounds 2,499 to 3,000 to the nearest thousand because it is close to 2,500. What is wrong with this reasoning? Give the correct rounded value and the halfway point.
 
-**54.** Round 2,500 to the nearest thousand.
+**54.** Two learners round 2,500 to the nearest thousand. One says 2,000; the other says 3,000. Explain why this is a halfway case and which answer follows round half up.
 
-**55.** Round 50,050 to the nearest thousand.
+**55.** Compare 50,050 rounded to the nearest hundred and to the nearest thousand. Why are the two answers different?
 
-**56.** Round 50,500 to the nearest thousand.
+**56.** Explain why 50,500 is exactly halfway between two thousands, then use round half up to round it.
 
 **57.** What is the smallest whole number that rounds to 50,000 to the nearest thousand?
 
@@ -515,11 +515,11 @@ These questions ask you to explain, compare methods, spot errors or solve more d
 49. Think of a quick budget or time estimate.
 50. Think of paying a bill or recording an exact count.
 51. Choose any number and a rounding place.
-52. Look at the tens digit.
-53. Look at the hundreds digit.
-54. This is exactly halfway between 2,000 and 3,000.
-55. The hundreds digit decides.
-56. This is exactly halfway between two thousands.
+52. Find the distance from 3,450 to each neighbouring hundred.
+53. Find the halfway point between 2,000 and 3,000. Is 2,499 below or above it?
+54. Compare the distances from 2,500 to 2,000 and 3,000.
+55. Find the nearest hundred and the nearest thousand separately.
+56. Find the two thousands that surround 50,500 and compare the distances.
 57. Find the halfway point below 50,000.
 58. Find the whole number just before the halfway point above 50,000.
 59. Compare the exact value with the rounded value.
@@ -580,11 +580,11 @@ These questions ask you to explain, compare methods, spot errors or solve more d
 49. Estimating the cost of a shopping basket before reaching the checkout.
 50. Paying the exact bill or recording an exact inventory count.
 51. Answers vary; check that the answer follows the stated rounding rule.
-52. 3,500.
-53. 2,000.
-54. 3,000.
-55. 50,000.
-56. 51,000.
+52. 3,500. It is 50 away from both 3,400 and 3,500, so round half up chooses 3,500.
+53. 2,000. The halfway point is 2,500, and 2,499 is below it.
+54. 3,000. The number is exactly halfway between 2,000 and 3,000; round half up chooses the higher value.
+55. Nearest hundred: 50,100. Nearest thousand: 50,000. The two rounding places have different halfway points.
+56. 51,000. It is 500 away from both 50,000 and 51,000, so round half up chooses 51,000.
 57. 49,500.
 58. 50,499.
 59. No. 7,980 is close to 8,000, but it is not exactly equal to 8,000.
@@ -696,15 +696,15 @@ These questions ask you to explain, compare methods, spot errors or solve more d
 
 **51.** Answers vary. Example: round 684 to the nearest hundred. The tens digit is 8, so the answer is 700.
 
-**52.** The tens digit is 5, so 3,450 rounds up to 3,500.
+**52.** 3,450 is 50 more than 3,400 and 50 less than 3,500. It is exactly halfway between the two hundreds. Under round half up, choose the higher value: 3,500.
 
-**53.** The hundreds digit is 4, so keep the thousands digit: 2,499 becomes 2,000.
+**53.** The halfway point between 2,000 and 3,000 is 2,500. Since 2,499 is below 2,500, it is closer to 2,000. The learner has treated “close to the halfway point” as if it were the halfway point. The correct answer is 2,000.
 
-**54.** 2,500 is halfway between 2,000 and 3,000. Using round half up, 2,500 rounds to 3,000.
+**54.** The distances are equal: 2,500 − 2,000 = 500 and 3,000 − 2,500 = 500. This is a tie. Round half up chooses the higher value, so 2,500 rounds to 3,000.
 
-**55.** The hundreds digit is 0, so 50,050 rounds to 50,000.
+**55.** To the nearest hundred, 50,050 is halfway between 50,000 and 50,100, so round half up gives 50,100. To the nearest thousand, it is closer to 50,000 than to 51,000, so it rounds to 50,000. The rounding place changes which multiples we compare.
 
-**56.** The hundreds digit is 5, so 50,500 rounds up to 51,000.
+**56.** 50,500 is 500 more than 50,000 and 500 less than 51,000. It is exactly halfway between them. Round half up chooses the higher value, 51,000.
 
 **57.** The halfway point below 50,000 is 49,500. Under the round-half-up rule, 49,500 rounds up to 50,000. It is the smallest whole number that does so.
 
