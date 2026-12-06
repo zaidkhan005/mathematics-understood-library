@@ -653,297 +653,240 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **5.** What happens to a number when you add zero?
 
-**6.** Give an example where adding zero leaves the answer equal to one of the addends.
+**6.** Start at 6 on a number line and move 5 places to the right. Where do you land?
 
-**7.** Start at 6 on a number line and move 5 places to the right. Where do you land?
-
-**8.** Write two subtraction facts that go with 8 + 6 = 14.
+**7.** Write two subtraction facts that go with 8 + 6 = 14.
 
 ### Level 2 — Independent practice
 
-**9.** Complete: 35 + □ = 80.
+**8.** Complete: 35 + □ = 80.
 
-**10.** Does 20 − 7 give the same answer as 7 − 20? Give both answers and explain what the negative sign means in the second answer.
+**9.** Does 20 − 7 give the same answer as 7 − 20? Give both answers and explain what the negative sign means in the second answer.
 
 ### Level 3 — Challenges
 
-**11.** A learner says that 14 − 6 and 6 − 14 must be equal because addition can be done in any order. Is the learner correct? Explain.
+**10.** A learner says that 14 − 6 and 6 − 14 must be equal because addition can be done in any order. Is the learner correct? Explain.
 
 ## Topic 2 — Addition: written methods, properties and mental strategies
 
 ### Level 1 — Core practice
 
-**12.** Calculate 243 + 156.
+**11.** Calculate 243 + 156.
 
-**13.** Calculate 508 + 276.
+**12.** Calculate 508 + 276.
 
-**14.** Calculate 5,070 + 8,060.
+**13.** Calculate 5,070 + 8,060.
 
-**15.** Calculate 25 + 75 + 125 + 175 by grouping easy pairs.
+**14.** Calculate 25 + 75 + 125 + 175 by grouping easy pairs.
 
-**16.** Make two different addition statements with positive whole numbers that both have a sum of 1,000.
-
-**17.** Create three addends that total 1,000, with one of the addends equal to zero.
+**15.** Make two different addition statements with positive whole numbers that both have a sum of 1,000.
 
 ### Level 2 — Independent practice
 
-**18.** Calculate 3,408 + 2,195.
+**16.** Calculate 3,408 + 2,195.
 
-**19.** Calculate 6,735 + 4,286.
+**17.** Calculate 48,706 + 9,587.
 
-**20.** Calculate 48,706 + 9,587.
+**18.** Find two different ways to calculate 30,405 + 7,080 + 600. Explain why both ways give the same total.
 
-**21.** Find two different ways to calculate 30,405 + 7,080 + 600. Explain why both ways give the same total.
+**19.** A learner calculates 278 + 157 = 325. What was probably forgotten? Find the correct answer.
 
-**22.** Give two different pairs of positive whole numbers that add to 1,000.
-
-**23.** A learner calculates 278 + 157 = 325. What was probably forgotten? Find the correct answer.
-
-**24.** Explain why the 4 in 45 must be placed in the tens column when adding 45 to 302.
+**20.** Explain why the 4 in 45 must be placed in the tens column when adding 45 to 302.
 
 ### Level 3 — Challenges
 
-**25.** Calculate 205,019 + 34,982.
+**21.** Calculate 205,019 + 34,982.
 
-**26.** Calculate 99,999 + 1.
+**22.** Calculate 99,999 + 1.
 
-**27.** Write two different addition statements using three positive whole numbers that total 10,245. In each statement, include one addend smaller than 100.
-
-**28.** Use the digits 1, 2, 3 and 4 exactly once to make two two-digit numbers with the greatest possible sum. Find that sum.
+**23.** Use the digits 1, 2, 3 and 4 exactly once to make two two-digit numbers with the greatest possible sum. Find that sum.
 
 ## Topic 3 — Subtraction: written methods and exchanging
 
 ### Level 1 — Core practice
 
-**29.** Calculate 568 − 243.
+**24.** Calculate 568 − 243.
 
-**30.** Calculate 1,000 − 1.
+**25.** Calculate 1,000 − 1.
 
 ### Level 2 — Independent practice
 
-**31.** Calculate 532 − 178.
+**26.** Calculate 532 − 178.
 
-**32.** Calculate 704 − 286.
+**27.** Calculate 6,002 − 1,785.
 
-**33.** Calculate 5,000 − 2,367.
-
-**34.** Calculate 6,002 − 1,785.
-
-**35.** Calculate 45,678 − 9,999.
-
-**36.** Calculate 703 − 458. Show how you exchange when there are no tens at first.
-
-**37.** Calculate 4,000 − 2,675, then check your answer by addition.
+**28.** Calculate 45,678 − 9,999.
 
 ### Level 3 — Challenges
 
-**38.** A learner says 20,000 − 8,750 = 12,250. Check the calculation and explain the mistake.
+**29.** A learner says 20,000 − 8,750 = 12,250. Check the calculation and explain the mistake.
 
-**39.** Explain how to calculate 502 − 278 when there are no tens to exchange at first.
-
-**40.** Calculate 10,000 − 4,999 without using a long written method.
+**30.** Calculate 10,000 − 4,999 without using a long written method.
 
 ## Topic 4 — Missing numbers, estimation and checking
 
 ### Level 1 — Core practice
 
-**41.** Find the missing number: 3,458 + □ = 5,000.
+**31.** Find the missing number: 3,458 + □ = 5,000.
 
-**42.** Find the missing number: □ + 2,345 = 7,000.
-
-**43.** Find the missing number: 120 − □ = 47.
-
-**44.** A number minus 125 equals 375. What is the number?
+**32.** Find the missing number: 120 − □ = 47.
 
 ### Level 2 — Independent practice
 
-**45.** Calculate 450 + 225 − 175.
+**33.** Calculate 450 + 225 − 175.
 
-**46.** Find the missing number: 10,000 − □ = 3,785.
+**34.** Find the missing number: 10,000 − □ = 3,785.
 
-**47.** Find the missing number: 8,765 + □ = 10,000.
+**35.** Estimate 3,768 + 2,857 by rounding to the nearest hundred. Then calculate the exact sum.
 
-**48.** Estimate 3,768 + 2,857 by rounding to the nearest hundred. Then calculate the exact sum.
-
-**49.** Estimate 6,203 − 2,088 by rounding to the nearest hundred. Then calculate the exact difference.
+**36.** Estimate 6,203 − 2,088 by rounding to the nearest hundred. Then calculate the exact difference.
 
 ### Level 3 — Challenges
 
-**50.** Check 243 + 156 = 399 using subtraction.
+**37.** Check 243 + 156 = 399 using subtraction.
 
-**51.** Check 502 − 178 = 324 using addition.
+**38.** Check 502 − 178 = 324 using addition.
 
 ## Topic 5 — Measurement and everyday problems
 
 ### Level 1 — Core practice
 
-**52.** You have 84 cards and give 29 away. How many remain?
+**39.** You have 84 cards and give 29 away. How many remain?
 
-**53.** A route has two sections: 2,000 metres and 750 metres. Find the total length.
+**40.** Add 2 metres and 30 centimetres. Give the answer in centimetres.
 
-**54.** Add 2 metres and 30 centimetres. Give the answer in centimetres.
-
-**55.** Add 3 kilograms and 750 grams. Give the answer in grams.
+**41.** Add 3 kilograms and 750 grams. Give the answer in grams.
 
 ### Level 2 — Independent practice
 
-**56.** A meeting lasts 2 hours and 45 minutes. Give the total time in minutes.
+**42.** A meeting lasts 2 hours and 45 minutes. Give the total time in minutes.
 
-**57.** A path is 2 kilometres and 350 metres long. Give the total length in metres.
-
-**58.** Three items cost 498, 503 and 1,008 currency units. Find the exact total.
+**43.** Three items cost 498, 503 and 1,008 currency units. Find the exact total.
 
 ### Level 3 — Challenges
 
-**59.** A rope is 5 metres long. A piece of 2 metres 35 centimetres is cut off. How much rope remains? Give the answer in centimetres.
+**44.** A rope is 5 metres long. A piece of 2 metres 35 centimetres is cut off. How much rope remains? Give the answer in centimetres.
 
-**60.** Make your own short everyday problem that uses both addition and subtraction. Solve it and check the answer.
+**45.** Make your own short everyday problem that uses both addition and subtraction. Solve it and check the answer.
 
-**61.** Draw a number line to show 13 + 5. Use the same line to show how 18 − 5 returns to 13. Label the direction of each move.
+**46.** Draw a number line to show 13 + 5. Use the same line to show how 18 − 5 returns to 13. Label the direction of each move.
 
-**62.** Draw a part-whole diagram for 36, split into 20 and 16. Use it to write one addition fact and two subtraction facts.
+**47.** Draw a part-whole diagram for 36, split into 20 and 16. Use it to write one addition fact and two subtraction facts.
 
-**63.** Show 604 − 278 in a place-value chart. Record each exchange before subtracting, then find the answer.
+**48.** Show 604 − 278 in a place-value chart. Record each exchange before subtracting, then find the answer.
 
 ---
 
 # Hints
+
 
 1. The addends are the numbers being combined; the sum is the answer.
 2. Combine the two groups.
 3. Take 9 away from 32.
 4. Subtract 8 from 14.
 5. Use the idea of adding nothing.
-6. Use zero as one addend.
-7. Moving right adds one at each step.
-8. Subtract each addend from the total.
-9. Find how much is needed to reach 80.
-10. Calculate both in order. Remember that 7 − 20 gives a negative answer.
-11. The order matters in subtraction.
-12. Add ones, tens and hundreds.
-13. Regroup when a column gives 10 or more.
-14. Add the thousands and tens.
-15. Pair numbers that make 100 or 200.
-16. Many pairs work; add each pair to check.
-17. Add zero to two numbers that total 1,000.
-18. Keep the columns aligned.
-19. Check each carried ten or hundred.
-20. Put a zero in the ten-thousands place of the shorter number.
-21. Try adding the 600 to one of the other addends first, then try a different grouping.
-22. Choose two pairs whose totals are 1,000.
-23. Check the ones column and the carry into tens.
-24. The 4 represents four tens, not four hundreds.
-25. Align the right-hand digits.
-26. Adding one to all nines causes a carry through every place.
-27. Split 10,245 into three convenient positive parts. Make one part less than 100.
-28. Put the largest digits in the tens places.
-29. Subtract hundreds, tens and ones.
-30. One less than one thousand.
-31. Exchange one ten or one hundred when needed.
-32. The zero in 704 means you must exchange through the hundreds.
-33. Think of the distance from 2,367 to 5,000.
-34. Exchange from the thousands place through the zero tens.
-35. Replace 9,999 with 10,000 minus 1.
-36. Exchange one hundred for ten tens, then one ten for ten ones.
-37. After subtracting, add the answer to 2,675. You should get 4,000.
-38. Work out the subtraction again. Compare the result with the learner's answer.
-39. Exchange one hundred for ten tens, then one ten for ten ones.
-40. Think of 10,000 as 9,999 + 1.
-41. Find the distance from 3,458 to 5,000.
-42. Find the distance from 2,345 to 7,000.
-43. Find the difference between 120 and 47.
-44. Add 125 to 375.
-45. Do the addition first, then subtract.
-46. Ask what must be taken from 10,000 to leave 3,785.
-47. Find the distance from 8,765 to 10,000.
-48. Round to 3,800 and 2,900.
-49. Round to 6,200 and 2,100.
-50. Subtract one addend from the sum.
-51. Add the answer to the number taken away.
-52. Subtract the cards given away.
-53. Both distances already use metres.
-54. Change metres into centimetres first.
-55. Change kilograms into grams first.
-56. One hour is 60 minutes.
-57. One kilometre is 1,000 metres.
-58. Add the three prices exactly.
-59. Change 5 metres into centimetres before subtracting.
-60. Write what you start with, what changes, and what remains.
-61. Start at 13 and move five spaces to the right. Then start at 18 and move five spaces to the left.
-62. Put 36 in the whole box and 20 and 16 in the two part boxes. The whole equals the sum of the parts.
-63. Exchange one hundred for ten tens, then one ten for ten ones. Keep track of the value; do not change the total.
+6. Moving right adds one at each step.
+7. Subtract each addend from the total.
+8. Find how much is needed to reach 80.
+9. Calculate both in order. Remember that 7 − 20 gives a negative answer.
+10. The order matters in subtraction.
+11. Add ones, tens and hundreds.
+12. Regroup when a column gives 10 or more.
+13. Add the thousands and tens.
+14. Pair numbers that make 100 or 200.
+15. Many pairs work; add each pair to check.
+16. Keep the columns aligned.
+17. Put a zero in the ten-thousands place of the shorter number.
+18. Try adding the 600 to one of the other addends first, then try a different grouping.
+19. Check the ones column and the carry into tens.
+20. The 4 represents four tens, not four hundreds.
+21. Align the right-hand digits.
+22. Adding one to all nines causes a carry through every place.
+23. Put the largest digits in the tens places.
+24. Subtract hundreds, tens and ones.
+25. One less than one thousand.
+26. Exchange one ten or one hundred when needed.
+27. Exchange from the thousands place through the zero tens.
+28. Replace 9,999 with 10,000 minus 1.
+29. Work out the subtraction again. Compare the result with the learner's answer.
+30. Think of 10,000 as 9,999 + 1.
+31. Find the distance from 3,458 to 5,000.
+32. Find the difference between 120 and 47.
+33. Do the addition first, then subtract.
+34. Ask what must be taken from 10,000 to leave 3,785.
+35. Round to 3,800 and 2,900.
+36. Round to 6,200 and 2,100.
+37. Subtract one addend from the sum.
+38. Add the answer to the number taken away.
+39. Subtract the cards given away.
+40. Change metres into centimetres first.
+41. Change kilograms into grams first.
+42. One hour is 60 minutes.
+43. Add the three prices exactly.
+44. Change 5 metres into centimetres before subtracting.
+45. Write what you start with, what changes, and what remains.
+46. Start at 13 and move five spaces to the right. Then start at 18 and move five spaces to the left.
+47. Put 36 in the whole box and 20 and 16 in the two part boxes. The whole equals the sum of the parts.
+48. Exchange one hundred for ten tens, then one ten for ten ones. Keep track of the value; do not change the total.
 
 ---
 
 # Answer Key
+
 
 1. Addends 18 and 27; sum 45.
 2. 14 pencils.
 3. 23 passengers.
 4. 6.
 5. It stays the same.
-6. Example: 35 + 0 = 35.
-7. 11.
-8. 14 − 8 = 6 and 14 − 6 = 8.
-9. 45.
-10. No. 20 − 7 = 13, while 7 − 20 = −13. The negative sign shows that the result is 13 below zero.
-11. No. 14 − 6 = 8; subtraction changes when the order is reversed.
-12. 399.
-13. 784.
-14. 13,130.
-15. 400.
-16. Answers vary; examples: 400 + 600 = 1,000 and 275 + 725 = 1,000.
-17. Answers vary; example: 400 + 600 + 0 = 1,000.
-18. 5,603.
-19. 11,021.
-20. 58,293.
-21. 38,085.
-22. Examples: 400 + 600 and 275 + 725.
-23. The carry from the ones column was missed; the correct answer is 435.
-24. The 4 is worth 40, so it belongs in the tens column.
-25. 240,001.
-26. 100,000.
-27. Answers vary. For example: 10,000 + 200 + 45 = 10,245 and 9,000 + 1,200 + 45 = 10,245.
-28. 73.
-29. 325.
-30. 999.
-31. 354.
-32. 418.
-33. 2,633.
-34. 4,217.
-35. 35,679.
-36. 245.
-37. 1,325; check: 1,325 + 2,675 = 4,000.
-38. 11,250. The learner's answer is 1,000 too high.
-39. Exchange one hundred for ten tens, then one ten for ten ones; answer 224.
-40. 5,001.
-41. 1,542.
-42. 4,655.
-43. 73.
-44. 500.
-45. 500.
-46. 6,215.
-47. 1,235.
-48. Estimate 6,700; exact sum 6,625.
-49. Estimate 4,100; exact difference 4,115.
-50. 399 − 156 = 243.
-51. 324 + 178 = 502.
-52. 55 cards.
-53. 2,750 m.
-54. 230 cm.
-55. 3,750 g.
-56. 165 minutes.
-57. 2,350 m.
-58. 2,009 currency units.
-59. 265 cm.
-60. Answers vary; the addition and subtraction should reverse each other when checked.
-61. 13 + 5 = 18; 18 − 5 = 13.
-62. 20 + 16 = 36; 36 − 20 = 16; 36 − 16 = 20.
-63. 604 becomes 5 hundreds, 10 tens and 4 ones after exchanging one hundred. Exchange one ten to get 5 hundreds, 9 tens and 14 ones. Subtract: 14 − 8 = 6, 9 − 7 = 2 and 5 − 2 = 3. The answer is 326.
+6. 11.
+7. 14 − 8 = 6 and 14 − 6 = 8.
+8. 45.
+9. No. 20 − 7 = 13, while 7 − 20 = −13. The negative sign shows that the result is 13 below zero.
+10. No. 14 − 6 = 8; subtraction changes when the order is reversed.
+11. 399.
+12. 784.
+13. 13,130.
+14. 400.
+15. Answers vary; examples: 400 + 600 = 1,000 and 275 + 725 = 1,000.
+16. 5,603.
+17. 58,293.
+18. 38,085.
+19. The carry from the ones column was missed; the correct answer is 435.
+20. The 4 is worth 40, so it belongs in the tens column.
+21. 240,001.
+22. 100,000.
+23. 73.
+24. 325.
+25. 999.
+26. 354.
+27. 4,217.
+28. 35,679.
+29. 11,250. The learner's answer is 1,000 too high.
+30. 5,001.
+31. 1,542.
+32. 73.
+33. 500.
+34. 6,215.
+35. Estimate 6,700; exact sum 6,625.
+36. Estimate 4,100; exact difference 4,115.
+37. 399 − 156 = 243.
+38. 324 + 178 = 502.
+39. 55 cards.
+40. 230 cm.
+41. 3,750 g.
+42. 165 minutes.
+43. 2,009 currency units.
+44. 265 cm.
+45. Answers vary; the addition and subtraction should reverse each other when checked.
+46. 13 + 5 = 18; 18 − 5 = 13.
+47. 20 + 16 = 36; 36 − 20 = 16; 36 − 16 = 20.
+48. 604 becomes 5 hundreds, 10 tens and 4 ones after exchanging one hundred. Exchange one ten to get 5 hundreds, 9 tens and 14 ones. Subtract: 14 − 8 = 6, 9 − 7 = 2 and 5 − 2 = 3. The answer is 326.
 
 ---
 
 # Full Solutions
+
 
 **1.** In 18 + 27 = 45, the addends are 18 and 27. The sum is 45.
 
@@ -955,124 +898,94 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **5.** Adding zero leaves the number unchanged because zero means that nothing is added.
 
-**6.** 35 + 0 = 35. Zero is the addend that leaves the other addend unchanged.
+**6.** Starting at 6 and moving five steps right gives 11.
 
-**7.** Starting at 6 and moving five steps right gives 11.
+**7.** From 8 + 6 = 14, we get 14 − 8 = 6 and 14 − 6 = 8.
 
-**8.** From 8 + 6 = 14, we get 14 − 8 = 6 and 14 − 6 = 8.
+**8.** 80 − 35 = 45, so the missing number is 45.
 
-**9.** 80 − 35 = 45, so the missing number is 45.
+**9.** 20 − 7 = 13. In the reverse order, 7 − 20 = −13. The negative sign means the result is 13 below zero. So reversing the order changes the answer.
 
-**10.** 20 − 7 = 13. In the reverse order, 7 − 20 = −13. The negative sign means the result is 13 below zero. So reversing the order changes the answer.
+**10.** The learner is not correct. 14 − 6 = 8, while 6 − 14 is not 8. Addition can be rearranged, but subtraction cannot.
 
-**11.** The learner is not correct. 14 − 6 = 8, while 6 − 14 is not 8. Addition can be rearranged, but subtraction cannot.
+**11.** \(243+156=399\).
 
-**12.** \(243+156=399\).
+**12.** \(508+276=784\). The ones make 14, so regroup one ten; the tens then make 8 tens, and the hundreds make 7.
 
-**13.** \(508+276=784\). The ones make 14, so regroup one ten; the tens then make 8 tens, and the hundreds make 7.
+**13.** \(5,070+8,060=13,130\).
 
-**14.** \(5,070+8,060=13,130\).
+**14.** Pair 25 + 75 = 100 and 125 + 175 = 300. The total is 100 + 300 = 400.
 
-**15.** Pair 25 + 75 = 100 and 125 + 175 = 300. The total is 100 + 300 = 400.
+**15.** Examples: 400 + 600 = 1,000 and 275 + 725 = 1,000.
 
-**16.** Examples: 400 + 600 = 1,000 and 275 + 725 = 1,000.
+**16.** \(3,408+2,195=5,603\).
 
-**17.** Example: 400 + 600 + 0 = 1,000. Removing zero does not change the sum.
+**17.** \(48,706+9,587=58,293\).
 
-**18.** \(3,408+2,195=5,603\).
+**18.** One way is \((30,405+7,080)+600=37,485+600=38,085\). Another is \(30,405+(7,080+600)=30,405+7,680=38,085\). The grouping changes, but the total does not.
 
-**19.** \(6,735+4,286=11,021\).
+**19.** The ones column gives 8 + 7 = 15. Write 5 and carry 1 ten. The tens then give 7 + 5 + 1 = 13 tens. The hundreds give 2 + 1 + 1 = 4. The correct sum is 435.
 
-**20.** \(48,706+9,587=58,293\).
+**20.** In 45, the 4 is four tens, or 40. The 5 is five ones. Place the 4 under the tens column and the 5 under the ones column.
 
-**21.** One way is \((30,405+7,080)+600=37,485+600=38,085\). Another is \(30,405+(7,080+600)=30,405+7,680=38,085\). The grouping changes, but the total does not.
+**21.** \(205,019+34,982=240,001\).
 
-**22.** Examples: 400 + 600 = 1,000 and 275 + 725 = 1,000. Both can be checked by adding the two numbers.
+**22.** \(99,999+1=100,000\). The carry passes through every 9.
 
-**23.** The ones column gives 8 + 7 = 15. Write 5 and carry 1 ten. The tens then give 7 + 5 + 1 = 13 tens. The hundreds give 2 + 1 + 1 = 4. The correct sum is 435.
+**23.** Put 4 and 3 in the tens places, and 2 and 1 in the ones places. One arrangement is 42 + 31 = 73. The other arrangement 41 + 32 also gives 73.
 
-**24.** In 45, the 4 is four tens, or 40. The 5 is five ones. Place the 4 under the tens column and the 5 under the ones column.
+**24.** \(568-243=325\): 8 − 3 = 5, 6 tens − 4 tens = 2 tens, and 5 hundreds − 2 hundreds = 3 hundreds.
 
-**25.** \(205,019+34,982=240,001\).
+**25.** \(1,000-1=999\).
 
-**26.** \(99,999+1=100,000\). The carry passes through every 9.
+**26.** \(532-178=354\). Exchange one ten for ten ones, then one hundred for ten tens.
 
-**27.** Answers vary. For example, \(10,000+200+45=10,245\) and \(9,000+1,200+45=10,245\). In each statement, the addends are positive and one is smaller than 100.
+**27.** \(6,002-1,785=4,217\).
 
-**28.** Put 4 and 3 in the tens places, and 2 and 1 in the ones places. One arrangement is 42 + 31 = 73. The other arrangement 41 + 32 also gives 73.
+**28.** \(45,678-9,999=45,678-10,000+1=35,679\).
 
-**29.** \(568-243=325\): 8 − 3 = 5, 6 tens − 4 tens = 2 tens, and 5 hundreds − 2 hundreds = 3 hundreds.
+**29.** The correct answer is \(20,000-8,750=11,250\), not 12,250. You can check it because \(11,250+8,750=20,000\). The learner's answer is too high by 1,000.
 
-**30.** \(1,000-1=999\).
+**30.** \(10,000-4,999=10,000-5,000+1=5,001\).
 
-**31.** \(532-178=354\). Exchange one ten for ten ones, then one hundred for ten tens.
+**31.** \(5,000-3,458=1,542\), so 3,458 + 1,542 = 5,000.
 
-**32.** \(704-286=418\). Exchange one hundred for ten tens, then one ten for ten ones; subtract 6, 8 and 2 in order.
+**32.** \(120-47=73\).
 
-**33.** \(5,000-2,367=2,633\).
+**33.** 450 + 225 = 675, then 675 − 175 = 500.
 
-**34.** \(6,002-1,785=4,217\).
+**34.** \(10,000-3,785=6,215\).
 
-**35.** \(45,678-9,999=45,678-10,000+1=35,679\).
+**35.** Round to hundreds: 3,768 ≈ 3,800 and 2,857 ≈ 2,900. Estimate: 6,700. Exact: 3,768 + 2,857 = 6,625.
 
-**36.** Start with 7 hundreds, 0 tens and 3 ones. Exchange one hundred for ten tens, then one ten for ten ones. This gives 6 hundreds, 9 tens and 13 ones. Subtract: \(13-8=5\), \(9-5=4\), and \(6-4=2\). The answer is 245.
+**36.** Round to hundreds: 6,203 ≈ 6,200 and 2,088 ≈ 2,100. Estimate: 4,100. Exact: 6,203 − 2,088 = 4,115.
 
-**37.** \(4,000-2,675=1,325\). Check by addition: \(1,325+2,675=4,000\).
+**37.** Check by subtracting one addend from the sum: 399 − 156 = 243. The addition is correct.
 
-**38.** The correct answer is \(20,000-8,750=11,250\), not 12,250. You can check it because \(11,250+8,750=20,000\). The learner's answer is too high by 1,000.
+**38.** Check by adding the amount taken away: 324 + 178 = 502. The subtraction is correct.
 
-**39.** Start with 5 hundreds, 0 tens and 2 ones. Exchange 1 hundred for 10 tens, then exchange 1 ten for 10 ones. You now have 4 hundreds, 9 tens and 12 ones. Subtract: 12 − 8 = 4, 9 − 7 = 2, 4 − 2 = 2. The answer is 224.
+**39.** \(84-29=55\) cards remain.
 
-**40.** \(10,000-4,999=10,000-5,000+1=5,001\).
+**40.** 2 metres = 200 centimetres. Then 200 + 30 = 230 centimetres.
 
-**41.** \(5,000-3,458=1,542\), so 3,458 + 1,542 = 5,000.
+**41.** 3 kilograms = 3,000 grams. Then 3,000 + 750 = 3,750 grams.
 
-**42.** \(7,000-2,345=4,655\).
+**42.** 2 hours = 120 minutes. Add 45 minutes: 120 + 45 = 165 minutes.
 
-**43.** \(120-47=73\).
+**43.** 498 + 503 = 1,001. Add 1,008: the exact total is 2,009.
 
-**44.** If a number minus 125 is 375, add 125 back: 375 + 125 = 500.
+**44.** 5 metres = 500 centimetres. 2 metres 35 centimetres = 235 centimetres. Subtract: 500 − 235 = 265 centimetres.
 
-**45.** 450 + 225 = 675, then 675 − 175 = 500.
+**45.** Answers vary. Example: A person has 30 rupees, receives 20 more and then spends 15. The amount left is 30 + 20 − 15 = 35 rupees. Check: 35 + 15 = 50, which is the amount after receiving the 20.
 
-**46.** \(10,000-3,785=6,215\).
+**46.** Start at 13 on a number line. Move five spaces to the right: 14, 15, 16, 17, 18. So 13 + 5 = 18. Now start at 18 and move five spaces to the left: 17, 16, 15, 14, 13. So 18 − 5 = 13. The second journey reverses the first.
 
-**47.** \(10,000-8,765=1,235\).
+**47.** Put 36 in the whole box and 20 and 16 in the two part boxes. The addition fact is 20 + 16 = 36. The subtraction facts are 36 − 20 = 16 and 36 − 16 = 20. The diagram shows that addition joins the parts and subtraction finds one missing part.
 
-**48.** Round to hundreds: 3,768 ≈ 3,800 and 2,857 ≈ 2,900. Estimate: 6,700. Exact: 3,768 + 2,857 = 6,625.
-
-**49.** Round to hundreds: 6,203 ≈ 6,200 and 2,088 ≈ 2,100. Estimate: 4,100. Exact: 6,203 − 2,088 = 4,115.
-
-**50.** Check by subtracting one addend from the sum: 399 − 156 = 243. The addition is correct.
-
-**51.** Check by adding the amount taken away: 324 + 178 = 502. The subtraction is correct.
-
-**52.** \(84-29=55\) cards remain.
-
-**53.** 2,000 + 750 = 2,750 metres.
-
-**54.** 2 metres = 200 centimetres. Then 200 + 30 = 230 centimetres.
-
-**55.** 3 kilograms = 3,000 grams. Then 3,000 + 750 = 3,750 grams.
-
-**56.** 2 hours = 120 minutes. Add 45 minutes: 120 + 45 = 165 minutes.
-
-**57.** 2 kilometres = 2,000 metres. Add 350 metres: 2,350 metres.
-
-**58.** 498 + 503 = 1,001. Add 1,008: the exact total is 2,009.
-
-**59.** 5 metres = 500 centimetres. 2 metres 35 centimetres = 235 centimetres. Subtract: 500 − 235 = 265 centimetres.
-
-**60.** Answers vary. Example: A person has 30 rupees, receives 20 more and then spends 15. The amount left is 30 + 20 − 15 = 35 rupees. Check: 35 + 15 = 50, which is the amount after receiving the 20.
-
-**61.** Start at 13 on a number line. Move five spaces to the right: 14, 15, 16, 17, 18. So 13 + 5 = 18. Now start at 18 and move five spaces to the left: 17, 16, 15, 14, 13. So 18 − 5 = 13. The second journey reverses the first.
-
-**62.** Put 36 in the whole box and 20 and 16 in the two part boxes. The addition fact is 20 + 16 = 36. The subtraction facts are 36 − 20 = 16 and 36 − 16 = 20. The diagram shows that addition joins the parts and subtraction finds one missing part.
-
-**63.** Start with 6 hundreds, 0 tens and 4 ones. Exchange one hundred for ten tens: 5 hundreds, 10 tens and 4 ones. Exchange one ten for ten ones: 5 hundreds, 9 tens and 14 ones. Now subtract 2 hundreds, 7 tens and 8 ones. The result is 3 hundreds, 2 tens and 6 ones: 326.
-
+**48.** Start with 6 hundreds, 0 tens and 4 ones. Exchange one hundred for ten tens: 5 hundreds, 10 tens and 4 ones. Exchange one ten for ten ones: 5 hundreds, 9 tens and 14 ones. Now subtract 2 hundreds, 7 tens and 8 ones. The result is 3 hundreds, 2 tens and 6 ones: 326.
 
 ---
+
 
 ## You are ready to move on when…
 
