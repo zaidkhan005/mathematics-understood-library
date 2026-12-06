@@ -1,0 +1,84 @@
+# How Mathematics, Understood teaches
+
+This is the writing standard for every book in the library.
+
+## 1. Speak to the learner plainly
+
+- Write as a patient person explaining an idea to another person.
+- Prefer everyday words. Explain a technical word when it first appears.
+- Use short sentences and short paragraphs.
+- Explain one new idea at a time.
+- Do not use academic language just to sound formal.
+- Do not repeat the same idea in several paragraphs.
+
+## 2. Let the learner do something
+
+A chapter must not be a long speech followed by a large exercise sheet.
+
+Use small activities throughout the lesson:
+
+- Ask the reader to predict what will happen.
+- Ask a quick question before showing the explanation.
+- Invite the reader to fill in a missing step.
+- Ask the reader to find and fix an error.
+- Give a small puzzle or real-life decision.
+- Ask the reader to explain an answer in their own words.
+
+On GitHub, use expandable answer reveals:
+
+<details>
+<summary>Check your answer</summary>
+<p>Put a short explanation here. Do not reveal it before the learner opens this section.</p>
+</details>
+
+Use these often enough to keep the reader active, but do not add a meaningless activity after every paragraph.
+
+## 3. Keep chapters focused
+
+- Merge closely related topics when teaching them together makes the idea clearer.
+- Teach inverse operations together where useful: addition with subtraction; multiplication with division.
+- Do not give a separate chapter to a tiny topic unless it has enough depth to deserve one.
+- Keep each explanation as short as it can be without losing the reason why the method works.
+- Use one clear worked example before asking the learner to try a similar one.
+- Move advanced details to the book where they naturally belong.
+
+## 4. A useful lesson rhythm
+
+A normal section should follow a pattern like this:
+
+1. Start with a simple question, example or everyday situation.
+2. Explain the idea in plain language.
+3. Show one worked example.
+4. Let the learner try a short task.
+5. Offer an expandable answer with a reason.
+6. Move to a slightly harder example or a new use.
+
+Do not force this exact pattern when another order teaches the idea better.
+
+## 5. Show the reason, not just the rule
+
+Do not say only “carry the 1” or “borrow from the next column”. Explain what is happening to the value. For example, ten ones can be exchanged for one ten. Keep the explanation short and visible.
+
+## 6. Use problems carefully
+
+- Questions should test different kinds of understanding, not repeat the same calculation with changed numbers.
+- Include explanation, error-spotting, method choice, practical problems and new situations.
+- Keep the problem set separate from hints, answers and full solutions.
+- The learner should be able to attempt all questions before opening any help.
+- Full solutions should show the important step, but should not become another long chapter.
+
+## 7. Keep the reader in control
+
+The learner should be invited to predict, test, disagree, check and explain. Never ask them to accept a rule just because the book says so. Show why it works and when it can be used.
+
+## 8. Use visuals when they help
+
+Use number lines, place-value charts, diagrams, tables and simple drawings when they make an idea easier to see. A visual must add understanding, not decoration.
+
+## 9. Be honest
+
+Do not call material learner-tested unless real learners have tested it. Mark self-checks as author checks. Do not claim a chapter is complete while important parts are missing.
+
+## 10. The goal
+
+The reader should spend less time reading long explanations and more time thinking, trying, checking and understanding.
