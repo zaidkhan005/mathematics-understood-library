@@ -10,6 +10,16 @@ The first question uses **addition**. The second uses **subtraction**. These two
 
 Try answering both questions before reading on.
 
+On a number line, adding 5 moves five steps to the right. Subtracting 5 moves five steps back:
+
+\[
+12\;\longrightarrow\;13\;\longrightarrow\;14\;\longrightarrow\;15\;\longrightarrow\;16\;\longrightarrow\;17
+\]
+
+\[
+17\;\longrightarrow\;16\;\longrightarrow\;15\;\longrightarrow\;14\;\longrightarrow\;13\;\longrightarrow\;12
+\]
+
 <details>
 <summary>Check your answers</summary>
 <p>12 + 5 = 17 coins. Then 17 − 5 = 12 coins. The second operation takes us back to where we started.</p>
@@ -48,6 +58,34 @@ Subtraction can answer three common questions:
 - How many are left?
 - How many more does one person have?
 - How much is missing to reach a target?
+
+### See the parts and the whole
+
+The two groups of pencils are the **parts**. Together they make the **whole**:
+
+\[
+8+6=14
+\]
+
+A simple part-whole picture is:
+
+\[
+\begin{array}{c}
+\boxed{14\text{ pencils}}\\
+\swarrow\qquad\searrow\\
+\boxed{8}\qquad\boxed{6}
+\end{array}
+\]
+
+Subtraction can find a missing part. If the whole is 14 and one part is 8, the missing part is 6.
+
+A number line shows the same idea as a distance:
+
+\[
+8\;\longrightarrow\;9\;\longrightarrow\;10\;\longrightarrow\;11\;\longrightarrow\;12\;\longrightarrow\;13\;\longrightarrow\;14
+\]
+
+There are 6 steps from 8 to 14, so the difference is 6.
 
 ### Try it now
 
@@ -156,12 +194,12 @@ No. Order matters in subtraction:
 14-6=8,\qquad6-14=-8.
 \]
 
-For now, focus on subtraction where the answer is zero or a positive whole number. Negative numbers will be studied later.
+The second answer is negative eight. It is not a whole number greater than or equal to zero. For now, most of our subtraction examples will have zero or a positive whole-number answer. We will study negative numbers properly later.
 
 <details>
 <summary>Try this: can you swap the numbers?</summary>
 <p>Does 20 − 7 give the same answer as 7 − 20?</p>
-<p><strong>Answer:</strong> No. 20 − 7 = 13. The order changes the result, so subtraction is not commutative.</p>
+<p><strong>Answer:</strong> No. 20 − 7 = 13, but 7 − 20 = −13. The answers are different. The second answer is negative, which we will study more fully later.</p>
 </details>
 
 ---
@@ -245,6 +283,18 @@ So:
 
 This moving of ten smaller units into one larger unit is called **regrouping**. It works because 10 ones equal 1 ten, 10 tens equal 1 hundred, and so on.
 
+Think of the exchange like this:
+
+\[
+10\text{ ones}\;\longleftrightarrow\;1\text{ ten}
+\]
+
+\[
+10\text{ tens}\;\longleftrightarrow\;1\text{ hundred}
+\]
+
+You are not creating extra value. You are writing the same amount in a different way.
+
 ### Small activity
 
 Calculate 268 + 157. Before checking the answer, estimate it: is it near 300, 400 or 500?
@@ -316,10 +366,25 @@ Look at:
 502-278.
 \]
 
-There are no tens to exchange directly. Start with the 5 hundreds:
+There are no tens to exchange directly. Start with the 5 hundreds. Watch how the same value is rewritten:
 
-- Exchange 1 hundred for 10 tens. Now 5 hundreds become 4 hundreds and there are 10 tens.
-- Exchange 1 of those tens for 10 ones. Now there are 9 tens and 12 ones.
+\[
+5\text{ hundreds},\;0\text{ tens},\;2\text{ ones}
+\]
+
+Exchange one hundred for ten tens:
+
+\[
+4\text{ hundreds},\;10\text{ tens},\;2\text{ ones}
+\]
+
+Then exchange one ten for ten ones:
+
+\[
+4\text{ hundreds},\;9\text{ tens},\;12\text{ ones}
+\]
+
+The total is still 502. Only the way it is grouped has changed.
 
 Now subtract:
 
@@ -399,6 +464,24 @@ Group the pairs:
 \]
 
 You can change the order and grouping in addition because of its properties.
+
+### Investigate: make 100
+
+Find at least four different ways to make 100 using two or three positive whole numbers. Try to find one way that uses three numbers and one way that is not based on two numbers that end in zero.
+
+<details>
+<summary>Show some possible answers</summary>
+<p>Examples: 40 + 60 = 100; 73 + 27 = 100; 25 + 35 + 40 = 100; 48 + 32 + 20 = 100. There are many more. Check each one by adding.</p>
+</details>
+
+### Investigate: travel from 100 to 37
+
+Find two different subtraction routes from 100 to 37. One route might use a single subtraction. Another might use two or more steps.
+
+<details>
+<summary>Show two possible routes</summary>
+<p>One route is 100 − 63 = 37. Another is 100 − 60 − 3 = 37. Both remove 63 altogether, but the second route breaks it into easier steps.</p>
+</details>
 
 ---
 
@@ -502,7 +585,7 @@ Try all the questions before reading the hints or solutions.
 
 **5.** Complete: 35 + □ = 80.
 
-**6.** Does 20 − 7 give the same answer as 7 − 20? Explain.
+**6.** Does 20 − 7 give the same answer as 7 − 20? Give both answers and explain what the negative sign means in the second answer.
 
 **7.** What happens to a number when you add zero?
 
@@ -530,9 +613,9 @@ Try all the questions before reading the hints or solutions.
 
 **18.** Calculate 5,070 + 8,060.
 
-**19.** Calculate 30,405 + 7,080 + 600.
+**19.** Find two different ways to calculate 30,405 + 7,080 + 600. Explain why both ways give the same total.
 
-**20.** Calculate 2,345 + 6,789 + 1,111.
+**20.** Write two different addition statements using three positive whole numbers that total 10,245. In each statement, include one addend smaller than 100.
 
 ## C. Subtraction
 
@@ -550,11 +633,11 @@ Try all the questions before reading the hints or solutions.
 
 **27.** Calculate 45,678 − 9,999.
 
-**28.** Calculate 20,000 − 8,750.
+**28.** A learner says 20,000 − 8,750 = 12,250. Check the calculation and explain the mistake.
 
-**29.** Calculate 703 − 458.
+**29.** Calculate 703 − 458. Show how you exchange when there are no tens at first.
 
-**30.** Calculate 4,000 − 2,675.
+**30.** Calculate 4,000 − 2,675, then check your answer by addition.
 
 ## D. Mixed and missing-number questions
 
@@ -633,7 +716,7 @@ Try all the questions before reading the hints or solutions.
 3. Take 9 away from 32.
 4. Subtract 8 from 14.
 5. Find how much is needed to reach 80.
-6. Try the two calculations separately.
+6. Calculate both in order. Remember that 7 − 20 gives a negative answer.
 7. Use the idea of adding nothing.
 8. Use zero as one addend.
 9. Moving right adds one at each step.
@@ -646,8 +729,8 @@ Try all the questions before reading the hints or solutions.
 16. Align the right-hand digits.
 17. Adding one to all nines causes a carry through every place.
 18. Add the thousands and tens.
-19. Add hundreds, thousands and tens in their correct places.
-20. Group addends if it helps.
+19. Try adding the 600 to one of the other addends first, then try a different grouping.
+20. Split 10,245 into three convenient positive parts. Make one part less than 100.
 21. Subtract hundreds, tens and ones.
 22. Exchange one ten or one hundred when needed.
 23. The zero in 704 means you must exchange through the hundreds.
@@ -655,9 +738,9 @@ Try all the questions before reading the hints or solutions.
 25. Think of the distance from 2,367 to 5,000.
 26. Exchange from the thousands place through the zero tens.
 27. Replace 9,999 with 10,000 minus 1.
-28. Subtract in place-value columns.
-29. Exchange from the hundreds through the tens.
-30. Subtract one place at a time, exchanging as needed.
+28. Work out the subtraction again. Compare the result with the learner's answer.
+29. Exchange one hundred for ten tens, then one ten for ten ones.
+30. After subtracting, add the answer to 2,675. You should get 4,000.
 31. Do the addition first, then subtract.
 32. Find the distance from 3,458 to 5,000.
 33. Ask what must be taken from 10,000 to leave 3,785.
@@ -698,7 +781,7 @@ Try all the questions before reading the hints or solutions.
 3. 23 passengers.
 4. 6.
 5. 45.
-6. No. 20 − 7 = 13, while 7 − 20 is not the same; in whole-number arithmetic it is not a whole-number answer.
+6. No. 20 − 7 = 13, while 7 − 20 = −13. The negative sign shows that the result is 13 below zero.
 7. It stays the same.
 8. Example: 35 + 0 = 35.
 9. 11.
@@ -712,7 +795,7 @@ Try all the questions before reading the hints or solutions.
 17. 100,000.
 18. 13,130.
 19. 38,085.
-20. 10,245.
+20. Answers vary. For example: 10,000 + 200 + 45 = 10,245 and 9,000 + 1,200 + 45 = 10,245.
 21. 325.
 22. 354.
 23. 418.
@@ -720,9 +803,9 @@ Try all the questions before reading the hints or solutions.
 25. 2,633.
 26. 4,217.
 27. 35,679.
-28. 11,250.
+28. 11,250. The learner's answer is 1,000 too high.
 29. 245.
-30. 1,325.
+30. 1,325; check: 1,325 + 2,675 = 4,000.
 31. 500.
 32. 1,542.
 33. 6,215.
@@ -768,7 +851,7 @@ Try all the questions before reading the hints or solutions.
 
 **5.** 80 − 35 = 45, so the missing number is 45.
 
-**6.** No. 20 − 7 = 13. Reversing the order does not give 13; subtraction is not commutative.
+**6.** 20 − 7 = 13. In the reverse order, 7 − 20 = −13. The negative sign means the result is 13 below zero. So reversing the order changes the answer.
 
 **7.** Adding zero leaves the number unchanged because zero means that nothing is added.
 
@@ -794,9 +877,9 @@ Try all the questions before reading the hints or solutions.
 
 **18.** \(5,070+8,060=13,130\).
 
-**19.** \(30,405+7,080=37,485\), then \(37,485+600=38,085\).
+**19.** One way is \((30,405+7,080)+600=37,485+600=38,085\). Another is \(30,405+(7,080+600)=30,405+7,680=38,085\). The grouping changes, but the total does not.
 
-**20.** \(2,345+6,789=9,134\), then \(9,134+1,111=10,245\).
+**20.** Answers vary. For example, \(10,000+200+45=10,245\) and \(9,000+1,200+45=10,245\). In each statement, the addends are positive and one is smaller than 100.
 
 **21.** \(568-243=325\): 8 − 3 = 5, 6 tens − 4 tens = 2 tens, and 5 hundreds − 2 hundreds = 3 hundreds.
 
@@ -812,11 +895,11 @@ Try all the questions before reading the hints or solutions.
 
 **27.** \(45,678-9,999=45,678-10,000+1=35,679\).
 
-**28.** \(20,000-8,750=11,250\).
+**28.** The correct answer is \(20,000-8,750=11,250\), not 12,250. You can check it because \(11,250+8,750=20,000\). The learner's answer is too high by 1,000.
 
-**29.** \(703-458=245\).
+**29.** Start with 7 hundreds, 0 tens and 3 ones. Exchange one hundred for ten tens, then one ten for ten ones. This gives 6 hundreds, 9 tens and 13 ones. Subtract: \(13-8=5\), \(9-5=4\), and \(6-4=2\). The answer is 245.
 
-**30.** \(4,000-2,675=1,325\).
+**30.** \(4,000-2,675=1,325\). Check by addition: \(1,325+2,675=4,000\).
 
 **31.** 450 + 225 = 675, then 675 − 175 = 500.
 
