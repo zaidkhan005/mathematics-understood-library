@@ -29,3 +29,10 @@ This register records sources consulted while developing the Arithmetic manuscri
 4. **IEEE, *IEEE Standard for Floating-Point Arithmetic*, IEEE Std 754-2019, especially clauses 4.3.1 and 5.9.**  
    https://standards.ieee.org/ieee/c95.1/6210/  
    Consulted to verify that computing standards specify multiple rounding modes, including ties-to-even for particular operations. This is a floating-point computing standard; it is not presented as the universal rounding convention for all hand calculations or all contexts.
+
+
+## Chapter 3: Addition and the structure of combining quantities
+
+5. **OpenStax, *Prealgebra 2e*, §1.2, “Add Whole Numbers.”**  
+   https://openstax.org/books/prealgebra-2e/pages/1-2-add-whole-numbers  
+   Consulted as a reference for addition notation, addends and sums, models of whole-number addition, exchanging ten ones for one ten, vertical place-value alignment, regrouping and applications. The chapter's explanations and exercises are original; this source is not reproduced.
