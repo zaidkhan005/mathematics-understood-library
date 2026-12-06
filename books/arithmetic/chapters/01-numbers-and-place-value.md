@@ -17,6 +17,10 @@ Take a moment. What changed?
 
 By the end of this chapter, you will be able to read large numbers, understand what each digit is worth, round numbers and make quick estimates. You will also learn to check whether a numerical claim makes sense.
 
+**Try a prediction with immediate feedback:** [What happens when a digit moves one place to the left?](https://zaidkhan005.github.io/mathematics-understood-library/activities/ch01-place-value.html)
+
+If the learning site is not yet published, the activity's HTML source is in [docs/activities](../../../docs/activities/).
+
 ---
 
 ## 1. A number and the way we write it
@@ -87,7 +91,7 @@ This is called **expanded form**. It simply shows what each digit adds to the nu
 
 ![Place-value chart showing the value of each digit in 4,582](../figures/ch01-place-value.svg)
 
-*Figure 1. Each position is worth ten times the position immediately to its right.*
+*Figure 1. A library's 4,582 books can be counted as 4,000 + 500 + 80 + 2. Each position is worth ten times the position immediately to its right.*
 
 ### Try it now
 
@@ -156,7 +160,7 @@ The first three digits match. At the hundreds place, the first number has 0 and 
 
 ![Place-value comparison of 56,090 and 56,900, highlighting the first different digit](../figures/ch01-compare-place-value.svg)
 
-*Figure 2. Compare from the left and stop at the first place where the digits differ.*
+*Figure 2. These are two library-network book counts. Compare from the left and stop at the first place where the digits differ.*
 
 ### Your turn
 
@@ -256,7 +260,7 @@ to the nearest hundred.
 
 ![Number line showing 1,250 halfway between 1,200 and 1,300](../figures/ch01-rounding-numberline.svg)
 
-*Figure 3. The two distances are equal. Under round half up, the midpoint goes to 1,300.*
+*Figure 3. A shop bill of ₹1,250 is exactly halfway between ₹1,200 and ₹1,300. Under round half up, it goes to ₹1,300.*
 
 This does not change the number 1,250. It tells us which nearby value to use as an approximation. Other rounding conventions are used in some areas of computing and technical work. We will compare them when we study accuracy and rounding in more detail.
 
@@ -338,11 +342,11 @@ Do not move on just because the examples look easy. Try the activities and probl
 
 # End-of-Chapter Problems
 
-Questions are grouped by topic. Within each topic, complete Level 1 before Level 2, and Level 2 before Level 3. Move on when you can explain your reasoning, not just reach an answer.
+Questions are grouped by topic. Within each topic, begin with Core practice, continue with Independent practice, and then attempt the Challenges. The aim is to understand and explain, not simply finish a fixed number of similar calculations.
 
 ## Topic 1 — Understanding whole numbers: place value, writing, comparing and ordering
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **1.** What is the difference between a number and the way we write it? Give one example.
 
@@ -368,7 +372,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **12.** How many digits are in 1,000,000?
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **13.** Which is greater: 80,099 or 80,900?
 
@@ -378,7 +382,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **16.** A box has 8 pencils and another has 5 pencils. What number tells you how many pencils there are altogether? What unit or object is being counted?
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **17.** Write 2,04,06,015 in words using the Indian system.
 
@@ -386,11 +390,11 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 ## Topic 2 — Rounding whole numbers and rounding intervals
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **19.** Round 347 to the nearest ten.
 
-**20.** Round 342 to the nearest ten.
+**20.** Which is closer to 342: 340 or 350? Find the distance from 342 to each number and explain your choice.
 
 **21.** Round 6,842 to the nearest hundred.
 
@@ -412,7 +416,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **30.** Round 2,345 to the nearest ten.
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **31.** Round 9,950 to the nearest hundred.
 
@@ -440,7 +444,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **43.** Compare 50,050 rounded to the nearest hundred and to the nearest thousand. Why are the two answers different?
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **44.** A learner says 19,460 rounds to 20,000 to the nearest thousand because 460 is close to 500. Is the learner correct? Explain.
 
@@ -462,7 +466,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 ## Topic 3 — Estimation, measurement and precision in everyday life
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **53.** A journey is 19,460 metres long. Round this distance to the nearest hundred metres and to the nearest thousand metres.
 
@@ -470,7 +474,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **55.** A journey is 12,049 metres. What is this distance to the nearest kilometre?
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **56.** A person says that 4,900 is exactly 5,000 because it rounds to 5,000 to the nearest thousand. Is that correct? Explain.
 
@@ -480,7 +484,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **59.** Give one situation where an estimate is more useful than an exact answer.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **60.** A person says that 7,980 is exactly 8,000. Are they correct? Explain.
 
@@ -513,7 +517,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 17. Separate the crore, lakh, thousand and last-three-digit groups.
 18. Compare their digit counts.
 19. Look at the ones digit.
-20. Look at the ones digit.
+20. Find how many units 342 is above 340 and how many units it is below 350.
 21. Look at the tens digit.
 22. Look at the tens digit.
 23. The ones digit is exactly halfway.
@@ -581,7 +585,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 17. Two crore, four lakh, six thousand, fifteen.
 18. 10,000; it has five digits while 9,999 has four.
 19. 350.
-20. 340.
+20. 340 is closer. It is 2 away from 342, while 350 is 8 away.
 21. 6,800.
 22. 6,900.
 23. 1,000.
@@ -668,7 +672,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **19.** The ones digit is 7, so increase the tens digit: 347 rounds to 350.
 
-**20.** The ones digit is 2, so keep the tens digit: 342 rounds to 340.
+**20.** The distance from 342 to 340 is 2. The distance from 342 to 350 is 8. Since 2 is smaller than 8, 340 is closer. This gives a reason for rounding down rather than relying only on a digit rule.
 
 **21.** The tens digit is 4, so 6,842 rounds down to 6,800.
 
