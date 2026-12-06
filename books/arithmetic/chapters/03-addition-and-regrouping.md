@@ -796,7 +796,7 @@ Attempt all questions before reading the Hints, Answer Key or Full Solutions. Sh
 
 ## G. Error diagnosis and creation
 
-**54.** A learner writes \(302+45=347\) but places the 4 of 45 under the hundreds column and the 5 under the tens column. Explain why the written alignment is wrong even though the final answer happens to be correct.
+**54.** A learner writes \(302+45=347\), then explains that the 4 in 45 represents 4 hundreds and the 5 represents 5 tens. Explain the place-value error and show how the numbers should be aligned in a vertical addition.
 
 **55.** A learner calculates \(278+157\) as 325 because they forget to carry from the ones column. Identify the error and calculate the correct sum.
 
@@ -1619,7 +1619,7 @@ The digit 4 in 45 represents 4 tens, not 4 hundreds. It must be placed in the te
 \end{array}
 \]
 
-The final result happens to be correct, but the stated alignment rule is still wrong. A method that misrepresents place values may fail on other examples.
+The numerical result 347 is correct, but the learner's explanation assigns the digits of 45 to the wrong places. The 4 represents 4 tens and the 5 represents 5 ones. Writing 045 beneath 302 aligns like place values and makes the reason for the result visible.
 
 **55. Forgotten carry in \(278+157\)**
 
