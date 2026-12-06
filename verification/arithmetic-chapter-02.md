@@ -14,8 +14,8 @@
 - Checked the explanation that 20 − 7 = 13 while 7 − 20 = −13. Added the ₹7 − ₹20 example to explain −₹13 as an amount owed and linked an interactive balance question.
 - Recomputed the mental methods, unit conversions, addition estimate and subtraction estimate.
 - Checked the open-ended addition and subtraction investigations and the revised error-spotting questions.
-- Grouped the 63 exercise questions by topic, with Core practice, Independent practice and Challenges inside each topic. The three additional questions ask learners to draw a number line, make a part-whole diagram and show a subtraction exchange.
-- Checked that all 63 questions, 63 hints, 63 answer-key entries and 63 full solutions are present and remain matched.
+- Removed repeated calculation drills and overlapping missing-number and unit-conversion questions while retaining varied fluency, method choice, explanations, error spotting, measurement and diagram construction. The revised problem set has 48 questions across five topics, with Core practice, Independent practice and Challenges in each topic.
+- Checked that all 48 questions, 48 hints, 48 answer-key entries and 48 full solutions are present, sequentially numbered and matched after pruning the repeated items.
 - Added self-directed investigations to make ₹100 in different ways and travel from 100 to 37 using different subtraction routes.
 - Added a standalone Chapter 2 HTML activity with error spotting, a negative-balance question, a three-way make-100 experiment and a two-route subtraction experiment. Checked form IDs, feedback targets, script pairing and no-script fallbacks.
 
