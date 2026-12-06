@@ -3,8 +3,8 @@
 <rect width="1000" height="400" rx="22" fill="#f8fafc"/>
 <text x="500" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">The same distance can be travelled in either direction</text>
 <g stroke="#334155" stroke-width="4" stroke-linecap="round">
-<line x1="100" y1="165" x2="900" y2="165"/>
-<line x1="100" y1="305" x2="900" y2="305"/>
+<line x1="100" y1="165" x2="784" y2="165"/>
+<line x1="100" y1="305" x2="784" y2="305"/>
 </g>
 <g stroke="#334155" stroke-width="3">
 <path d="M100 151 v28 M214 151 v28 M328 151 v28 M442 151 v28 M556 151 v28 M670 151 v28 M784 151 v28"/>
