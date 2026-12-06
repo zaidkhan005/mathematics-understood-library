@@ -9,6 +9,7 @@
 - Rechecked place-value, expanded-form, Indian and international grouping examples.
 - Checked the comparison rule, including the instruction to ignore leading zeros before counting digits.
 - Recomputed the rounding examples using the round-half-up convention for positive whole numbers, and checked that the chapter explains why a tie-breaking convention is needed.
+- Reworked the Challenge-level rounding items to test midpoint reasoning, the round-half-up convention and error analysis rather than relying only on routine rounding calculations.
 - Checked the new rounding intervals, including 245–254 for 250 to the nearest ten and 31,500–32,499 for 32,000 to the nearest thousand.
 - Checked the individual-number estimation examples and removed estimates of sums and differences from this chapter so those are taught after the operations in Chapter 2.
 - Reorganised the 60 exercise questions into three difficulty levels of 20 questions each: Basic, Intermediate and Challenge.
