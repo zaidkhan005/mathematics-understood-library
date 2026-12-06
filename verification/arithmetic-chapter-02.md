@@ -9,7 +9,7 @@
 - Checked that addition and subtraction are introduced through coins, pencils, part-whole relationships and number-line movement before written column methods.
 - Added seven labelled SVG figures tied to real situations: one-rupee coins, pencil boxes, number-line movement, a negative wallet balance, notebook stock, and base-ten exchanges for 532 − 178 and 502 − 278. Checked their viewBoxes, captions, alternative text, object counts and text placement coordinates.
 - Checked the inverse relationship between addition and subtraction.
-- Recomputed the place-value addition examples and the regrouping explanation. Added a labelled regrouping figure for 438 + 276 and checked that the exchanged values and final sum are correct.
+- Recomputed the place-value addition examples and the regrouping explanation. Rebuilt the 438 + 276 figure with counted notebook objects, bundles and cartons; checked the regrouping of 14 ones into one bundle and four loose notebooks, 11 tens into one carton and one bundle, and seven hundreds into 714 notebooks.
 - Rechecked subtraction exchanges, including 532 − 178, 502 − 278 and 703 − 458. Added four-step base-ten block figures for 532 − 178 and 502 − 278; the exchange sequence and final results were checked.
 - Checked the explanation that 20 − 7 = 13 while 7 − 20 = −13. Added the ₹7 − ₹20 example to explain −₹13 as an amount owed and linked an interactive balance question.
 - Recomputed the mental methods, unit conversions, addition estimate and subtraction estimate.
