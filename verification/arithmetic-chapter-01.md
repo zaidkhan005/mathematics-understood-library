@@ -1,35 +1,24 @@
-# Verification record — Arithmetic, Chapter 1
+# Self-check record — Chapter 1
 
-**Manuscript:** [Numbers, quantities and the decimal place-value system](../books/arithmetic/chapters/01-numbers-and-place-value.md)  
-**Record status:** Initial author self-check; not an independent specialist review.
+**Chapter:** [Numbers, place value and estimation](../books/arithmetic/chapters/01-numbers-and-place-value.md)  
+**Status:** Initial author self-check. Not an independent review.
 
-## Scope checked
+## Checks performed
 
-- Definitions of number, numeral, digit, quantity and unit.
-- The declared convention for natural and whole numbers.
-- Base-ten positional notation and powers of ten.
-- Expanded form and the role of zero.
-- Place-value comparisons and number naming.
-- Grouping in international and Indian comma conventions.
-- Conversion examples in bases 2, 3, 4, 5, 6 and 8.
-- Numbering and correspondence among the 60 questions, hints, answer key and worked solutions.
+- Checked the difference between a number, a numeral, a digit and a measurement unit.
+- Recomputed the place-value and expanded-form examples.
+- Checked the Indian and international grouping examples.
+- Recomputed the rounding examples using the chapter's stated rule: positive whole-number halfway cases round up.
+- Recomputed the estimates and exact sums or differences shown in the lesson.
+- Checked the 60 exercise questions, hints, answer key and full solutions for numbering and section order.
+- Checked that every problem has an answer and a corresponding hint and full solution or model response.
+- Checked the six expandable lesson checks for matching questions and answers.
 
-## Checks performed in this draft
+## Limitations
 
-- Recomputed the worked place-value expansions.
-- Recomputed all base-conversion examples using powers of the base.
-- Checked that each exercise has a corresponding answer-key entry and a solution or model response.
-- Checked that the exercise section is presented before the separate hints, answer key and full solutions.
-- Checked the examples for leading-zero and placeholder distinctions.
-- Checked that base notation uses an explicit subscript when the base is not ten.
+- This is an author self-check, not independent specialist review.
+- No learner testing, classroom trial or learning-effectiveness study has been conducted.
+- The chapter is an introductory treatment; other number systems, decimals, fractions, significant figures and deeper measurement uncertainty are covered later in the book.
+- Final layout, accessibility and specialist review remain outstanding.
 
-## Limitations and remaining checks
-
-- This is an author self-check, not independent verification.
-- No external learner testing, classroom trial or empirical learning-effectiveness study has been conducted.
-- A specialist review of the chapter and exercise set remains desirable.
-- Accessibility and final print-layout checks remain to be performed in the publishing format.
-- The chapter does not yet include commissioned diagrams; text tables and examples carry the explanations for this draft.
-- The wider Arithmetic book scope and sequencing remain under development.
-
-Do not describe this chapter as externally validated or learner-tested.
+Do not describe this chapter as learner-tested or externally validated.
