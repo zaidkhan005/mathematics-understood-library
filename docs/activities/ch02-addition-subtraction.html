@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 2 activities — Addition and subtraction</title>
+<style>
+:root{color-scheme:light;--ink:#172033;--muted:#526176;--line:#d6deea;--paper:#f5f8fc;--card:#fff;--blue:#1d4ed8;--bluebg:#eff6ff;--green:#166534;--greenbg:#f0fdf4;--red:#991b1b;--redbg:#fef2f2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}main{max-width:900px;margin:auto;padding:28px 18px 60px}a{color:var(--blue)}.eyebrow{font-weight:800;letter-spacing:.08em;color:var(--blue);font-size:.82rem}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.12;margin:.4rem 0}h2{font-size:1.32rem;margin:0 0 9px;line-height:1.3}.lead{color:var(--muted);margin-bottom:26px}.activity{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:18px 0}.question{font-size:1.06rem;font-weight:650}.choices{display:grid;gap:9px;margin:15px 0}.choice{display:flex;gap:10px;align-items:flex-start;padding:11px;border:1px solid var(--line);border-radius:12px}.choice input{margin-top:6px;accent-color:var(--blue)}button{border:0;border-radius:10px;background:var(--blue);color:#fff;font:inherit;font-weight:700;padding:11px 17px;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}.feedback{margin-top:14px;padding:13px 15px;border-radius:12px;background:var(--bluebg);color:#1e3a8a;min-height:52px}.feedback.good{background:var(--greenbg);color:var(--green)}.feedback.bad{background:var(--redbg);color:var(--red)}.diagram{width:100%;height:auto;display:block;margin:14px auto;border:1px solid var(--line);border-radius:12px;background:#fff}.inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin:14px 0}.field label{display:block;font-weight:650;font-size:.92rem;margin-bottom:4px}.field input{width:100%;font:inherit;padding:10px 11px;border:1px solid #aebbd0;border-radius:10px;background:#fff}.rows{display:grid;gap:13px}.route{border:1px solid var(--line);border-radius:12px;padding:14px}.route strong{display:block;margin-bottom:8px}.fallback{font-size:.95rem;color:var(--muted);border-top:1px solid var(--line);margin-top:16px;padding-top:12px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}footer{margin-top:28px;color:var(--muted);font-size:.95rem}@media(max-width:520px){.activity{padding:16px}}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">MATHEMATICS, UNDERSTOOD · ARITHMETIC</p>
+<h1>Chapter 2 activities</h1>
+<p class="lead">Do not rush to the written method. First think about the quantities, the objects and what the operation is doing.</p>
+
+<section class="activity" aria-labelledby="mistake-title">
+<h2 id="mistake-title">1. Find the mistake</h2>
+<p class="question">A learner works out 38 + 27 and writes 515. What went wrong?</p>
+<fieldset class="choices">
+<legend class="sr-only">Choose the explanation</legend>
+<label class="choice"><input type="radio" name="mistake" value="a"> They added the tens and ones correctly, then placed the answers side by side instead of regrouping.</label>
+<label class="choice"><input type="radio" name="mistake" value="b"> They should have subtracted instead of added.</label>
+<label class="choice"><input type="radio" name="mistake" value="c"> The 3 in 38 means 3 ones.</label>
+</fieldset>
+<button type="button" id="mistake-check">Check my reasoning</button>
+<div class="feedback" id="mistake-feedback" role="status" aria-live="polite">Choose an explanation first.</div>
+<noscript><p class="fallback">Without JavaScript: option A is correct. 8 + 7 = 15 ones, which is 1 ten and 5 ones. Add that ten to the 3 tens and 2 tens: 3 + 2 + 1 = 6 tens. Therefore 38 + 27 = 65.</p></noscript>
+</section>
+
+<section class="activity" aria-labelledby="negative-title">
+<h2 id="negative-title">2. A real-life negative balance</h2>
+<p class="question">You have ₹7 in your wallet but spend ₹20. What is your balance?</p>
+<fieldset class="choices">
+<legend class="sr-only">Choose your balance</legend>
+<label class="choice"><input type="radio" name="negative" value="13"> ₹13 left</label>
+<label class="choice"><input type="radio" name="negative" value="-13"> −₹13 (you owe ₹13)</label>
+<label class="choice"><input type="radio" name="negative" value="27"> ₹27 left</label>
+</fieldset>
+<button type="button" id="negative-check">Check my answer</button>
+<div class="feedback" id="negative-feedback" role="status" aria-live="polite">Choose an answer first.</div>
+<svg class="diagram" viewBox="0 0 760 235" role="img" aria-labelledby="balance-svg-title balance-svg-desc">
+<title id="balance-svg-title">A wallet balance goes below zero</title><desc id="balance-svg-desc">A balance of seven rupees moves down by twenty rupees, passing zero and ending at negative thirteen rupees.</desc>
+<line x1="70" y1="125" x2="690" y2="125" stroke="#475569" stroke-width="4"/>
+<line x1="442" y1="78" x2="442" y2="166" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M615 90 Q320 8 170 90" fill="none" stroke="#ea580c" stroke-width="5"/>
+<path d="M170 90 l17 -10 v20 z" fill="#ea580c"/>
+<circle cx="615" cy="125" r="9" fill="#2563eb"/><circle cx="170" cy="125" r="9" fill="#dc2626"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#172033"><text x="615" y="58" font-size="20" font-weight="700">Start: ₹7</text><text x="170" y="58" font-size="20" font-weight="700">End: −₹13</text><text x="442" y="195" font-size="18">₹0</text><text x="380" y="30" font-size="18" fill="#c2410c">Spend ₹20</text></g>
+</svg>
+<noscript><p class="fallback">Without JavaScript: ₹7 − ₹20 = −₹13. You are ₹13 short, so you owe ₹13. On a number line, subtracting 20 means moving 20 places left and passing zero.</p></noscript>
+</section>
+
+<section class="activity" aria-labelledby="make-title">
+<h2 id="make-title">3. Experiment: make ₹100 in three different ways</h2>
+<p>Each row can use two or three positive whole numbers. Leave the third box empty when you use only two numbers. Try to make three different combinations.</p>
+<div class="rows" id="make-rows">
+<div class="route"><strong>Way 1</strong><div class="inputs"><div class="field"><label for="m1a">Amount 1 (₹)</label><input id="m1a" inputmode="numeric" type="number" min="1" step="1"></div><div class="field"><label for="m1b">Amount 2 (₹)</label><input id="m1b" inputmode="numeric" type="number" min="1" step="1"></div><div class="field"><label for="m1c">Amount 3 (₹, optional)</label><input id="m1c" inputmode="numeric" type="number" min="1" step="1"></div></div></div><div class="route"><strong>Way 2</strong><div class="inputs"><div class="field"><label for="m2a">Amount 1 (₹)</label><input id="m2a" inputmode="numeric" type="number" min="1" step="1"></div><div class="field"><label for="m2b">Amount 2 (₹)</label><input id="m2b" inputmode="numeric" type="number" min="1" step="1"></div><div class="field"><label for="m2c">Amount 3 (₹, optional)</label><input id="m2c" inputmode="numeric" type="number" min="1" step="1"></div></div></div><div class="route"><strong>Way 3</strong><div class="inputs"><div class="field"><label for="m3a">Amount 1 (₹)</label><input id="m3a" inputmode="numeric" type="number" min="1" step="1"></div><div class="field"><label for="m3b">Amount 2 (₹)</label><input id="m3b" inputmode="numeric" type="number" min="1" step="1"></div><div class="field"><label for="m3c">Amount 3 (₹, optional)</label><input id="m3c" inputmode="numeric" type="number" min="1" step="1"></div></div></div>
+</div>
+<button type="button" id="make-check">Check my three ways</button>
+<div class="feedback" id="make-feedback" role="status" aria-live="polite">Enter three different combinations that total ₹100.</div>
+<noscript><p class="fallback">Without JavaScript, possible combinations include ₹40 + ₹60, ₹73 + ₹27, and ₹25 + ₹35 + ₹40. Try to create three different combinations and add each one to check it.</p></noscript>
+</section>
+
+<section class="activity" aria-labelledby="route-title">
+<h2 id="route-title">4. Experiment: travel from 100 to 37</h2>
+<p>Use one or two subtractions for each route. Put 0 in the second box if you use a single subtraction. Find two different routes.</p>
+<div class="rows">
+<div class="route"><strong>Route A</strong><div class="inputs"><div class="field"><label for="ra">Subtract first</label><input id="ra" type="number" min="0" step="1"></div><div class="field"><label for="rb">Subtract second (or 0)</label><input id="rb" type="number" min="0" step="1"></div></div></div>
+<div class="route"><strong>Route B</strong><div class="inputs"><div class="field"><label for="rc">Subtract first</label><input id="rc" type="number" min="0" step="1"></div><div class="field"><label for="rd">Subtract second (or 0)</label><input id="rd" type="number" min="0" step="1"></div></div></div>
+</div>
+<button type="button" id="route-check">Check both routes</button>
+<div class="feedback" id="route-feedback" role="status" aria-live="polite">Each route must subtract a total of 63, and the routes must be different.</div>
+<noscript><p class="fallback">Without JavaScript: one route is 100 − 63 = 37. Another is 100 − 60 − 3 = 37. Other routes are possible as long as the total removed is 63.</p></noscript>
+</section>
+<footer><a href="../index.html">← All activities</a> · <a href="https://github.com/zaidkhan005/mathematics-understood-library/blob/main/books/arithmetic/chapters/02-addition-and-subtraction.md">Read the Chapter 2 lesson</a></footer>
+</main>
+<script>
+function val(name){return document.querySelector('input[name="'+name+'"]:checked')?.value||null}
+function show(id,msg,type){const e=document.getElementById(id);e.textContent=msg;e.className='feedback '+(type||'')}
+function number(id){const raw=document.getElementById(id).value;return raw===''?null:Number(raw)}
+document.getElementById('mistake-check').addEventListener('click',()=>{const v=val('mistake');if(!v)return show('mistake-feedback','Choose an explanation first.','bad');if(v==='a')show('mistake-feedback','Exactly. The learner wrote 3 + 2 = 5 and 8 + 7 = 15 side by side. But 15 ones are 1 ten and 5 ones. That extra ten must join the tens: 3 + 2 + 1 = 6. So the correct sum is 65.','good');else show('mistake-feedback','Look at the place values. The 3 means 3 tens and the 8 means 8 ones. The mistake is about how the two columns were combined, not about choosing subtraction.','bad')});
+document.getElementById('negative-check').addEventListener('click',()=>{const v=val('negative');if(!v)return show('negative-feedback','Choose an answer first.','bad');if(v==='-13')show('negative-feedback','Correct. ₹7 − ₹20 = −₹13. The minus sign tells us the balance is below zero: you are ₹13 short and owe that amount.','good');else show('negative-feedback','Not quite. You spent ₹20 but had only ₹7. The extra ₹13 is not money left over; it is money you still owe.','bad')});
+document.getElementById('make-check').addEventListener('click',()=>{const ways=[];for(let i=1;i<=3;i++){const a=number('m'+i+'a'),b=number('m'+i+'b'),c=number('m'+i+'c');if(a===null||b===null||a<=0||b<=0||!Number.isInteger(a)||!Number.isInteger(b)||(c!==null&&(c<=0||!Number.isInteger(c))))return show('make-feedback','Each way needs two positive whole numbers. The third amount is optional, but if used it must also be a positive whole number.','bad');ways.push([a,b,...(c===null?[]:[c])])}if(ways.some(w=>w.reduce((s,n)=>s+n,0)!==100))return show('make-feedback','At least one row does not total ₹100. Add the amounts in each row and adjust it.','bad');const keys=ways.map(w=>w.slice().sort((a,b)=>a-b).join('+'));if(new Set(keys).size!==3)return show('make-feedback','All three rows make ₹100, but at least two combinations are the same. Find three genuinely different ways.','bad');show('make-feedback','Excellent. All three combinations are different and each totals ₹100. You have found three valid decompositions of the same amount.','good')});
+document.getElementById('route-check').addEventListener('click',()=>{const a=number('ra'),b=number('rb'),c=number('rc'),d=number('rd');if([a,b,c,d].some(v=>v===null||!Number.isInteger(v)||v<0))return show('route-feedback','Enter whole numbers in all four boxes. Use 0 for an unused second subtraction.','bad');if(a+b!==63||c+d!==63)return show('route-feedback','Not both routes reach 37 yet. Starting at 100, the total subtracted must be 63.','bad');if(a===c&&b===d||a===d&&b===c)return show('route-feedback','Both routes use the same subtraction amounts. Change one route so the methods are genuinely different.','bad');show('route-feedback','Both routes work: 100 − '+a+' − '+b+' = 37, and 100 − '+c+' − '+d+' = 37. Different steps can lead to the same result.','good')});
+</script>
+</body>
+</html>
