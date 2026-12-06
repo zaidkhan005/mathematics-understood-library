@@ -12,8 +12,8 @@
 - Reworked the Challenge-level rounding items to test midpoint reasoning, the round-half-up convention and error analysis rather than relying only on routine rounding calculations.
 - Checked the new rounding intervals, including 245–254 for 250 to the nearest ten and 31,500–32,499 for 32,000 to the nearest thousand.
 - Checked the individual-number estimation examples and removed estimates of sums and differences from this chapter so those are taught after the operations in Chapter 2.
-- Reorganised the 60 exercise questions into three difficulty levels of 20 questions each: Basic, Intermediate and Challenge.
-- Checked that the questions, hints, answer-key entries and full solutions were renumbered together and still match.
+- Grouped the 60 exercise questions by topic, with Basic, Intermediate and Challenge levels inside each topic.
+- Checked that all questions, hints, answer-key entries and full solutions were reordered together and remain matched.
 - Checked the expandable lesson activities for matching prompts and answers.
 
 ## Limitations
