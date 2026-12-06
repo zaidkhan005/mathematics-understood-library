@@ -1564,7 +1564,7 @@ The constructed numeral is the smallest possible because its first digit is the 
 \boxed{203,465}.
 \]
 
-It ends in 5 and is therefore divisible by 5.
+It ends in 5, as required.
 
 **60. Express decimal 100 in another base**
 
