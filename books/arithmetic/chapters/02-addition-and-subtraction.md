@@ -8,7 +8,11 @@ Now imagine you spend 5 coins. How many are left?
 
 The first question uses **addition**. The second uses **subtraction**. These two operations are closely connected: adding can undo subtraction, and subtracting can undo addition.
 
-Try answering both questions before reading on.
+Try answering both questions before reading on. We will begin with coins and movement on a number line. Written column methods come later, after you have seen what the operations do.
+
+![A child has twelve one-rupee coins, receives five more and then spends five](../figures/ch02-coins-everyday.svg)
+
+*Figure 1. The coins make the quantities visible: ₹12 + ₹5 = ₹17, then ₹17 − ₹5 = ₹12.*
 
 On a number line, adding 5 moves five steps to the right. Subtracting 5 moves five steps back:
 
@@ -37,7 +41,7 @@ If one box has 8 pencils and another has 6 pencils, the total is:
 8+6=14
 \]
 
-The numbers being added are called **addends**. The answer is called the **sum**.
+The numbers being added are called **addends**. The answer is called the **sum**. The pencil picture below shows this with real objects before we write a column calculation.
 
 ### Subtraction can take away or compare
 
@@ -202,17 +206,27 @@ No. Order matters in subtraction:
 14-6=8,\qquad6-14=-8.
 \]
 
-The second answer is negative eight. It is not a whole number greater than or equal to zero. For now, most of our subtraction examples will have zero or a positive whole-number answer. We will study negative numbers properly later.
+The second answer is negative eight. A negative answer is below zero. You can see why in a money situation: if you have ₹6 but must pay ₹14, you are ₹8 short. Your balance is −₹8, meaning you owe ₹8.
+
+Try the same idea with ₹7 − ₹20. You move down by ₹20 from a balance of ₹7, pass zero and end at −₹13.
+
+![A wallet balance of seven rupees moves down by twenty rupees to minus thirteen](../figures/ch02-negative-balance.svg)
+
+*Figure 3. A negative balance is not money left in the wallet; it records what is owed.*
+
+We will study negative numbers more fully later, but for now remember that subtraction can take a number below zero.
 
 <details>
 <summary>Try this: can you swap the numbers?</summary>
 <p>Does 20 − 7 give the same answer as 7 − 20?</p>
-<p><strong>Answer:</strong> No. 20 − 7 = 13, but 7 − 20 = −13. The answers are different. The second answer is negative, which we will study more fully later.</p>
+<p><strong>Answer:</strong> No. 20 − 7 = 13, but 7 − 20 = −13. On a number line, starting at 7 and moving 20 places left takes you 13 places below zero. In a money situation, it means you owe ₹13.</p>
 </details>
 
 ---
 
 ## 4. Add whole numbers
+
+You have already seen addition with real objects: pencils in two boxes, or coins in a wallet. Before using columns, try to understand the quantities and how they fit together. You can draw objects, make groups or break each number into hundreds, tens and ones.
 
 ### Add the same places together
 
@@ -254,6 +268,8 @@ Write the numbers so the ones are under ones, tens under tens and hundreds under
 The columns must line up because 3 ones must be added to 6 ones, not to 5 tens.
 
 ### What if a column adds to 10 or more?
+
+Imagine a school store receives 438 notebooks and then 276 more. Ten loose notebooks can be tied into one bundle; ten bundles can be packed into a box of one hundred. The amount does not change when we exchange ten smaller units for one larger unit.
 
 Try:
 
@@ -309,7 +325,9 @@ You are not creating extra value. You are writing the same amount in a different
 
 ### Small activity
 
-Calculate 268 + 157. Before checking the answer, estimate it: is it near 300, 400 or 500?
+Before calculating, predict whether 268 + 157 is closer to 400 or 500. Then calculate it. Can you explain your prediction?
+
+**Find the mistake:** A learner writes 38 + 27 = 515. What did they do wrong? Try the [interactive error-spotting activity](https://zaidkhan005.github.io/mathematics-understood-library/activities/ch02-addition-subtraction.html#mistake-title) before opening the explanation.
 
 <details>
 <summary>Check your answer</summary>
@@ -319,6 +337,12 @@ Calculate 268 + 157. Before checking the answer, estimate it: is it near 300, 40
 ---
 
 ## 5. Subtract whole numbers
+
+Before using columns, think about the objects you have and what you need to remove. If a school has 532 exercise books and sends 178 to another school, we need to find how many remain. A drawing with hundreds, tens and ones can show the exchanges before any written column method is used.
+
+![Base-ten blocks show how to exchange while calculating 532 minus 178](../figures/ch02-subtraction-532-178.svg)
+
+*Figure 4. First exchange one hundred for ten tens. Then exchange one ten for ten ones. The blocks show the same total in a different grouping.*
 
 Subtraction works with the same place values. Sometimes we need to **exchange** one larger unit for ten smaller units.
 
@@ -483,7 +507,9 @@ You can change the order and grouping in addition because of its properties.
 
 ### Investigate: make 100
 
-Find at least four different ways to make 100 using two or three positive whole numbers. Try to find one way that uses three numbers and one way that is not based on two numbers that end in zero.
+Find at least four different ways to make 100 using two or three positive whole numbers. Try to create your own combinations before opening the examples. Can you make one with two numbers, one with three numbers and one that uses no multiples of ten?
+
+**Try the interactive experiment:** [Make ₹100 in three different ways](https://zaidkhan005.github.io/mathematics-understood-library/activities/ch02-addition-subtraction.html#make-title). Try to find one way that uses three numbers and one way that is not based on two numbers that end in zero.
 
 <details>
 <summary>Show some possible answers</summary>
@@ -492,7 +518,9 @@ Find at least four different ways to make 100 using two or three positive whole 
 
 ### Investigate: travel from 100 to 37
 
-Find two different subtraction routes from 100 to 37. One route might use a single subtraction. Another might use two or more steps.
+Find two different subtraction routes from 100 to 37. Imagine you have ₹100 and spend money in one or two purchases until ₹37 remains. How much have you spent altogether? Can you split that spending in different ways?
+
+**Try the interactive experiment:** [Find two routes from 100 to 37](https://zaidkhan005.github.io/mathematics-understood-library/activities/ch02-addition-subtraction.html#route-title). One route might use a single subtraction. Another might use two or more steps.
 
 <details>
 <summary>Show two possible routes</summary>
@@ -591,6 +619,12 @@ The check does not replace careful calculation, but it can reveal many mistakes.
 
 ---
 
+## Interactive practice
+
+The lesson activities above let you pause and predict. For choices with immediate feedback, multi-attempt experiments and explanations that respond to your answers, open the [Chapter 2 interactive activities](https://zaidkhan005.github.io/mathematics-understood-library/activities/ch02-addition-subtraction.html). They include error spotting, negative balances, making ₹100 in different ways and reaching 37 from 100 by different subtraction routes.
+
+If the learning site is not yet published, the same activity files are in [the repository's docs/activities folder](../../../docs/activities/).
+
 ## What you should now be able to do
 
 You should be able to add, subtract, regroup, find a missing number and check one operation using the other. You should also know when units need to be changed before calculating.
@@ -601,11 +635,11 @@ The important point is not to follow a column rule blindly. Know what each digit
 
 # End-of-Chapter Problems
 
-Questions are grouped by topic. Within each topic, complete Level 1 before Level 2, and Level 2 before Level 3. Move on when you can explain your reasoning, not just reach an answer.
+Questions are grouped by topic. Within each topic, begin with Core practice, continue with Independent practice, and then try the Challenges. The aim is to understand and explain, not simply finish a fixed number of calculations. Move on when you can explain your reasoning, not just reach an answer.
 
 ## Topic 1 — Understanding addition and subtraction
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **1.** In 18 + 27 = 45, name the two addends and the sum.
 
@@ -623,19 +657,19 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **8.** Write two subtraction facts that go with 8 + 6 = 14.
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **9.** Complete: 35 + □ = 80.
 
 **10.** Does 20 − 7 give the same answer as 7 − 20? Give both answers and explain what the negative sign means in the second answer.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **11.** A learner says that 14 − 6 and 6 − 14 must be equal because addition can be done in any order. Is the learner correct? Explain.
 
 ## Topic 2 — Addition: written methods, properties and mental strategies
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **12.** Calculate 243 + 156.
 
@@ -649,7 +683,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **17.** Create three addends that total 1,000, with one of the addends equal to zero.
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **18.** Calculate 3,408 + 2,195.
 
@@ -665,7 +699,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **24.** Explain why the 4 in 45 must be placed in the tens column when adding 45 to 302.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **25.** Calculate 205,019 + 34,982.
 
@@ -677,13 +711,13 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 ## Topic 3 — Subtraction: written methods and exchanging
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **29.** Calculate 568 − 243.
 
 **30.** Calculate 1,000 − 1.
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **31.** Calculate 532 − 178.
 
@@ -699,7 +733,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **37.** Calculate 4,000 − 2,675, then check your answer by addition.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **38.** A learner says 20,000 − 8,750 = 12,250. Check the calculation and explain the mistake.
 
@@ -709,7 +743,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 ## Topic 4 — Missing numbers, estimation and checking
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **41.** Find the missing number: 3,458 + □ = 5,000.
 
@@ -719,7 +753,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **44.** A number minus 125 equals 375. What is the number?
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **45.** Calculate 450 + 225 − 175.
 
@@ -731,7 +765,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **49.** Estimate 6,203 − 2,088 by rounding to the nearest hundred. Then calculate the exact difference.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **50.** Check 243 + 156 = 399 using subtraction.
 
@@ -739,7 +773,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 ## Topic 5 — Measurement and everyday problems
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **52.** You have 84 cards and give 29 away. How many remain?
 
@@ -749,7 +783,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **55.** Add 3 kilograms and 750 grams. Give the answer in grams.
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **56.** A meeting lasts 2 hours and 45 minutes. Give the total time in minutes.
 
@@ -757,7 +791,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **58.** Three items cost 498, 503 and 1,008 currency units. Find the exact total.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **59.** A rope is 5 metres long. A piece of 2 metres 35 centimetres is cut off. How much rope remains? Give the answer in centimetres.
 
