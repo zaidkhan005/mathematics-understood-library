@@ -634,433 +634,365 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **1.** Four bags contain 3 oranges each. How many oranges are there altogether?
 
-**2.** Write 6 + 6 + 6 + 6 + 6 as a multiplication statement. Find the total.
+**2.** Calculate 6 × 4 by writing it as repeated addition.
 
-**3.** Calculate 6 × 4 by writing it as repeated addition.
-
-**4.** An egg tray has 3 rows with 5 eggs in each row. How many eggs are there?
+**3.** An egg tray has 3 rows with 5 eggs in each row. How many eggs are there?
 
 ### Level 2 — Independent practice
 
-**5.** Write 7 equal groups of 2 as a multiplication statement and as repeated addition.
+**4.** Write 7 equal groups of 2 as a multiplication statement and as repeated addition.
 
-**6.** Draw an array with 4 rows and 6 columns. Write both multiplication facts for it.
+**5.** Draw an array with 4 rows and 6 columns. Write both multiplication facts for it.
 
-**7.** How many groups of 5 can be made from 35 objects?
+**6.** How many groups of 5 can be made from 35 objects?
 
-**8.** Find the missing factor: □ × 8 = 56.
+**7.** Find the missing factor: □ × 8 = 56.
 
 ### Level 3 — Challenges
 
-**9.** Explain why an array with 3 rows of 4 has the same total as an array with 4 rows of 3. Use a sketch or words.
+**8.** Explain why an array with 3 rows of 4 has the same total as an array with 4 rows of 3. Use a sketch or words.
 
-**10.** A hall has 6 rows of seats, with 8 seats in each row. Write a multiplication statement and explain what each factor means.
+**9.** A hall has 6 rows of seats, with 8 seats in each row. Write a multiplication statement and explain what each factor means.
 
-**11.** Show two different rectangular arrays that each contain 18 dots. Write the multiplication statement for each.
+**10.** Show two different rectangular arrays that each contain 18 dots. Write the multiplication statement for each.
 
-**12.** Write a situation that uses 3 + 4 and a different situation that uses 3 × 4. Explain how the situations differ.
+**11.** Write a situation that uses 3 + 4 and a different situation that uses 3 × 4. Explain how the situations differ.
 
 ## Topic 2 — Multiplication rules and mental methods
 
 ### Level 1 — Core practice
 
-**13.** Calculate 7 × 5.
+**12.** Calculate 7 × 5.
 
-**14.** Calculate 9 × 0.
+**13.** Calculate 9 × 0.
 
-**15.** Calculate 30 × 4.
-
-**16.** Calculate 25 × 4 using a mental method.
+**14.** Calculate 25 × 4 using a mental method.
 
 ### Level 2 — Independent practice
 
-**17.** Calculate 6 × 23 by splitting 23 into 20 and 3.
+**15.** Calculate 6 × 23 by splitting 23 into 20 and 3.
 
-**18.** Calculate 38 × 10. Explain what happens to the place values.
-
-**19.** Calculate 54 × 100.
-
-**20.** Calculate 9 × (20 + 3) using the distributive property.
+**16.** Calculate 38 × 10. Explain what happens to the place values.
 
 ### Level 3 — Challenges
 
-**21.** For 2 × 5 × 4, choose a grouping that makes the calculation easy. Show the steps.
+**17.** For 2 × 5 × 4, choose a grouping that makes the calculation easy. Show the steps.
 
-**22.** A learner says 7 × 13 = 70 + 3 = 73. Explain the mistake and find the correct answer.
+**18.** A learner says 7 × 13 = 70 + 3 = 73. Explain the mistake and find the correct answer.
 
-**23.** Explain the difference between multiplying a number by 1 and multiplying it by 0. Use 8 as an example.
+**19.** Explain the difference between multiplying a number by 1 and multiplying it by 0. Use 8 as an example.
 
-**24.** Find the missing factor: 12 × □ = 144. Explain how division helps.
+**20.** Find the missing factor: 12 × □ = 144. Explain how division helps.
 
 ## Topic 3 — Multiplying larger whole numbers
 
 ### Level 1 — Core practice
 
-**25.** Calculate 26 × 3.
+**21.** Calculate 26 × 3.
 
-**26.** Calculate 47 × 5.
+**22.** Calculate 47 × 5.
 
-**27.** Calculate 123 × 4.
-
-**28.** Calculate 308 × 3.
+**23.** Calculate 308 × 3.
 
 ### Level 2 — Independent practice
 
-**29.** Calculate 64 × 12 by splitting 12 into 10 and 2.
+**24.** Calculate 64 × 12 by splitting 12 into 10 and 2.
 
-**30.** Calculate 27 × 14 using an area table or by splitting 14 into 10 and 4.
+**25.** Calculate 43 × 26. Show how you split both numbers into tens and ones.
 
-**31.** Calculate 43 × 26. Show how you split both numbers into tens and ones.
-
-**32.** Calculate 125 × 24. Show a method that makes the calculation manageable.
+**26.** Calculate 125 × 24. Show a method that makes the calculation manageable.
 
 ### Level 3 — Challenges
 
-**33.** A rectangular floor is 24 metres long and 13 metres wide. Find its area.
+**27.** A learner calculates 36 × 4 = 124. Find the mistake and give the correct answer.
 
-**34.** A learner calculates 36 × 4 = 124. Find the mistake and give the correct answer.
+**28.** Calculate 205 × 16 by splitting 16 into 10 and 6.
 
-**35.** Calculate 205 × 16 by splitting 16 into 10 and 6.
-
-**36.** A rectangle is 36 centimetres long and 16 centimetres wide. Find its area and show two partial products.
+**29.** A rectangle is 36 centimetres long and 16 centimetres wide. Find its area and show two partial products.
 
 ## Topic 4 — Division: sharing, grouping and remainders
 
 ### Level 1 — Core practice
 
-**37.** Share 15 sweets equally among 3 children. How many does each child get?
+**30.** Share 15 sweets equally among 3 children. How many does each child get?
 
-**38.** Calculate 32 ÷ 8.
+**31.** You have 28 apples. Each box holds 4 apples. How many full boxes can you fill?
 
-**39.** You have 28 apples. Each box holds 4 apples. How many full boxes can you fill?
-
-**40.** There are 24 students. They form 6 equal teams. How many students are in each team?
+**32.** There are 24 students. They form 6 equal teams. How many students are in each team?
 
 ### Level 2 — Independent practice
 
-**41.** Calculate 17 ÷ 5. Give the quotient and remainder.
+**33.** Calculate 17 ÷ 5. Give the quotient and remainder.
 
-**42.** Calculate 38 ÷ 4. Give the quotient and remainder.
+**34.** Calculate 38 ÷ 4. Give the quotient and remainder.
 
-**43.** Calculate 144 ÷ 3.
-
-**44.** Calculate 248 ÷ 4.
+**35.** Calculate 248 ÷ 4.
 
 ### Level 3 — Challenges
 
-**45.** Calculate 735 ÷ 5. Check your answer by multiplication.
+**36.** Calculate 735 ÷ 5. Check your answer by multiplication.
 
-**46.** Calculate 864 ÷ 6. Show how you exchange hundreds and tens.
+**37.** Calculate 864 ÷ 6. Show how you exchange hundreds and tens.
 
-**47.** Twenty-nine people need cars. Each car can carry 4 people. What is the smallest number of cars needed?
+**38.** Twenty-nine people need cars. Each car can carry 4 people. What is the smallest number of cars needed?
 
-**48.** There are 53 pencils. Each packet holds 6 pencils. How many full packets can be made, and how many pencils remain?
+**39.** What is 0 ÷ 8? Why is 8 ÷ 0 not defined?
 
-**49.** What is 0 ÷ 8? Why is 8 ÷ 0 not defined?
-
-**50.** In 23 ÷ 5 = 4 remainder 3, explain why the remainder cannot be 5 or more.
+**40.** In 23 ÷ 5 = 4 remainder 3, explain why the remainder cannot be 5 or more.
 
 ## Topic 5 — Using, estimating and checking multiplication and division
 
 ### Level 1 — Core practice
 
-**51.** Check 8 × 7 = 56 using division. Write one division fact.
+**41.** Check 8 × 7 = 56 using division. Write one division fact.
 
-**52.** Check 72 ÷ 9 = 8 using multiplication.
+**42.** Check 72 ÷ 9 = 8 using multiplication.
 
-**53.** An assembly hall has 8 rows of 6 chairs. Three chairs are removed. How many chairs remain?
+**43.** An assembly hall has 8 rows of 6 chairs. Three chairs are removed. How many chairs remain?
 
 ### Level 2 — Independent practice
 
-**54.** Estimate 31 × 19 by rounding to nearby tens. Then find the exact product.
+**44.** Estimate 31 × 19 by rounding to nearby tens. Then find the exact product.
 
-**55.** Estimate 804 ÷ 4 using a nearby easy number. Then find the exact quotient.
-
-**56.** A library shares 168 books equally among 7 shelves. How many books go on each shelf? Check your answer.
+**45.** A library shares 168 books equally among 7 shelves. How many books go on each shelf? Check your answer.
 
 ### Level 3 — Challenges
 
-**57.** A baker has 125 biscuits and puts 12 in each box. How many full boxes can be filled, and how many biscuits remain?
+**46.** A baker has 125 biscuits and puts 12 in each box. How many full boxes can be filled, and how many biscuits remain?
 
-**58.** Three buses each carry 48 students. At a stop, 17 students get off. How many students remain on the buses?
+**47.** Three buses each carry 48 students. At a stop, 17 students get off. How many students remain on the buses?
 
-**59.** A school buys 15 packs of 8 notebooks and gives 27 notebooks to a classroom. How many notebooks are left?
+**48.** Create a short everyday problem that needs both multiplication and division. Solve it and check the answer.
 
-**60.** Create a short everyday problem that needs both multiplication and division. Solve it and check the answer.
+**49.** Draw arrays for 4 × 6 and 6 × 4. Label the rows and columns. Explain why both arrays contain the same number of dots.
 
-**61.** Draw arrays for 4 × 6 and 6 × 4. Label the rows and columns. Explain why both arrays contain the same number of dots.
+**50.** Draw two diagrams for 18 ÷ 3: one showing 18 shared among 3 people, and one showing groups of 3 made from 18. Explain what the answer 6 means in each diagram.
 
-**62.** Draw two diagrams for 18 ÷ 3: one showing 18 shared among 3 people, and one showing groups of 3 made from 18. Explain what the answer 6 means in each diagram.
-
-**63.** Draw an area model for 24 × 13 by splitting 24 into 20 + 4 and 13 into 10 + 3. Label all four smaller areas and find the total.
+**51.** Draw an area model for 24 × 13 by splitting 24 into 20 + 4 and 13 into 10 + 3. Label all four smaller areas and find the total.
 
 ---
 
 # Hints
 
+
 1. Count 3 in each of the 4 equal groups.
-2. Count how many sixes are being added.
-3. Think of six groups, with four in every group.
-4. Use rows as groups and count the eggs in one row.
-5. The first factor tells how many groups there are.
-6. Count the rows first, then count the columns.
-7. Ask how many times 5 fits into 35.
-8. Think of the number that multiplied by 8 gives 56.
-9. Imagine turning the same rectangular array so the rows become columns.
-10. One factor counts the rows. The other counts seats in each row.
-11. Try making one array with 2 rows, then another with 3 rows.
-12. Addition joins two amounts. Multiplication joins equal groups.
-13. You can think of 7 groups of 5.
-14. A group containing nothing has how many objects?
-15. Think of 30 as 3 tens.
-16. Think of four quarters making one whole hundred.
-17. Multiply 6 by each part, then add the two products.
-18. Each digit becomes worth ten times as much.
-19. Each digit moves two places to the left in value.
-20. Multiply 9 by 20 and by 3 separately.
-21. Look for two factors that make a round number.
-22. The 13 was split into 10 and 3. Both parts must be multiplied by 7.
-23. Think about one group of 8 and zero groups of 8.
-24. Ask 144 divided by 12 gives what number?
-25. Multiply 20 by 3 and 6 by 3, then combine.
-26. Multiply the ones first. Remember that 35 ones can be regrouped as tens and ones.
-27. Split 123 into 100, 20 and 3.
-28. Multiply the ones, then remember the zero in the tens place.
-29. Find 64 × 10 and 64 × 2, then add.
-30. Work out 27 × 10 and 27 × 4 separately.
-31. Use 26 = 20 + 6, then multiply 43 by each part.
-32. Split 24 into 20 and 4.
-33. Area of a rectangle is the number of square units in its rows and columns. Multiply the side lengths.
-34. Multiply 4 by 6 ones first. What do 24 ones make?
-35. Find 205 × 10 and 205 × 6 separately.
-36. Split one side into 30 and 6, and multiply each by 16.
-37. Divide the total into 3 equal groups.
-38. Think of the multiplication fact with 8 that gives 32.
-39. Find how many groups of 4 fit into 28.
-40. Divide the students into 6 equal groups.
-41. Find the largest multiple of 5 that does not go above 17.
-42. Use the largest multiple of 4 that is no greater than 38.
-43. Share 1 hundred, 4 tens and 4 ones equally among 3 groups.
-44. Think of 2 hundreds as 20 tens, then include the 4 tens.
-45. Share the hundreds, tens and ones, or use a written division method.
-46. After sharing the 8 hundreds, exchange the hundreds left over into tens.
-47. Find the number of full groups of 4 and check whether anyone is left over.
-48. Divide 53 by 6 and interpret the remainder.
-49. Use the multiplication check: divisor times quotient gives the dividend.
-50. If 5 or more objects remain, could you make another group of 5?
-51. Divide the product by one of the factors.
-52. Multiply the quotient by the divisor.
-53. First find the total chairs. Then subtract the 3 removed.
-54. Use 30 and 20 for a quick estimate. For the exact answer, multiply 31 by 20 and subtract 31.
-55. Use 800 ÷ 4 for the estimate.
-56. Find a number that multiplied by 7 gives 168.
-57. Find the largest multiple of 12 that does not exceed 125.
-58. Find the total students first, then subtract those who get off.
-59. Find the total in all packs first, then subtract the notebooks given away.
-60. Choose equal groups, then ask either for the total or for an equal share. Use the opposite operation to check.
-61. Draw four rows of six dots, then six rows of four dots. Count the dots in either arrangement.
-62. For sharing, divide the 18 objects into 3 equal groups. For grouping, place 3 objects in each group until all 18 are used.
-63. The four rectangles come from multiplying each part of 24 by each part of 13.
+2. Think of six groups, with four in every group.
+3. Use rows as groups and count the eggs in one row.
+4. The first factor tells how many groups there are.
+5. Count the rows first, then count the columns.
+6. Ask how many times 5 fits into 35.
+7. Think of the number that multiplied by 8 gives 56.
+8. Imagine turning the same rectangular array so the rows become columns.
+9. One factor counts the rows. The other counts seats in each row.
+10. Try making one array with 2 rows, then another with 3 rows.
+11. Addition joins two amounts. Multiplication joins equal groups.
+12. You can think of 7 groups of 5.
+13. A group containing nothing has how many objects?
+14. Think of four quarters making one whole hundred.
+15. Multiply 6 by each part, then add the two products.
+16. Each digit becomes worth ten times as much.
+17. Look for two factors that make a round number.
+18. The 13 was split into 10 and 3. Both parts must be multiplied by 7.
+19. Think about one group of 8 and zero groups of 8.
+20. Ask 144 divided by 12 gives what number?
+21. Multiply 20 by 3 and 6 by 3, then combine.
+22. Multiply the ones first. Remember that 35 ones can be regrouped as tens and ones.
+23. Multiply the ones, then remember the zero in the tens place.
+24. Find 64 × 10 and 64 × 2, then add.
+25. Use 26 = 20 + 6, then multiply 43 by each part.
+26. Split 24 into 20 and 4.
+27. Multiply 4 by 6 ones first. What do 24 ones make?
+28. Find 205 × 10 and 205 × 6 separately.
+29. Split one side into 30 and 6, and multiply each by 16.
+30. Divide the total into 3 equal groups.
+31. Find how many groups of 4 fit into 28.
+32. Divide the students into 6 equal groups.
+33. Find the largest multiple of 5 that does not go above 17.
+34. Use the largest multiple of 4 that is no greater than 38.
+35. Think of 2 hundreds as 20 tens, then include the 4 tens.
+36. Share the hundreds, tens and ones, or use a written division method.
+37. After sharing the 8 hundreds, exchange the hundreds left over into tens.
+38. Find the number of full groups of 4 and check whether anyone is left over.
+39. Use the multiplication check: divisor times quotient gives the dividend.
+40. If 5 or more objects remain, could you make another group of 5?
+41. Divide the product by one of the factors.
+42. Multiply the quotient by the divisor.
+43. First find the total chairs. Then subtract the 3 removed.
+44. Use 30 and 20 for a quick estimate. For the exact answer, multiply 31 by 20 and subtract 31.
+45. Find a number that multiplied by 7 gives 168.
+46. Find the largest multiple of 12 that does not exceed 125.
+47. Find the total students first, then subtract those who get off.
+48. Choose equal groups, then ask either for the total or for an equal share. Use the opposite operation to check.
+49. Draw four rows of six dots, then six rows of four dots. Count the dots in either arrangement.
+50. For sharing, divide the 18 objects into 3 equal groups. For grouping, place 3 objects in each group until all 18 are used.
+51. The four rectangles come from multiplying each part of 24 by each part of 13.
 
 ---
 
 # Answer Key
 
+
 1. 12 oranges.
-2. 5 × 6 = 30.
-3. 4 + 4 + 4 + 4 + 4 + 4 = 24.
-4. 15 eggs.
-5. 7 × 2 = 14; 2 + 2 + 2 + 2 + 2 + 2 + 2 = 14.
-6. 4 × 6 = 24 and 6 × 4 = 24.
-7. 7 groups.
-8. 7.
-9. Both have 12 objects.
-10. 6 × 8 = 48 seats.
-11. Examples: 2 × 9 = 18 and 3 × 6 = 18.
-12. Example: 3 apples and 4 apples; 3 bags with 4 apples each.
-13. 35.
-14. 0.
-15. 120.
-16. 100.
-17. 138.
-18. 380.
-19. 5,400.
-20. 207.
-21. 40.
-22. 91.
-23. 8 × 1 = 8, while 8 × 0 = 0.
-24. 12.
-25. 78.
-26. 235.
-27. 492.
-28. 924.
-29. 768.
-30. 378.
-31. 1,118.
-32. 3,000.
-33. 312 square metres.
-34. 144.
-35. 3,280.
-36. 576 square centimetres.
-37. 5 sweets.
-38. 4.
-39. 7 boxes.
-40. 4 students.
-41. 3 remainder 2.
-42. 9 remainder 2.
-43. 48.
-44. 62.
-45. 147.
-46. 144.
-47. 8 cars.
-48. 8 full packets and 5 pencils remain.
-49. 0 ÷ 8 = 0. 8 ÷ 0 is undefined.
-50. The remainder must be less than 5.
-51. 56 ÷ 7 = 8 (or 56 ÷ 8 = 7).
-52. 9 × 8 = 72.
-53. 45 chairs.
-54. Estimate: 600; exact product: 589.
-55. Estimate: 200; exact quotient: 201.
-56. 24 books.
-57. 10 full boxes and 5 biscuits remain.
-58. 127 students.
-59. 93 notebooks.
-60. Answers vary. Example: 4 packs hold 6 cards each, and the cards are shared equally among 3 friends. Each friend gets 8 cards.
-61. Both arrays contain 24 dots. The first is 4 rows of 6; the second is 6 rows of 4. Turning the same rectangular arrangement swaps rows and columns but does not add or remove dots.
-62. In the sharing diagram, each of 3 people receives 6 objects. In the grouping diagram, 18 objects make 6 groups of 3. Both use 18 ÷ 3 = 6, but the answer describes a different thing in each situation.
-63. The areas are 20 × 10 = 200, 20 × 3 = 60, 4 × 10 = 40 and 4 × 3 = 12. Add them: 200 + 60 + 40 + 12 = 312. So 24 × 13 = 312.
+2. 4 + 4 + 4 + 4 + 4 + 4 = 24.
+3. 15 eggs.
+4. 7 × 2 = 14; 2 + 2 + 2 + 2 + 2 + 2 + 2 = 14.
+5. 4 × 6 = 24 and 6 × 4 = 24.
+6. 7 groups.
+7. 7.
+8. Both have 12 objects.
+9. 6 × 8 = 48 seats.
+10. Examples: 2 × 9 = 18 and 3 × 6 = 18.
+11. Example: 3 apples and 4 apples; 3 bags with 4 apples each.
+12. 35.
+13. 0.
+14. 100.
+15. 138.
+16. 380.
+17. 40.
+18. 91.
+19. 8 × 1 = 8, while 8 × 0 = 0.
+20. 12.
+21. 78.
+22. 235.
+23. 924.
+24. 768.
+25. 1,118.
+26. 3,000.
+27. 144.
+28. 3,280.
+29. 576 square centimetres.
+30. 5 sweets.
+31. 7 boxes.
+32. 4 students.
+33. 3 remainder 2.
+34. 9 remainder 2.
+35. 62.
+36. 147.
+37. 144.
+38. 8 cars.
+39. 0 ÷ 8 = 0. 8 ÷ 0 is undefined.
+40. The remainder must be less than 5.
+41. 56 ÷ 7 = 8 (or 56 ÷ 8 = 7).
+42. 9 × 8 = 72.
+43. 45 chairs.
+44. Estimate: 600; exact product: 589.
+45. 24 books.
+46. 10 full boxes and 5 biscuits remain.
+47. 127 students.
+48. Answers vary. Example: 4 packs hold 6 cards each, and the cards are shared equally among 3 friends. Each friend gets 8 cards.
+49. Both arrays contain 24 dots. The first is 4 rows of 6; the second is 6 rows of 4. Turning the same rectangular arrangement swaps rows and columns but does not add or remove dots.
+50. In the sharing diagram, each of 3 people receives 6 objects. In the grouping diagram, 18 objects make 6 groups of 3. Both use 18 ÷ 3 = 6, but the answer describes a different thing in each situation.
+51. The areas are 20 × 10 = 200, 20 × 3 = 60, 4 × 10 = 40 and 4 × 3 = 12. Add them: 200 + 60 + 40 + 12 = 312. So 24 × 13 = 312.
 
 ---
 
 # Full Solutions
 
+
 **1.** There are 4 groups of 3, so 4 × 3 = 12 oranges.
 
-**2.** There are five equal groups of 6. So 6 + 6 + 6 + 6 + 6 = 5 × 6 = 30.
+**2.** Six groups of 4 give 4 added six times. The total is 24.
 
-**3.** Six groups of 4 give 4 added six times. The total is 24.
+**3.** There are 3 rows of 5, so 3 × 5 = 15 eggs.
 
-**4.** There are 3 rows of 5, so 3 × 5 = 15 eggs.
+**4.** Seven groups of 2 are written as 7 × 2. Repeated addition gives 14.
 
-**5.** Seven groups of 2 are written as 7 × 2. Repeated addition gives 14.
+**5.** Four rows of six contain 24 objects. Looking down the columns gives six columns of four, also 24.
 
-**6.** Four rows of six contain 24 objects. Looking down the columns gives six columns of four, also 24.
+**6.** Since 7 × 5 = 35, 35 objects make 7 groups of 5.
 
-**7.** Since 7 × 5 = 35, 35 objects make 7 groups of 5.
+**7.** 56 ÷ 8 = 7, so 7 × 8 = 56.
 
-**8.** 56 ÷ 8 = 7, so 7 × 8 = 56.
+**8.** A 3-by-4 array has 3 × 4 = 12 objects. Turn it and it becomes a 4-by-3 array, which has 4 × 3 = 12. No objects are added or removed.
 
-**9.** A 3-by-4 array has 3 × 4 = 12 objects. Turn it and it becomes a 4-by-3 array, which has 4 × 3 = 12. No objects are added or removed.
+**9.** There are 6 equal rows and 8 seats per row. Thus 6 × 8 = 48 seats.
 
-**10.** There are 6 equal rows and 8 seats per row. Thus 6 × 8 = 48 seats.
+**10.** Two rows of nine make 18. Three rows of six also make 18. Both arrangements contain the same total but have different row and column counts.
 
-**11.** Two rows of nine make 18. Three rows of six also make 18. Both arrangements contain the same total but have different row and column counts.
+**11.** For addition, 3 apples plus 4 apples makes 7 apples. For multiplication, 3 bags with 4 apples in each bag make 12 apples. The first joins two amounts; the second counts equal groups.
 
-**12.** For addition, 3 apples plus 4 apples makes 7 apples. For multiplication, 3 bags with 4 apples in each bag make 12 apples. The first joins two amounts; the second counts equal groups.
+**12.** 7 × 5 = 35.
 
-**13.** 7 × 5 = 35.
+**13.** Any number of groups of zero contains zero objects. So 9 × 0 = 0.
 
-**14.** Any number of groups of zero contains zero objects. So 9 × 0 = 0.
+**14.** 25 × 4 = 100 because four groups of 25 make 100.
 
-**15.** 3 tens multiplied by 4 make 12 tens, which is 120.
+**15.** 6 × 23 = 6 × 20 + 6 × 3 = 120 + 18 = 138.
 
-**16.** 25 × 4 = 100 because four groups of 25 make 100.
+**16.** 38 is 3 tens and 8 ones. Multiplying by 10 makes 3 hundreds and 8 tens: 380.
 
-**17.** 6 × 23 = 6 × 20 + 6 × 3 = 120 + 18 = 138.
+**17.** Group 5 and 4 first: 2 × (5 × 4) = 2 × 20 = 40.
 
-**18.** 38 is 3 tens and 8 ones. Multiplying by 10 makes 3 hundreds and 8 tens: 380.
+**18.** The learner multiplied 7 by 10 but forgot to multiply 7 by 3. The correct calculation is 70 + 21 = 91.
 
-**19.** 54 × 100 = 5,400.
+**19.** One group of 8 still contains 8. Zero groups contain nothing. Therefore 8 × 1 = 8 and 8 × 0 = 0.
 
-**20.** 9 × (20 + 3) = 9 × 20 + 9 × 3 = 180 + 27 = 207.
+**20.** 144 ÷ 12 = 12, so 12 × 12 = 144.
 
-**21.** Group 5 and 4 first: 2 × (5 × 4) = 2 × 20 = 40.
+**21.** 26 × 3 = 20 × 3 + 6 × 3 = 60 + 18 = 78.
 
-**22.** The learner multiplied 7 by 10 but forgot to multiply 7 by 3. The correct calculation is 70 + 21 = 91.
+**22.** 5 × 7 = 35 ones. Write 5 ones and regroup 3 tens. Then 5 × 4 tens = 20 tens; add 3 tens to get 23 tens. The product is 235.
 
-**23.** One group of 8 still contains 8. Zero groups contain nothing. Therefore 8 × 1 = 8 and 8 × 0 = 0.
+**23.** 3 × 8 = 24 ones. Write 4 and regroup 2 tens. There are no tens in 308, so those 2 tens remain. Then 3 × 3 hundreds = 9 hundreds. The answer is 924.
 
-**24.** 144 ÷ 12 = 12, so 12 × 12 = 144.
+**24.** 64 × 12 = 64 × 10 + 64 × 2 = 640 + 128 = 768.
 
-**25.** 26 × 3 = 20 × 3 + 6 × 3 = 60 + 18 = 78.
+**25.** 43 × 26 = 43 × 20 + 43 × 6 = 860 + 258 = 1,118.
 
-**26.** 5 × 7 = 35 ones. Write 5 ones and regroup 3 tens. Then 5 × 4 tens = 20 tens; add 3 tens to get 23 tens. The product is 235.
+**26.** 125 × 24 = 125 × 20 + 125 × 4 = 2,500 + 500 = 3,000.
 
-**27.** 123 × 4 = 400 + 80 + 12 = 492.
+**27.** 4 × 6 = 24 ones, which is 2 tens and 4 ones. After writing 4 ones, the 2 tens must be added to 4 × 3 tens = 12 tens. This gives 14 tens and 4 ones: 144. The learner did not regroup the 2 tens.
 
-**28.** 3 × 8 = 24 ones. Write 4 and regroup 2 tens. There are no tens in 308, so those 2 tens remain. Then 3 × 3 hundreds = 9 hundreds. The answer is 924.
+**28.** 205 × 16 = 2,050 + 1,230 = 3,280.
 
-**29.** 64 × 12 = 64 × 10 + 64 × 2 = 640 + 128 = 768.
+**29.** 36 × 16 = 30 × 16 + 6 × 16 = 480 + 96 = 576 square centimetres.
 
-**30.** 27 × 14 = 270 + 108 = 378.
+**30.** 15 ÷ 3 = 5. Each child gets 5 sweets.
 
-**31.** 43 × 26 = 43 × 20 + 43 × 6 = 860 + 258 = 1,118.
+**31.** 28 ÷ 4 = 7, so 7 full boxes can be filled.
 
-**32.** 125 × 24 = 125 × 20 + 125 × 4 = 2,500 + 500 = 3,000.
+**32.** 24 ÷ 6 = 4 students per team.
 
-**33.** Area = 24 × 13 = 24 × 10 + 24 × 3 = 240 + 72 = 312 square metres.
+**33.** 5 × 3 = 15. There are 2 left, so 17 ÷ 5 = 3 remainder 2.
 
-**34.** 4 × 6 = 24 ones, which is 2 tens and 4 ones. After writing 4 ones, the 2 tens must be added to 4 × 3 tens = 12 tens. This gives 14 tens and 4 ones: 144. The learner did not regroup the 2 tens.
+**34.** 4 × 9 = 36. The difference is 2, so the result is 9 remainder 2.
 
-**35.** 205 × 16 = 2,050 + 1,230 = 3,280.
+**35.** 248 is 24 tens and 8 ones. 24 tens divided by 4 gives 6 tens, and 8 ones divided by 4 gives 2 ones. The quotient is 62.
 
-**36.** 36 × 16 = 30 × 16 + 6 × 16 = 480 + 96 = 576 square centimetres.
+**36.** 735 ÷ 5 = 147. Check: 147 × 5 = 735.
 
-**37.** 15 ÷ 3 = 5. Each child gets 5 sweets.
+**37.** 8 hundreds shared among 6 groups gives 1 hundred per group, with 2 hundreds left. Exchange them for 20 tens and add 6 tens: 26 tens. Each group gets 4 tens, with 2 tens left. Exchange those for 20 ones and add 4 ones: 24 ones. Each group gets 4 ones. The answer is 144.
 
-**38.** 8 × 4 = 32, so 32 ÷ 8 = 4.
+**38.** 29 ÷ 4 = 7 remainder 1. Seven cars carry 28 people, but one person remains. An eighth car is needed.
 
-**39.** 28 ÷ 4 = 7, so 7 full boxes can be filled.
+**39.** Zero shared among 8 groups gives zero in each group. But there is no number that multiplied by 0 gives 8, because every number times 0 is 0. So 8 ÷ 0 has no defined value.
 
-**40.** 24 ÷ 6 = 4 students per team.
+**40.** A remainder of 5 or more would allow one more full group of 5. Since division makes as many full groups as possible, the remainder must be smaller than the divisor.
 
-**41.** 5 × 3 = 15. There are 2 left, so 17 ÷ 5 = 3 remainder 2.
+**41.** If 8 × 7 = 56, dividing 56 by either factor gives the other factor. For example, 56 ÷ 7 = 8.
 
-**42.** 4 × 9 = 36. The difference is 2, so the result is 9 remainder 2.
+**42.** The check is 9 × 8 = 72, which gives the original dividend.
 
-**43.** 144 ÷ 3 = 48 because 3 × 48 = 144.
+**43.** There are 8 × 6 = 48 chairs. After removing 3, 48 − 3 = 45 remain.
 
-**44.** 248 is 24 tens and 8 ones. 24 tens divided by 4 gives 6 tens, and 8 ones divided by 4 gives 2 ones. The quotient is 62.
+**44.** Estimate: 31 × 19 is close to 30 × 20 = 600. Exact: 31 × 19 = 31 × (20 − 1) = 620 − 31 = 589.
 
-**45.** 735 ÷ 5 = 147. Check: 147 × 5 = 735.
+**45.** 168 ÷ 7 = 24 because 7 × 24 = 168. Each shelf gets 24 books.
 
-**46.** 8 hundreds shared among 6 groups gives 1 hundred per group, with 2 hundreds left. Exchange them for 20 tens and add 6 tens: 26 tens. Each group gets 4 tens, with 2 tens left. Exchange those for 20 ones and add 4 ones: 24 ones. Each group gets 4 ones. The answer is 144.
+**46.** 12 × 10 = 120. There are 125 − 120 = 5 biscuits left. So 10 full boxes can be filled, with 5 biscuits remaining.
 
-**47.** 29 ÷ 4 = 7 remainder 1. Seven cars carry 28 people, but one person remains. An eighth car is needed.
+**47.** The buses carry 3 × 48 = 144 students. After 17 get off, 144 − 17 = 127 remain.
 
-**48.** 6 × 8 = 48, and 53 − 48 = 5. So there are 8 full packets and 5 pencils left.
+**48.** Example: 4 × 6 = 24 cards. Share 24 equally among 3 friends: 24 ÷ 3 = 8 cards each. Check: 3 × 8 = 24.
 
-**49.** Zero shared among 8 groups gives zero in each group. But there is no number that multiplied by 0 gives 8, because every number times 0 is 0. So 8 ÷ 0 has no defined value.
+**49.** An array with four rows of six has 4 × 6 = 24 dots. The same arrangement viewed as six rows of four has 6 × 4 = 24 dots. The number of dots stays the same when the array is turned. This shows why the order of the factors can change without changing the product.
 
-**50.** A remainder of 5 or more would allow one more full group of 5. Since division makes as many full groups as possible, the remainder must be smaller than the divisor.
+**50.** For sharing, divide the 18 objects into 3 equal groups. Each group contains 6, so each of the 3 people receives 6. For grouping, put 3 objects in each group. Six groups use all 18 objects. The calculation is 18 ÷ 3 = 6 in both cases, but the 6 means people’s shares in the first diagram and the number of groups in the second.
 
-**51.** If 8 × 7 = 56, dividing 56 by either factor gives the other factor. For example, 56 ÷ 7 = 8.
-
-**52.** The check is 9 × 8 = 72, which gives the original dividend.
-
-**53.** There are 8 × 6 = 48 chairs. After removing 3, 48 − 3 = 45 remain.
-
-**54.** Estimate: 31 × 19 is close to 30 × 20 = 600. Exact: 31 × 19 = 31 × (20 − 1) = 620 − 31 = 589.
-
-**55.** 800 ÷ 4 = 200, so the estimate is 200. The exact quotient is 804 ÷ 4 = 201.
-
-**56.** 168 ÷ 7 = 24 because 7 × 24 = 168. Each shelf gets 24 books.
-
-**57.** 12 × 10 = 120. There are 125 − 120 = 5 biscuits left. So 10 full boxes can be filled, with 5 biscuits remaining.
-
-**58.** The buses carry 3 × 48 = 144 students. After 17 get off, 144 − 17 = 127 remain.
-
-**59.** 15 × 8 = 120 notebooks. After giving away 27, 120 − 27 = 93 remain.
-
-**60.** Example: 4 × 6 = 24 cards. Share 24 equally among 3 friends: 24 ÷ 3 = 8 cards each. Check: 3 × 8 = 24.
-
-**61.** An array with four rows of six has 4 × 6 = 24 dots. The same arrangement viewed as six rows of four has 6 × 4 = 24 dots. The number of dots stays the same when the array is turned. This shows why the order of the factors can change without changing the product.
-
-**62.** For sharing, divide the 18 objects into 3 equal groups. Each group contains 6, so each of the 3 people receives 6. For grouping, put 3 objects in each group. Six groups use all 18 objects. The calculation is 18 ÷ 3 = 6 in both cases, but the 6 means people’s shares in the first diagram and the number of groups in the second.
-
-**63.** Split the rectangle into widths 20 and 4, and heights 10 and 3. The four smaller areas are 20 × 10 = 200, 20 × 3 = 60, 4 × 10 = 40 and 4 × 3 = 12. Add the areas: 200 + 60 + 40 + 12 = 312. Therefore 24 × 13 = 312.
+**51.** Split the rectangle into widths 20 and 4, and heights 10 and 3. The four smaller areas are 20 × 10 = 200, 20 × 3 = 60, 4 × 10 = 40 and 4 × 3 = 12. Add the areas: 200 + 60 + 40 + 12 = 312. Therefore 24 × 13 = 312.
 
 ---
+
 
 ## You are ready to move on when…
 
