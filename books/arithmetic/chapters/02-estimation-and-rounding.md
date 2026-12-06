@@ -605,7 +605,7 @@ Attempt the complete problem set before reading the Hints, Answer Key or Full So
 
 **54.** Someone obtains an answer of 48,700 for a calculation whose inputs are approximately 4,900 and 5,100 being added. Use an estimate to decide whether 48,700 is plausible. Explain.
 
-**55.** A city population is reported as approximately 1,250,000, but the underlying source is a rough estimate. Explain why reporting all seven significant-looking digits may create a misleading impression of certainty. Suggest a more honest way to communicate it.
+**55.** A city population is reported as approximately 1,250,000, but the underlying source is a rough estimate. Explain why reporting it as an exact count of 1,250,000 may create a misleading impression of certainty. Suggest a more honest way to communicate it.
 
 **56.** A whole number rounds to 3,200 to the nearest hundred. Give the interval of possible integer values.
 
@@ -742,7 +742,7 @@ Attempt the complete problem set before reading the Hints, Answer Key or Full So
 52. Smallest 1,500; largest 2,499.
 53. Exact sum 2,898. Rounding the addends first gives 2,000. Rounding the exact sum gives 3,000.
 54. It is not plausible. The estimate is \(4,900+5,100=10,000\), not near 48,700.
-55. The source is uncertain, so the detailed digits imply unsupported precision. “About 1.25 million” or “roughly 1.3 million”, depending on uncertainty, is more honest.
+55. The source is uncertain, so presenting 1,250,000 as an exact count may imply unsupported precision. “About 1.25 million” or “roughly 1.3 million”, depending on the uncertainty, is more honest.
 56. \(3,150\leq x<3,250\); for integers, 3,150 through 3,249.
 57. Estimate 2,000; exact total 2,009; the estimate is 9 less.
 58. Estimate \(2,000+2,100=4,100\) metres; exact total 4,100 metres.
@@ -1355,7 +1355,7 @@ An answer of 48,700 is far larger than this estimate. It is not plausible and su
 
 **55. Reporting an uncertain population**
 
-A rough source estimate does not justify presenting every digit as if it were exact. The value 1,250,000 could suggest a precision to the nearest person even though the uncertainty may be thousands or tens of thousands. A more honest statement might be “about 1.25 million” or “roughly 1.3 million”, depending on the actual uncertainty. The writer should explain the source and its limitations rather than choose precision for appearance.
+A rough source estimate does not justify presenting 1,250,000 as an exact count, even though the uncertainty may be thousands or tens of thousands. A more honest statement might be “about 1.25 million” or “roughly 1.3 million”, depending on the actual uncertainty. The writer should explain the source and its limitations rather than choose precision for appearance.
 
 **56. Interval for 3,200 rounded to the nearest hundred**
 
@@ -1433,25 +1433,25 @@ That may be useful on a general sign. It is too coarse for construction setting-
 
 Many answers are valid. One model response:
 
-A person buys items priced at 1,980 and 2,120 currency units. For a quick budget check, round both to the nearest hundred:
+A person buys items priced at 3,482 and 2,517 currency units. For a quick budget check, round both to the nearest hundred:
 
 \[
-1,980\approx2,000,\qquad2,120\approx2,100.
+3,482\approx3,500,\qquad2,517\approx2,500.
 \]
 
 Estimated total:
 
 \[
-2,000+2,100=4,100.
+3,500+2,500=6,000.
 \]
 
 Exact total:
 
 \[
-1,980+2,120=4,100.
+3,482+2,517=5,999.
 \]
 
-The estimate is suitable for a quick budget check because the expected error from rounding to hundreds is small relative to the total. If the exact amount must be paid, the exact values must still be used.
+The estimate is 1 currency unit higher than the exact total, so it is suitable for a quick budget check. If the exact amount must be paid, the exact values must still be used.
 
 ---
 
