@@ -11,9 +11,10 @@
 - Checked division as both equal sharing and making equal groups. Replaced abstract boxes with a biscuit-sharing and packing illustration, and replaced the place-value division diagram with a school-book distribution across three shelves. Checked object counts and the quotient meaning in each context.
 - Recomputed the quotient-and-remainder examples and checked that each remainder is smaller than its divisor.
 - Checked the explanation that division by zero is undefined, while zero divided by a non-zero number is zero.
-- Recomputed the place-value division examples, including 156 ÷ 3, 728 ÷ 4 and 864 ÷ 6. Added a place-value figure for 156 ÷ 3 showing the exchange of one hundred into ten tens.
+- Recomputed the place-value division examples, including 156 ÷ 3, 728 ÷ 4 and 864 ÷ 6. Replaced the abstract diagram with a school-book distribution across three shelves, showing 52 books per shelf.
 - Recomputed the estimation, inverse-operation checks and application problems.
-- Checked the 63 exercise questions, grouped by topic with Core practice, Independent practice and Challenges, against their 63 hints, 63 answer-key entries and 63 full solutions. The three additional questions ask learners to draw arrays, represent both meanings of division and build an area model.
+- Removed repeated one-step multiplication and division drills while keeping varied equal-group models, properties, written methods, remainders, error spotting, applications and diagram construction. The revised problem set has 51 questions across five topics, grouped into Core practice, Independent practice and Challenges.
+- Checked that all 51 questions, 51 hints, 51 answer-key entries and 51 full solutions are present, sequentially numbered and matched after pruning the repetitive items.
 - Added a standalone Chapter 3 HTML activity for egg-tray arrays, sharing versus grouping, and the four partial areas in a garden model. Checked control IDs, script pairing and no-script fallbacks.
 
 ## Limitations
