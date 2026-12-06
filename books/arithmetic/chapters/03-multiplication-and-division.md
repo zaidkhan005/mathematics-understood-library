@@ -75,6 +75,10 @@ There are also 4 columns of 3 dots:
 
 The arrangement is the same. We have only looked at it from the other direction.
 
+![Array of three rows and four columns, also counted as four columns and three rows](../figures/ch03-array.svg)
+
+*Figure 1. Turning the array changes the way we describe it, not the number of dots.*
+
 ### Try it
 
 Draw an array with 4 rows and 3 columns. How many dots are there? Write two multiplication facts for your array.
@@ -331,6 +335,10 @@ Add the four parts:
 
 A larger calculation is built from simpler parts.
 
+![Area model splitting 23 times 14 into four smaller rectangles](../figures/ch03-area-model.svg)
+
+*Figure 2. Each rectangle represents one partial product; together they make 322.*
+
 ---
 
 ## 4. What division means
@@ -362,6 +370,10 @@ You can make 4 packets:
 Here, we know how many go in each packet and want to know how many packets we can make.
 
 Both situations use the same division. The context tells us what the answer means.
+
+![Two diagrams showing twelve divided by three as sharing and as making groups](../figures/ch03-division-sharing-grouping.svg)
+
+*Figure 3. Sharing asks how many each group receives; grouping asks how many groups can be made.*
 
 The number we start with is the **dividend**. The number we divide by is the **divisor**. The answer is the **quotient**.
 
@@ -465,6 +477,10 @@ Now we have 15 tens and 6 ones.
 
 - 15 tens divided into 3 groups gives 5 tens in each group.
 - 6 ones divided into 3 groups gives 2 ones in each group.
+
+![Place-value diagram showing how 156 divided by 3 gives 52](../figures/ch03-division-place-value.svg)
+
+*Figure 4. Exchange one hundred for ten tens, then share tens and ones equally.*
 
 Each group has 5 tens and 2 ones:
 
@@ -770,6 +786,12 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **60.** Create a short everyday problem that needs both multiplication and division. Solve it and check the answer.
 
+**61.** Draw arrays for 4 × 6 and 6 × 4. Label the rows and columns. Explain why both arrays contain the same number of dots.
+
+**62.** Draw two diagrams for 18 ÷ 3: one showing 18 shared among 3 people, and one showing groups of 3 made from 18. Explain what the answer 6 means in each diagram.
+
+**63.** Draw an area model for 24 × 13 by splitting 24 into 20 + 4 and 13 into 10 + 3. Label all four smaller areas and find the total.
+
 ---
 
 # Hints
@@ -834,6 +856,9 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 58. Find the total students first, then subtract those who get off.
 59. Find the total in all packs first, then subtract the notebooks given away.
 60. Choose equal groups, then ask either for the total or for an equal share. Use the opposite operation to check.
+61. Draw four rows of six dots, then six rows of four dots. Count the dots in either arrangement.
+62. For sharing, divide the 18 objects into 3 equal groups. For grouping, place 3 objects in each group until all 18 are used.
+63. The four rectangles come from multiplying each part of 24 by each part of 13.
 
 ---
 
@@ -899,6 +924,9 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 58. 127 students.
 59. 93 notebooks.
 60. Answers vary. Example: 4 packs hold 6 cards each, and the cards are shared equally among 3 friends. Each friend gets 8 cards.
+61. Both arrays contain 24 dots. The first is 4 rows of 6; the second is 6 rows of 4. Turning the same rectangular arrangement swaps rows and columns but does not add or remove dots.
+62. In the sharing diagram, each of 3 people receives 6 objects. In the grouping diagram, 18 objects make 6 groups of 3. Both use 18 ÷ 3 = 6, but the answer describes a different thing in each situation.
+63. The areas are 20 × 10 = 200, 20 × 3 = 60, 4 × 10 = 40 and 4 × 3 = 12. Add them: 200 + 60 + 40 + 12 = 312. So 24 × 13 = 312.
 
 ---
 
@@ -1023,6 +1051,12 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 **59.** 15 × 8 = 120 notebooks. After giving away 27, 120 − 27 = 93 remain.
 
 **60.** Example: 4 × 6 = 24 cards. Share 24 equally among 3 friends: 24 ÷ 3 = 8 cards each. Check: 3 × 8 = 24.
+
+**61.** An array with four rows of six has 4 × 6 = 24 dots. The same arrangement viewed as six rows of four has 6 × 4 = 24 dots. The number of dots stays the same when the array is turned. This shows why the order of the factors can change without changing the product.
+
+**62.** For sharing, divide the 18 objects into 3 equal groups. Each group contains 6, so each of the 3 people receives 6. For grouping, put 3 objects in each group. Six groups use all 18 objects. The calculation is 18 ÷ 3 = 6 in both cases, but the 6 means people’s shares in the first diagram and the number of groups in the second.
+
+**63.** Split the rectangle into widths 20 and 4, and heights 10 and 3. The four smaller areas are 20 × 10 = 200, 20 × 3 = 60, 4 × 10 = 40 and 4 × 3 = 12. Add the areas: 200 + 60 + 40 + 12 = 312. Therefore 24 × 13 = 312.
 
 ---
 
