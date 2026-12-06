@@ -64,7 +64,7 @@ This chapter teaches the two operations together. It covers combining, taking aw
 
 Lessons should be short, clear and active. A normal section introduces one idea, shows a small example, then asks the reader to try something. Answers to these in-lesson activities are hidden in expandable sections.
 
-The full chapter exercise collection comes after the teaching. Questions are arranged in three stages—Basic, Intermediate and Challenge—so readers can build confidence before attempting harder reasoning. Hints, the answer key and full solutions are kept in separate sections.
+The full chapter exercise collection comes after the teaching. Questions are grouped by topic, and each topic has three stages—Basic, Intermediate and Challenge—so readers can practise one idea at a time and build confidence before attempting harder reasoning. Hints, the answer key and full solutions are kept in separate sections.
 
 See [our teaching style](../../TEACHING-STYLE.md) for the standard used across all books.
 
