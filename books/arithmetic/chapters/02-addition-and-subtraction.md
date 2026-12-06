@@ -212,7 +212,9 @@ Try the same idea with ₹7 − ₹20. You move down by ₹20 from a balance of 
 
 ![A wallet balance of seven rupees moves down by twenty rupees to minus thirteen](../figures/ch02-negative-balance.svg)
 
-*Figure 3. A negative balance is not money left in the wallet; it records what is owed.*
+*Figure 4. A negative balance is not money left in the wallet; it records what is owed.*
+
+**Try it:** [Work through the interactive wallet-balance question](https://zaidkhan005.github.io/mathematics-understood-library/activities/ch02-addition-subtraction.html#negative-title).
 
 We will study negative numbers more fully later, but for now remember that subtraction can take a number below zero.
 
@@ -663,7 +665,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **10.** Does 20 − 7 give the same answer as 7 − 20? Give both answers and explain what the negative sign means in the second answer.
 
-### Level 3 — Challengess
+### Level 3 — Challenges
 
 **11.** A learner says that 14 − 6 and 6 − 14 must be equal because addition can be done in any order. Is the learner correct? Explain.
 
@@ -699,7 +701,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **24.** Explain why the 4 in 45 must be placed in the tens column when adding 45 to 302.
 
-### Level 3 — Challengess
+### Level 3 — Challenges
 
 **25.** Calculate 205,019 + 34,982.
 
@@ -733,7 +735,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **37.** Calculate 4,000 − 2,675, then check your answer by addition.
 
-### Level 3 — Challengess
+### Level 3 — Challenges
 
 **38.** A learner says 20,000 − 8,750 = 12,250. Check the calculation and explain the mistake.
 
@@ -765,7 +767,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **49.** Estimate 6,203 − 2,088 by rounding to the nearest hundred. Then calculate the exact difference.
 
-### Level 3 — Challengess
+### Level 3 — Challenges
 
 **50.** Check 243 + 156 = 399 using subtraction.
 
@@ -791,7 +793,7 @@ Questions are grouped by topic. Within each topic, begin with Core practice, con
 
 **58.** Three items cost 498, 503 and 1,008 currency units. Find the exact total.
 
-### Level 3 — Challengess
+### Level 3 — Challenges
 
 **59.** A rope is 5 metres long. A piece of 2 metres 35 centimetres is cut off. How much rope remains? Give the answer in centimetres.
 
