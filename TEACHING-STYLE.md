@@ -65,11 +65,11 @@ Do not say only “carry the 1” or “borrow from the next column”. Explain 
 
 - Questions should test different kinds of understanding, not repeat the same calculation with changed numbers.
 - Include explanation, error-spotting, method choice, practical problems and new situations.
-- Group end-of-chapter questions by topic. Within each topic, use three difficulty levels: Level 1 — Basic, Level 2 — Intermediate and Level 3 — Challenge.
-- Each topic should progress from core understanding to application and then reasoning or deeper problem-solving.
-- Level 1 should check core understanding and familiar one-step skills.
-- Level 2 should ask learners to apply ideas in less familiar or multi-step situations.
-- Level 3 should emphasise explanation, comparisons, error spotting, investigations and demanding applications.
+- Group end-of-chapter questions by topic. Within each topic, use three stages: Level 1 — Core practice, Level 2 — Independent practice and Level 3 — Challenges.
+- Core practice checks whether the learner understands the idea and can use it in a familiar situation.
+- Independent practice develops fluency, method choice and the ability to work without step-by-step prompting.
+- Challenges focus on reasoning, unfamiliar problems, error detection, explanation, investigation and creating examples.
+- Each topic should progress from core understanding to independent use and then deeper reasoning.
 - Make the progression real: do not place a routine question in the Challenge level merely to fill a count.
 - Keep each question's hint, answer and worked solution matched when questions are reordered.
 - Put the topic heading before the difficulty levels so learners can practise one topic at a time.
@@ -97,6 +97,8 @@ Mathematics is not only a subject to read. Learners need to see relationships, b
 - Prefer editable SVG for precise mathematical figures and labels. Use Mermaid for suitable relationships or processes. Keep figure source files in the relevant book's `figures/` directory.
 - Every figure needs useful alternative text and a caption. Labels, units, axes, scales and plotted values must be mathematically accurate and legible on a phone screen.
 - Use photographs or decorative illustrations only when they contribute meaning. A picture must not replace a precise mathematical diagram when precision matters.
+- Ground diagrams in situations learners recognise when that helps: money, shopping, classroom supplies, food, journeys, measurements, gardens, buildings, sports or other everyday contexts. Explain what the quantities represent; do not attach a realistic noun to an otherwise unexplained symbol-only picture.
+- Keep all figure labels, captions, objects and arrows separated by enough space. Review each SVG at its intended display width, including a narrow phone screen. Never allow text to cross a cell boundary, sit over another label or be clipped at the edge.
 - Where a diagram is difficult to read in plain text, include a textual or numerical explanation as well so the idea is not locked inside the image.
 
 ## 9. Be honest
