@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" role="img" aria-labelledby="t d">
+<title id="t">Exchanging place values to calculate 502 minus 278</title><desc id="d">Start with five hundreds, zero tens and two ones. Exchange one hundred for ten tens, then exchange one ten for ten ones. This gives four hundreds, nine tens and twelve ones. Subtract two hundreds, seven tens and eight ones to get 224.</desc>
+<rect width="1100" height="500" rx="22" fill="#f8fafc"/>
+<text x="550" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">502 − 278: exchange before subtracting</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g transform="translate(45 85)">
+<rect width="250" height="230" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="125" y="35" font-size="20" font-weight="700" fill="#334155">START</text>
+<text x="125" y="85" font-size="30" font-weight="700" fill="#0f172a">5 hundreds</text>
+<text x="125" y="130" font-size="30" font-weight="700" fill="#0f172a">0 tens</text>
+<text x="125" y="175" font-size="30" font-weight="700" fill="#0f172a">2 ones</text>
+</g>
+<path d="M305 200 H385" stroke="#64748b" stroke-width="5" stroke-linecap="round"/><path d="M385 200 l-18 -12 v24 z" fill="#64748b"/>
+<g transform="translate(405 85)">
+<rect width="250" height="230" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="125" y="35" font-size="20" font-weight="700" fill="#334155">FIRST EXCHANGE</text>
+<text x="125" y="85" font-size="30" font-weight="700" fill="#1e40af">4 hundreds</text>
+<text x="125" y="130" font-size="30" font-weight="700" fill="#166534">10 tens</text>
+<text x="125" y="175" font-size="30" font-weight="700" fill="#0f172a">2 ones</text>
+<text x="125" y="210" font-size="17" fill="#475569">100 = 10 tens</text>
+</g>
+<path d="M665 200 H745" stroke="#64748b" stroke-width="5" stroke-linecap="round"/><path d="M745 200 l-18 -12 v24 z" fill="#64748b"/>
+<g transform="translate(765 85)">
+<rect width="290" height="230" rx="18" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="145" y="35" font-size="20" font-weight="700" fill="#166534">SECOND EXCHANGE</text>
+<text x="145" y="85" font-size="30" font-weight="700" fill="#1e40af">4 hundreds</text>
+<text x="145" y="130" font-size="30" font-weight="700" fill="#166534">9 tens</text>
+<text x="145" y="175" font-size="30" font-weight="700" fill="#9d174d">12 ones</text>
+<text x="145" y="210" font-size="17" fill="#475569">1 ten = 10 ones</text>
+</g>
+<text x="550" y="370" font-size="24" fill="#334155">Now subtract: 12 − 8 = 4 ones; 9 − 7 = 2 tens; 4 − 2 = 2 hundreds</text>
+<rect x="365" y="400" width="370" height="70" rx="16" fill="#dcfce7" stroke="#4ade80" stroke-width="2"/>
+<text x="550" y="447" font-size="34" font-weight="700" fill="#14532d">502 − 278 = 224</text>
+</g></svg>
