@@ -11,7 +11,8 @@
 - Recomputed the rounding examples using the round-half-up convention for positive whole numbers, and checked that the chapter explains why a tie-breaking convention is needed.
 - Checked the new rounding intervals, including 245–254 for 250 to the nearest ten and 31,500–32,499 for 32,000 to the nearest thousand.
 - Checked the individual-number estimation examples and removed estimates of sums and differences from this chapter so those are taught after the operations in Chapter 2.
-- Checked the 60 exercise questions against the 60 hints, 60 answer-key entries and 60 full solutions.
+- Reorganised the 60 exercise questions into three difficulty levels of 20 questions each: Basic, Intermediate and Challenge.
+- Checked that the questions, hints, answer-key entries and full solutions were renumbered together and still match.
 - Checked the expandable lesson activities for matching prompts and answers.
 
 ## Limitations
