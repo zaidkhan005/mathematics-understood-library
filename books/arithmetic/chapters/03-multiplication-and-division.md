@@ -18,6 +18,8 @@ Multiplication and division help us work with equal groups. Multiplication puts 
 
 Try the question before reading on.
 
+**Try an activity:** [Explore egg-tray arrays, sharing and garden area](https://zaidkhan005.github.io/mathematics-understood-library/activities/ch03-multiplication-division.html).
+
 <details>
 <summary>Check your answer</summary>
 <p>There are 4 groups of 5, so 4 × 5 = 20 biscuits.</p>
@@ -75,9 +77,9 @@ There are also 4 columns of 3 dots:
 
 The arrangement is the same. We have only looked at it from the other direction.
 
-![Array of three rows and four columns, also counted as four columns and three rows](../figures/ch03-array.svg)
+![Twelve eggs arranged as three rows of four, or four rows of three](../figures/ch03-array.svg)
 
-*Figure 1. Turning the array changes the way we describe it, not the number of dots.*
+*Figure 1. An egg tray has the same twelve eggs when viewed as three rows of four or four rows of three.*
 
 ### Try it
 
@@ -335,9 +337,9 @@ Add the four parts:
 
 A larger calculation is built from simpler parts.
 
-![Area model splitting 23 times 14 into four smaller rectangles](../figures/ch03-area-model.svg)
+![A school garden 23 metres by 14 metres split into four smaller rectangles](../figures/ch03-area-model.svg)
 
-*Figure 2. Each rectangle represents one partial product; together they make 322.*
+*Figure 2. The school garden is split into four smaller rectangles; their areas add to 322 square metres.*
 
 ---
 
@@ -371,9 +373,9 @@ Here, we know how many go in each packet and want to know how many packets we ca
 
 Both situations use the same division. The context tells us what the answer means.
 
-![Two diagrams showing twelve divided by three as sharing and as making groups](../figures/ch03-division-sharing-grouping.svg)
+![Twelve biscuits shared among three children or packed three biscuits to a bag](../figures/ch03-division-sharing-grouping.svg)
 
-*Figure 3. Sharing asks how many each group receives; grouping asks how many groups can be made.*
+*Figure 3. Three children receive four biscuits each; alternatively, four bags can be filled with three biscuits each.*
 
 The number we start with is the **dividend**. The number we divide by is the **divisor**. The answer is the **quotient**.
 
@@ -478,9 +480,9 @@ Now we have 15 tens and 6 ones.
 - 15 tens divided into 3 groups gives 5 tens in each group.
 - 6 ones divided into 3 groups gives 2 ones in each group.
 
-![Place-value diagram showing how 156 divided by 3 gives 52](../figures/ch03-division-place-value.svg)
+![Place-value diagram showing how 156 exercise books can be shared across three shelves](../figures/ch03-division-place-value.svg)
 
-*Figure 4. Exchange one hundred for ten tens, then share tens and ones equally.*
+*Figure 4. A school has 156 exercise books to share equally across three shelves. Exchange one hundred for ten tens, then share tens and ones equally.*
 
 Each group has 5 tens and 2 ones:
 
@@ -624,11 +626,11 @@ Do not move on just because you can follow the examples. Try to explain why each
 
 # End-of-Chapter Problems
 
-Questions are grouped by topic. Within each topic, complete Level 1 before Level 2, and Level 2 before Level 3. Move on when you can explain your reasoning, not just reach an answer.
+Questions are grouped by topic. Within each topic, begin with Core practice, continue with Independent practice, and then attempt the Challenges. The aim is to understand and explain, not simply finish a fixed number of calculations.
 
 ## Topic 1 — Understanding multiplication: equal groups and arrays
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **1.** Four bags contain 3 oranges each. How many oranges are there altogether?
 
@@ -638,7 +640,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **4.** An egg tray has 3 rows with 5 eggs in each row. How many eggs are there?
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **5.** Write 7 equal groups of 2 as a multiplication statement and as repeated addition.
 
@@ -648,7 +650,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **8.** Find the missing factor: □ × 8 = 56.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **9.** Explain why an array with 3 rows of 4 has the same total as an array with 4 rows of 3. Use a sketch or words.
 
@@ -660,7 +662,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 ## Topic 2 — Multiplication rules and mental methods
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **13.** Calculate 7 × 5.
 
@@ -670,7 +672,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **16.** Calculate 25 × 4 using a mental method.
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **17.** Calculate 6 × 23 by splitting 23 into 20 and 3.
 
@@ -680,7 +682,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **20.** Calculate 9 × (20 + 3) using the distributive property.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **21.** For 2 × 5 × 4, choose a grouping that makes the calculation easy. Show the steps.
 
@@ -692,7 +694,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 ## Topic 3 — Multiplying larger whole numbers
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **25.** Calculate 26 × 3.
 
@@ -702,7 +704,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **28.** Calculate 308 × 3.
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **29.** Calculate 64 × 12 by splitting 12 into 10 and 2.
 
@@ -712,7 +714,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **32.** Calculate 125 × 24. Show a method that makes the calculation manageable.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **33.** A rectangular floor is 24 metres long and 13 metres wide. Find its area.
 
@@ -724,7 +726,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 ## Topic 4 — Division: sharing, grouping and remainders
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **37.** Share 15 sweets equally among 3 children. How many does each child get?
 
@@ -734,7 +736,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **40.** There are 24 students. They form 6 equal teams. How many students are in each team?
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **41.** Calculate 17 ÷ 5. Give the quotient and remainder.
 
@@ -744,7 +746,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **44.** Calculate 248 ÷ 4.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **45.** Calculate 735 ÷ 5. Check your answer by multiplication.
 
@@ -760,7 +762,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 ## Topic 5 — Using, estimating and checking multiplication and division
 
-### Level 1 — Basic
+### Level 1 — Core practice
 
 **51.** Check 8 × 7 = 56 using division. Write one division fact.
 
@@ -768,7 +770,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **53.** An assembly hall has 8 rows of 6 chairs. Three chairs are removed. How many chairs remain?
 
-### Level 2 — Intermediate
+### Level 2 — Independent practice
 
 **54.** Estimate 31 × 19 by rounding to nearby tens. Then find the exact product.
 
@@ -776,7 +778,7 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **56.** A library shares 168 books equally among 7 shelves. How many books go on each shelf? Check your answer.
 
-### Level 3 — Challenge
+### Level 3 — Challenges
 
 **57.** A baker has 125 biscuits and puts 12 in each box. How many full boxes can be filled, and how many biscuits remain?
 
