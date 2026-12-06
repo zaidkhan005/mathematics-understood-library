@@ -4,7 +4,7 @@
 
 Mathematics, Understood is being built as a collection of substantial, self-contained books. Its purpose is to help readers understand mathematics from its foundations through advanced subjects, learn independently, solve unfamiliar problems, examine quantitative claims and create mathematical ideas of their own.
 
-The books are the central product. This repository will prioritise complete teaching, worked reasoning, carefully designed problem sets and correct solutions over project documentation.
+The books are the central product. Lessons should use plain language, short explanations, worked examples and frequent chances for the reader to try, predict, check and explain. Closely related topics should be taught together when that makes the ideas easier to understand.
 
 ## Educational commitments
 
@@ -19,11 +19,11 @@ The books are the central product. This repository will prioritise complete teac
 
 The initial production book is **Arithmetic**. The wider catalog will be developed as subject boundaries, prerequisites and mathematical scope are established.
 
-See [the catalog](catalog/README.md) and [the Arithmetic book](books/arithmetic/README.md).
+See [the catalog](catalog/README.md), [the Arithmetic book](books/arithmetic/README.md) and the [teaching style guide](TEACHING-STYLE.md).
 
 ## Chapter design
 
-A normal chapter places its teaching and worked examples before the complete **End-of-Chapter Problems** section. The exercise section is followed, in this order, by separate **Hints**, **Answer Key** and **Full Solutions** sections. Answers are not displayed beside the questions.
+A chapter should be easy to read in short sittings. Teaching includes small activities and expandable answer reveals so the reader does something throughout the lesson. After the teaching comes **End-of-Chapter Problems**, followed by separate **Hints**, **Answer Key** and **Full Solutions** sections. Answers are not displayed beside the questions.
 
 Major chapters should contain substantial, varied problem collections. A target of roughly 60–100 or more problems is appropriate when the scope supports that many worthwhile questions; repetition for the sake of a quota is not.
 
@@ -35,7 +35,7 @@ See [the verification records](verification/).
 
 ## Project status
 
-The repository now contains initial full drafts of the first three Arithmetic chapters: numbers and place value; estimation and rounding; and addition and regrouping. Each draft has a separate 60-question problem set followed by separately numbered hints, an answer key and full solutions. These are initial author drafts with self-check records, not independently reviewed or learner-tested material. The complete Arithmetic book and the wider library remain in progress.
+The repository now contains two shorter, combined Arithmetic chapters: numbers, place value and estimation; and addition and subtraction. Each includes in-lesson try-it activities with expandable answer reveals, followed by a 60-question problem set and separate hints, answer key and full solutions. These are initial author drafts with self-check records, not independently reviewed or learner-tested material. The complete Arithmetic book and wider library remain in progress.
 
 ## Licensing
 
