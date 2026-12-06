@@ -35,7 +35,7 @@ See [the verification records](verification/).
 
 ## Project status
 
-This is the initial repository commit. The first Arithmetic chapter is being developed as actual instructional material, not merely an outline. Chapter status and remaining work are recorded in the book files.
+The repository now contains initial full drafts of the first three Arithmetic chapters: numbers and place value; estimation and rounding; and addition and regrouping. Each draft has a separate 60-question problem set followed by separately numbered hints, an answer key and full solutions. These are initial author drafts with self-check records, not independently reviewed or learner-tested material. The complete Arithmetic book and the wider library remain in progress.
 
 ## Licensing
 
