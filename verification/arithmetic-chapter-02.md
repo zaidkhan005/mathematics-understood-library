@@ -13,7 +13,8 @@
 - Checked the explanation that 20 − 7 = 13 while 7 − 20 = −13.
 - Recomputed the mental methods, unit conversions, addition estimate and subtraction estimate.
 - Checked the open-ended addition and subtraction investigations and the revised error-spotting questions.
-- Checked the 60 exercise questions against the 60 hints, 60 answer-key entries and 60 full solutions.
+- Reorganised the 60 exercise questions into three difficulty levels of 20 questions each: Basic, Intermediate and Challenge.
+- Checked that the questions, hints, answer-key entries and full solutions were renumbered together and still match.
 - Checked the expandable lesson activities for matching prompts and answers.
 
 ## Limitations
