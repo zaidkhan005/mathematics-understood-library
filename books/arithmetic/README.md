@@ -54,15 +54,15 @@ This is a working map. Topics may be moved when doing so gives the reader a clea
 
 ### Chapter 1 — Numbers, place value and estimation
 
-This chapter brings together number notation, place value, zero, reading large numbers, comparing numbers, rounding and estimation. Three labelled figures show place value, comparing numbers by their first differing place and rounding on a number line. The problem set includes diagram-drawing tasks.
+This chapter brings together number notation, place value, zero, reading large numbers, comparing numbers, rounding and estimation. Three labelled figures show place value, comparing numbers by their first differing place and rounding on a number line. Its revised problem set has 43 questions, including diagram-drawing tasks.
 
 ### Chapter 2 — Addition and subtraction
 
-This chapter teaches the two operations together. It covers combining, taking away, finding a difference, regrouping, missing numbers, mental methods, unit conversions, estimating sums and differences, and checking one operation with the other. Seven figures show coins and spending, pencils as parts and a whole, number-line movement, addition regrouping with notebook stock, and base-ten exchanges for two subtraction examples.
+This chapter teaches the two operations together. It covers combining, taking away, finding a difference, regrouping, missing numbers, mental methods, unit conversions, estimating sums and differences, and checking one operation with the other. Seven real-world figures show coins, pencils, money on a number line, notebook stock and base-ten exchanges. Its revised problem set has 48 varied questions.
 
 ### Chapter 3 — Multiplication and division
 
-This chapter teaches equal groups, arrays, multiplication properties, mental and written multiplication, division as sharing and grouping, remainders, division by zero, place-value division, estimation and checking with inverse operations. Four figures show an egg-tray array, a school-garden area model, biscuit sharing and packing, and place-value division.
+This chapter teaches equal groups, arrays, multiplication properties, mental and written multiplication, division as sharing and grouping, remainders, division by zero, place-value division, estimation and checking with inverse operations. Four real-world figures show egg trays, a school garden, biscuit sharing and packing, and exercise books shared across classroom shelves. Its revised problem set has 51 varied questions.
 
 ## The way we teach
 
