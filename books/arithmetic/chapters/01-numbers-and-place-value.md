@@ -326,9 +326,11 @@ Do not move on just because the examples look easy. Try the activities and probl
 
 # End-of-Chapter Problems
 
-Try every question before looking at the hints or answers.
+Start with Level 1. Move to the next level when you can explain your answers, not just copy a method. Try every question before opening the hints or answers.
 
-## A. Numbers and place value
+## Level 1 — Basic
+
+These questions check the main ideas and familiar, one-step skills.
 
 **1.** What is the difference between a number and the way we write it? Give one example.
 
@@ -366,11 +368,13 @@ Try every question before looking at the hints or answers.
 
 **18.** A box has 8 pencils and another has 5 pencils. What number tells you how many pencils there are altogether? What unit or object is being counted?
 
-## B. Rounding
-
 **19.** Round 347 to the nearest ten.
 
 **20.** Round 342 to the nearest ten.
+
+## Level 2 — Intermediate
+
+These questions ask you to apply the ideas in less familiar or multi-step situations.
 
 **21.** Round 6,842 to the nearest hundred.
 
@@ -400,41 +404,43 @@ Try every question before looking at the hints or answers.
 
 **34.** Round 1,250 to the nearest hundred.
 
-**35.** A whole number rounds to 250 to the nearest ten. What is the smallest possible whole number?
+**35.** Round 48,731 to the nearest thousand.
 
-**36.** A whole number rounds to 3,200 to the nearest hundred. What is the largest possible whole number?
+**36.** Round 48,731 to the nearest hundred.
 
-## C. Rounding, estimation and number sense
+**37.** A journey is 19,460 metres long. Round this distance to the nearest hundred metres and to the nearest thousand metres.
 
-**37.** Round 48,731 to the nearest thousand.
+**38.** A water tank contains 1,250 litres. Write the number 1,250 in expanded form and explain what litres tells you.
 
-**38.** Round 48,731 to the nearest hundred.
+**39.** A journey is 12,049 metres. What is this distance to the nearest kilometre?
 
-**39.** Which whole numbers round to 2,500 to the nearest hundred? Give the smallest and largest.
+**40.** Round 2,345 to the nearest ten.
 
-**40.** Which whole numbers round to 32,000 to the nearest thousand? Give the smallest and largest.
+## Level 3 — Challenge
 
-**41.** A journey is 19,460 metres long. Round this distance to the nearest hundred metres and to the nearest thousand metres.
+These questions ask you to explain, compare methods, spot errors or solve more demanding problems.
 
-**42.** A learner says 19,460 rounds to 20,000 to the nearest thousand because 460 is close to 500. Is the learner correct? Explain.
+**41.** A whole number rounds to 250 to the nearest ten. What is the smallest possible whole number?
 
-**43.** A person says that 4,900 is exactly 5,000 because it rounds to 5,000 to the nearest thousand. Is that correct? Explain.
+**42.** A whole number rounds to 3,200 to the nearest hundred. What is the largest possible whole number?
 
-**44.** A city population is only roughly estimated as 1,250,000. Why might writing it as an exact count be misleading?
+**43.** Which whole numbers round to 2,500 to the nearest hundred? Give the smallest and largest.
 
-**45.** A water tank contains 1,250 litres. Write the number 1,250 in expanded form and explain what litres tells you.
+**44.** Which whole numbers round to 32,000 to the nearest thousand? Give the smallest and largest.
 
-**46.** A journey is 12,049 metres. What is this distance to the nearest kilometre?
+**45.** A learner says 19,460 rounds to 20,000 to the nearest thousand because 460 is close to 500. Is the learner correct? Explain.
 
-**47.** Why is it useful to say “rounded to the nearest thousand” instead of only saying “rounded”?
+**46.** A person says that 4,900 is exactly 5,000 because it rounds to 5,000 to the nearest thousand. Is that correct? Explain.
 
-**48.** Give one situation where an estimate is more useful than an exact answer.
+**47.** A city population is only roughly estimated as 1,250,000. Why might writing it as an exact count be misleading?
 
-**49.** Give one situation where an exact answer is necessary.
+**48.** Why is it useful to say “rounded to the nearest thousand” instead of only saying “rounded”?
 
-**50.** Create your own rounding question. State the number, the place to round to and the answer.
+**49.** Give one situation where an estimate is more useful than an exact answer.
 
-**51.** Round 2,345 to the nearest ten.
+**50.** Give one situation where an exact answer is necessary.
+
+**51.** Create your own rounding question. State the number, the place to round to and the answer.
 
 **52.** Round 3,450 to the nearest hundred.
 
@@ -492,24 +498,23 @@ Try every question before looking at the hints or answers.
 32. Look at the hundred-thousands digit.
 33. 75,000 lies halfway between two ten-thousands.
 34. Look at the tens digit.
-35. Find the lower halfway point between 240 and 250.
-36. Find the upper halfway point between 3,200 and 3,300.
-37. Look at the hundreds digit.
-38. Look at the tens digit.
-39. Find the halfway points around 2,500.
-40. Find the halfway points around 32,000.
-41. Round once to hundreds and once to thousands.
-42. The halfway point between 19,000 and 20,000 is 19,500.
-
-43. A rounded number is an estimate, not an exact replacement for the original number.
-44. Think about what the source actually knows.
-45. Separate the thousands, hundreds, tens and ones.
-46. One kilometre is 1,000 metres.
-47. The rounding place tells the reader how much detail has been kept.
-48. Think of a quick budget or time estimate.
-49. Think of paying a bill or recording an exact count.
-50. Choose any number and a rounding place.
-51. Look at the ones digit.
+35. Look at the hundreds digit.
+36. Look at the tens digit.
+37. Round once to hundreds and once to thousands.
+38. Separate the thousands, hundreds, tens and ones.
+39. One kilometre is 1,000 metres.
+40. Look at the ones digit.
+41. Find the lower halfway point between 240 and 250.
+42. Find the upper halfway point between 3,200 and 3,300.
+43. Find the halfway points around 2,500.
+44. Find the halfway points around 32,000.
+45. The halfway point between 19,000 and 20,000 is 19,500.
+46. A rounded number is an estimate, not an exact replacement for the original number.
+47. Think about what the source actually knows.
+48. The rounding place tells the reader how much detail has been kept.
+49. Think of a quick budget or time estimate.
+50. Think of paying a bill or recording an exact count.
+51. Choose any number and a rounding place.
 52. Look at the tens digit.
 53. Look at the hundreds digit.
 54. This is exactly halfway between 2,000 and 3,000.
@@ -558,24 +563,23 @@ Try every question before looking at the hints or answers.
 32. 6,000,000.
 33. 80,000.
 34. 1,300.
-35. 245.
-36. 3,249.
-37. 49,000.
-38. 48,700.
-39. 2,450 through 2,549.
-40. 31,500 through 32,499.
-41. 19,500 m and 19,000 m.
-42. No. 19,460 is below the halfway point 19,500, so it rounds down to 19,000.
-
-43. No. It is close to 5,000, but it is still exactly 4,900. Rounding does not change the original number.
-44. The source is uncertain, so the exact-looking count may suggest more certainty than the information supports.
-45. 1,000 + 200 + 50; litres is the unit of volume.
-46. 12 kilometres.
-47. The rounding place tells us how precise the estimate is. “Nearest thousand” means the answer has been rounded in steps of 1,000; “nearest ten” keeps more detail.
-48. Estimating the cost of a shopping basket before reaching the checkout.
-49. Paying the exact bill or recording an exact inventory count.
-50. Answers vary; check that the answer follows the stated rounding rule.
-51. 2,350.
+35. 49,000.
+36. 48,700.
+37. 19,500 m and 19,000 m.
+38. 1,000 + 200 + 50; litres is the unit of volume.
+39. 12 kilometres.
+40. 2,350.
+41. 245.
+42. 3,249.
+43. 2,450 through 2,549.
+44. 31,500 through 32,499.
+45. No. 19,460 is below the halfway point 19,500, so it rounds down to 19,000.
+46. No. It is close to 5,000, but it is still exactly 4,900. Rounding does not change the original number.
+47. The source is uncertain, so the exact-looking count may suggest more certainty than the information supports.
+48. The rounding place tells us how precise the estimate is. “Nearest thousand” means the answer has been rounded in steps of 1,000; “nearest ten” keeps more detail.
+49. Estimating the cost of a shopping basket before reaching the checkout.
+50. Paying the exact bill or recording an exact inventory count.
+51. Answers vary; check that the answer follows the stated rounding rule.
 52. 3,500.
 53. 2,000.
 54. 3,000.
@@ -658,39 +662,39 @@ Try every question before looking at the hints or answers.
 
 **34.** 1,250 is halfway between 1,200 and 1,300. Round up to 1,300.
 
-**35.** 245 is the smallest whole number that rounds to 250 to the nearest ten.
+**35.** To round 48,731 to the nearest thousand, look at the hundreds digit. It is 7, so increase the thousands part: \(48,731\approx49,000\).
 
-**36.** 3,249 is the largest whole number that rounds to 3,200 to the nearest hundred. 3,250 would round up to 3,300.
+**36.** To round 48,731 to the nearest hundred, look at the tens digit. It is 3, so keep the hundreds digit: \(48,731\approx48,700\).
 
-**37.** To round 48,731 to the nearest thousand, look at the hundreds digit. It is 7, so increase the thousands part: \(48,731\approx49,000\).
+**37.** To the nearest hundred, 19,460 m becomes 19,500 m. To the nearest thousand, it becomes 19,000 m because the hundreds digit is 4.
 
-**38.** To round 48,731 to the nearest hundred, look at the tens digit. It is 3, so keep the hundreds digit: \(48,731\approx48,700\).
+**38.** \(1,250=1,000+200+50\). Litres tells us the amount is a volume.
 
-**39.** The halfway points around 2,500 are 2,450 and 2,550. Under the round-half-up rule, 2,450 rounds to 2,500, while 2,550 rounds to 2,600. So the whole numbers are 2,450 through 2,549.
+**39.** 12,049 metres is 12.049 kilometres, which rounds to 12 kilometres.
 
-**40.** The halfway points around 32,000 are 31,500 and 32,500. The first rounds up to 32,000, but 32,500 rounds up to 33,000. So the whole numbers are 31,500 through 32,499.
+**40.** The ones digit is 5, so round up: 2,345 becomes 2,350.
 
-**41.** To the nearest hundred, 19,460 m becomes 19,500 m. To the nearest thousand, it becomes 19,000 m because the hundreds digit is 4.
+**41.** 245 is the smallest whole number that rounds to 250 to the nearest ten.
 
-**42.** No. The halfway point is 19,500. Since 19,460 is below it, the number rounds down to 19,000.
+**42.** 3,249 is the largest whole number that rounds to 3,200 to the nearest hundred. 3,250 would round up to 3,300.
 
-**43.** Rounding 4,900 to the nearest thousand gives 5,000, but the original number remains 4,900. A rounded value is an estimate, not an exact equality.
+**43.** The halfway points around 2,500 are 2,450 and 2,550. Under the round-half-up rule, 2,450 rounds to 2,500, while 2,550 rounds to 2,600. So the whole numbers are 2,450 through 2,549.
 
-**44.** A rough estimate cannot support an exact count. “About 1.25 million” is more honest if the source is uncertain.
+**44.** The halfway points around 32,000 are 31,500 and 32,500. The first rounds up to 32,000, but 32,500 rounds up to 33,000. So the whole numbers are 31,500 through 32,499.
 
-**45.** \(1,250=1,000+200+50\). Litres tells us the amount is a volume.
+**45.** No. The halfway point is 19,500. Since 19,460 is below it, the number rounds down to 19,000.
 
-**46.** 12,049 metres is 12.049 kilometres, which rounds to 12 kilometres.
+**46.** Rounding 4,900 to the nearest thousand gives 5,000, but the original number remains 4,900. A rounded value is an estimate, not an exact equality.
 
-**47.** The rounding place tells the reader how much detail remains. For example, 20,000 rounded to the nearest thousand is less precise than 19,500 rounded to the nearest hundred.
+**47.** A rough estimate cannot support an exact count. “About 1.25 million” is more honest if the source is uncertain.
 
-**48.** Example: estimating a shopping total helps you check whether you have enough money before paying.
+**48.** The rounding place tells the reader how much detail remains. For example, 20,000 rounded to the nearest thousand is less precise than 19,500 rounded to the nearest hundred.
 
-**49.** Example: a shop must calculate the exact amount due on a bill, not merely an estimate.
+**49.** Example: estimating a shopping total helps you check whether you have enough money before paying.
 
-**50.** Answers vary. Example: round 684 to the nearest hundred. The tens digit is 8, so the answer is 700.
+**50.** Example: a shop must calculate the exact amount due on a bill, not merely an estimate.
 
-**51.** The ones digit is 5, so round up: 2,345 becomes 2,350.
+**51.** Answers vary. Example: round 684 to the nearest hundred. The tens digit is 8, so the answer is 700.
 
 **52.** The tens digit is 5, so 3,450 rounds up to 3,500.
 
@@ -709,6 +713,7 @@ Try every question before looking at the hints or answers.
 **59.** No. 7,980 is 20 less than 8,000. It may be rounded to 8,000 at a suitable place, but it is not exactly 8,000.
 
 **60.** To round to 1,200 to the nearest hundred, a whole number can range from 1,150 through 1,249. Examples include 1,150 and 1,249.
+
 
 ---
 
