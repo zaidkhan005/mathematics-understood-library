@@ -227,7 +227,16 @@ to the nearest hundred.
 
 ### What if the number is exactly halfway?
 
-For this book, when a positive whole number is exactly halfway, we round up.
+Sometimes a number is exactly halfway between two possible rounded values.
+
+For example, 1,250 is halfway between 1,200 and 1,300 when rounded to the nearest hundred:
+
+- It is 50 more than 1,200.
+- It is 50 less than 1,300.
+
+Both choices are equally close. To choose one, we use an agreed **rounding rule**, also called a **rounding convention**.
+
+One common rule is called **round half up**. For positive numbers, it says: when a number is exactly halfway, choose the higher of the two rounded values.
 
 So:
 
@@ -237,7 +246,9 @@ So:
 
 to the nearest hundred.
 
-Some calculators and computer programs use other rules for halfway cases. When the rule matters, check which rule is being used.
+This does not change the number 1,250. It tells us which nearby value to use as an approximation. Other rounding conventions are used in some areas of computing and technical work. We will compare them when we study accuracy and rounding in more detail.
+
+For the problems in this chapter, use the round-half-up rule.
 
 ### Interactive rounding check
 
@@ -249,7 +260,7 @@ Try these before opening the answers:
 
 <details>
 <summary>Show the answers</summary>
-<p>342 → 340; 10,050 → 10,100; 15,500 → 16,000. The last two are halfway cases, so this book's round-up rule applies.</p>
+<p>342 → 340; 10,050 → 10,100; 15,500 → 16,000. The last two are halfway cases, so the round-half-up rule applies.</p>
 </details>
 
 ### Which numbers round to a chosen result?
@@ -274,7 +285,7 @@ The lower halfway point is included. The upper halfway point is not.
 
 The same idea works for hundreds. To round to 3,200 to the nearest hundred, a whole number must be at least 3,150 but less than 3,250. So the possible whole numbers are 3,150 through 3,249.
 
-This follows from the rule used in this book: halfway cases round up.
+This follows from the round-half-up convention: the lower halfway point is included, and the upper halfway point is not.
 
 ---
 
@@ -643,7 +654,7 @@ Try every question before looking at the hints or answers.
 
 **32.** The hundred-thousands digit is 5, so 5,555,555 rounds up to 6,000,000.
 
-**33.** 75,000 is halfway between 70,000 and 80,000. This book's rule rounds up to 80,000.
+**33.** 75,000 is halfway between 70,000 and 80,000. Using round half up, 75,000 rounds to 80,000.
 
 **34.** 1,250 is halfway between 1,200 and 1,300. Round up to 1,300.
 
@@ -685,7 +696,7 @@ Try every question before looking at the hints or answers.
 
 **53.** The hundreds digit is 4, so keep the thousands digit: 2,499 becomes 2,000.
 
-**54.** 2,500 is halfway between 2,000 and 3,000. This book rounds halfway cases up, so the answer is 3,000.
+**54.** 2,500 is halfway between 2,000 and 3,000. Using round half up, 2,500 rounds to 3,000.
 
 **55.** The hundreds digit is 0, so 50,050 rounds to 50,000.
 
