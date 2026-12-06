@@ -415,7 +415,7 @@ The symbols mean:
 
 ### 5.1 Compare the number of digits
 
-For positive whole numbers, a numeral with more digits represents a larger number.
+For standard positive whole-number numerals without leading zeros, the numeral with more digits represents a larger number.
 
 For example:
 
@@ -815,7 +815,7 @@ Find the error and give the correct expanded form.
 
 **58.** A water tank is recorded as holding \(1,250\) litres. Write its numerical value in expanded form and explain what information the word “litres” adds.
 
-**59.** Use each of the digits \(0,2,3,4,5,6\) exactly once to form the smallest six-digit whole number divisible by 5. Explain how you chose the first and last digits.
+**59.** Use each of the digits \(0,2,3,4,5,6\) exactly once to form the smallest six-digit whole number that ends in 5. Explain how you chose the first and last digits.
 
 **60.** Choose a base from 2 to 10 and express decimal 100 in that base. Show the place-value expansion that proves your answer. There may be several valid answers because you may choose different bases.
 
@@ -883,7 +883,7 @@ Hints are grouped by problem number. Try each question before reading its hint. 
 56. Rearrange a set of digits; preserve their sum but change which digits occupy the largest places.
 57. The 5 is in the thousands place, not the hundreds place.
 58. Separate thousands, hundreds, tens and ones; keep the measurement unit attached.
-59. A number divisible by 5 ends in 0 or 5. The first digit cannot be zero.
+59. The final digit is fixed at 5. The first digit cannot be zero; arrange the other available digits to make the value as small as possible.
 60. Choose a base that makes 100 convenient to express as a sum of powers of that base.
 
 ---
@@ -904,7 +904,7 @@ Hints are grouped by problem number. Try each question before reading its hint. 
 12. \(9,020,308\).
 13. \(7,500,629\).
 14. \(408,167\).
-15. \(1,10,100,1,000,10,000,100,000\); each value is 10 times the previous one.
+15. \(1; 10; 100; 1,000; 10,000; 100,000\); each value is 10 times the previous one.
 16. Twelve million, four hundred five thousand, eighty.
 17. \(306,020,009\).
 18. Nine million, thirty thousand, fourteen.
@@ -1550,19 +1550,15 @@ The numerical value expands as:
 
 The word “litres” supplies the unit of volume. The complete measurement is \(1,250\) litres, not just the abstract number 1,250.
 
-**59. Smallest six-digit number divisible by 5**
+**59. Smallest six-digit number ending in 5**
 
-A whole number is divisible by 5 when its final digit is 0 or 5. The first digit cannot be zero because the result must have six digits.
-
-If the final digit is 0, the smallest possible arrangement of the remaining digits begins 2, 3, 4, 5, 6, giving \(234,560\).
-
-If the final digit is 5, the smallest possible first digit is 2. To minimise the remaining positions, arrange the remaining digits in ascending order: 0, 3, 4, 6. This gives:
+The final digit is fixed at 5. The first digit cannot be zero because the result must be a six-digit number. To make the number as small as possible, put the smallest available non-zero digit, 2, first. Then arrange the remaining available digits in ascending order: 0, 3, 4, 6. This gives:
 
 \[
 203,465.
 \]
 
-Since \(203,465<234,560\), the required smallest number is:
+The constructed numeral is the smallest possible because its first digit is the smallest allowed non-zero digit, and each later position receives the smallest remaining digit consistent with the fixed final 5. The required number is:
 
 \[
 \boxed{203,465}.
