@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="t d">
+<title id="t">Area model for 23 times 14</title><desc id="d">A rectangle with side lengths 23 and 14 is split into widths 20 and 3 and heights 10 and 4. The four areas are 200, 30, 80 and 12, which add to 322.</desc>
+<rect width="1000" height="500" rx="22" fill="#f8fafc"/>
+<text x="500" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172554">23 × 14 as a rectangle split into easier parts</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<text x="500" y="90" font-size="24" font-weight="700" fill="#334155">23 = 20 + 3</text>
+<text x="180" y="165" font-size="24" font-weight="700" fill="#334155">14</text>
+<rect x="280" y="130" width="430" height="170" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="710" y="130" width="65" height="170" fill="#fce7f3" stroke="#be185d" stroke-width="3"/>
+<rect x="280" y="300" width="430" height="68" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<rect x="710" y="300" width="65" height="68" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="495" y="220" font-size="33" font-weight="700" fill="#1e3a8a">20 × 10 = 200</text>
+<text x="743" y="220" font-size="23" font-weight="700" fill="#9d174d">3 × 10</text><text x="743" y="250" font-size="22" fill="#9d174d">= 30</text>
+<text x="495" y="343" font-size="27" font-weight="700" fill="#166534">20 × 4 = 80</text>
+<text x="743" y="331" font-size="20" font-weight="700" fill="#92400e">3 × 4</text><text x="743" y="357" font-size="20" fill="#92400e">= 12</text>
+<text x="495" y="405" font-size="22" fill="#334155">14 = 10 + 4</text>
+<text x="500" y="452" font-size="27" font-weight="700" fill="#166534">200 + 30 + 80 + 12 = 322</text>
+<text x="500" y="485" font-size="24" font-weight="700" fill="#172554">23 × 14 = 322</text>
+</g></svg>
