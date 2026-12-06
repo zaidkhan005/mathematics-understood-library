@@ -1,96 +1,78 @@
 # Arithmetic
 
-**A complete, independent-study treatment of arithmetic as a mathematical subject.**
+**A clear, complete guide to understanding numbers and how we use them.**
 
-## Purpose
+## What this book teaches
 
-This book develops a deep understanding of numbers, their representations and their operations. It is not intended to be a quick list of calculation tricks. A reader should understand what numbers represent, how positional notation works, why arithmetic algorithms are valid, how to estimate and check results, and how arithmetic supports sound quantitative judgement.
+This book will help you understand numbers, calculate with them and use them sensibly in everyday life. It will not ask you to memorise steps without knowing why they work.
 
-The book will develop both fluency and understanding. It will include proofs and explanations appropriate to the subject, varied practice, error analysis, modelling and carefully chosen connections to other disciplines.
+We will use simple explanations, small examples and short activities. You will be asked to try things, make predictions, find mistakes and check your own answers.
 
-## Scope and boundaries
+## How the book is organised
 
-Arithmetic focuses on the number systems and operations needed to represent, compare and calculate with quantities. It includes whole-number arithmetic, integer arithmetic, fractions, decimals, percentages, ratios, rates, measurement, powers and roots, estimation and practical quantitative reasoning.
+Closely connected topics are taught together. Addition and subtraction share a chapter because they are inverse operations. Multiplication and division will also be taught together.
 
-There is an important boundary with **Number Theory**. Arithmetic will teach practical and conceptual divisibility, factors, multiples, primes, greatest common divisors and least common multiples to the depth needed for arithmetic. Number Theory will develop these ideas into a more systematic study of integer structure, congruences, Diophantine equations and deeper theorems.
+### Part A — Numbers and the four operations
 
-There is also a boundary with **Pre-Algebra**. Arithmetic may use symbols to explain general properties, but the systematic study of variables, expressions, equations and algebraic structures belongs primarily in Pre-Algebra and Algebra.
+1. [Numbers, place value and estimation](chapters/01-numbers-and-place-value.md)
+2. [Addition and subtraction](chapters/02-addition-and-subtraction.md)
+3. Multiplication and division
+4. Factors, multiples and divisibility
+5. Prime numbers, common factors and common multiples
 
-## Working chapter map
+### Part B — Fractions and decimals
 
-The following sequence is a production map and may be revised when the full scope is audited.
+6. Fractions: what they mean
+7. Equivalent fractions and comparing fractions
+8. Adding, subtracting, multiplying and dividing fractions
+9. Decimal numbers and decimal calculations
+10. How fractions and decimals are connected
 
-### Part A — Numbers and representation
-1. [Numbers, quantities and the decimal place-value system](chapters/01-numbers-and-place-value.md)
-2. [Estimation, rounding and numerical reasonableness](chapters/02-estimation-and-rounding.md)
-3. [Addition and the structure of combining quantities](chapters/03-addition-and-regrouping.md)
-4. Subtraction, difference and inverse reasoning
-5. Multiplication, scaling and repeated groups
-6. Division, quotients, remainders and fair sharing
-7. The properties and relationships of arithmetic operations
-8. Mental arithmetic, written methods and checking strategies
+### Part C — Comparing amounts
 
-### Part B — Whole numbers and divisibility
-9. Factors, multiples and divisibility
-10. Prime numbers, greatest common divisors and least common multiples
+11. Percentages and percentage change
+12. Ratios and proportions
+13. Rates and unit rates
+14. Scaling and proportional thinking
 
-### Part C — Fractions and rational quantities
-11. Fractions as numbers, quantities, quotients and operators
-12. Equivalent fractions, comparison and simplification
-13. Addition and subtraction of fractions
-14. Multiplication and division of fractions
-15. Decimal notation and decimal arithmetic
-16. Connections between fractions and decimals
+### Part D — Measurement and number size
 
-### Part D — Relative quantities and proportional reasoning
-17. Percentages and percentage change
-18. Ratios and proportional relationships
-19. Rates, unit rates and compound units
-20. Scaling, similarity and proportional reasoning in context
+15. Units and measurement
+16. Powers, roots and very large or very small numbers
+17. Accuracy, rounding and measurement error
 
-### Part E — Measurement and numerical scale
-21. Measurement, units and conversion
-22. Powers, roots and the structure of numerical scale
-23. Estimation, error, precision and significant figures
+### Part E — Using and extending arithmetic
 
-### Part F — Integration and independent judgement
-24. Multi-step arithmetic problem-solving
-25. Quantitative claims, financial arithmetic and everyday decisions
-26. Cumulative investigations and mathematical creation
+18. Multi-step problems
+19. Money and everyday decisions
+20. Reading numbers, charts and claims critically
+21. Investigations and creating your own problems
 
-This map is not a substitute for the finished book. Each chapter must be written and verified.
+This is a working map. Topics may be moved when doing so gives the reader a clearer learning path.
 
-## Current manuscripts
+## Current chapters
 
-### Chapter 1 — [Numbers, quantities and the decimal place-value system](chapters/01-numbers-and-place-value.md)
+### Chapter 1 — Numbers, place value and estimation
 
-Introduces the distinction between quantities, numbers, numerals and digits; place value in base ten; zero as a number and placeholder; expanded notation; comparison; grouping conventions; and a first encounter with other bases.
+This chapter brings together number notation, place value, zero, reading large numbers, comparing numbers, rounding and estimation. It includes small activities with answers that readers can open when ready.
 
-### Chapter 2 — [Estimation, rounding and numerical reasonableness](chapters/02-estimation-and-rounding.md)
+### Chapter 2 — Addition and subtraction
 
-Develops rounding conventions, halfway cases, carrying, estimates for sums and differences, the effect of rounding intermediate values, rounding intervals and the use of estimation to judge numerical plausibility.
+This chapter teaches the two operations together. It covers combining, taking away, finding a difference, regrouping, missing numbers, mental methods, units and checking one operation with the other.
 
-### Chapter 3 — [Addition and the structure of combining quantities](chapters/03-addition-and-regrouping.md)
+## The way we teach
 
-Develops addition as combining and movement, the commutative and associative properties, the additive identity, place-value algorithms, regrouping, mental strategies, missing addends, compatible units and reasonableness checks.
+Lessons should be short, clear and active. A normal section introduces one idea, shows a small example, then asks the reader to try something. Answers to these in-lesson activities are hidden in expandable sections.
 
-## Standard chapter structure
+The full chapter exercise collection comes after the teaching. Hints, the answer key and full solutions are kept in separate sections.
 
-The normal order is:
-
-1. Teaching and worked examples
-2. End-of-Chapter Problems
-3. Hints
-4. Answer Key
-5. Full Solutions
-
-The problem set is kept separate from the hints and answers. The target for a major chapter is around 60–100 or more meaningful problems when justified by scope. Do not repeat the same task with superficial number changes to inflate a count.
+See [our teaching style](../../TEACHING-STYLE.md) for the standard used across all books.
 
 ## Status
 
-- Scope: working scope established; subject-wide review remains necessary.
-- Chapters 1–3: initial full drafts present.
-- Remaining chapters: not yet written.
-- Initial author self-check records: [Chapter 1](../../verification/arithmetic-chapter-01.md), [Chapter 2](../../verification/arithmetic-chapter-02.md) and [Chapter 3](../../verification/arithmetic-chapter-03.md).
+- The book is in progress.
+- Chapters 1 and 2 are initial drafts.
+- The chapters have author self-checks, not independent specialist review or learner testing.
+- The remaining subjects and chapters are not yet written.
 
-A chapter marked as drafted is not automatically externally reviewed or learner-tested.
+The goal is to make arithmetic understandable, useful and enjoyable to explore—not to make the learner read more words than necessary.
