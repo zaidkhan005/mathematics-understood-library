@@ -58,7 +58,7 @@ This chapter brings together number notation, place value, zero, reading large n
 
 ### Chapter 2 — Addition and subtraction
 
-This chapter teaches the two operations together. It covers combining, taking away, finding a difference, regrouping, missing numbers, mental methods, units and checking one operation with the other.
+This chapter teaches the two operations together. It covers combining, taking away, finding a difference, regrouping, missing numbers, mental methods, unit conversions, estimating sums and differences, and checking one operation with the other.
 
 ## The way we teach
 
@@ -71,7 +71,7 @@ See [our teaching style](../../TEACHING-STYLE.md) for the standard used across a
 ## Status
 
 - The book is in progress.
-- Chapters 1 and 2 are initial drafts.
+- Chapters 1 and 2 are revised working drafts with author self-checks.
 - The chapters have author self-checks, not independent specialist review or learner testing.
 - The remaining subjects and chapters are not yet written.
 
