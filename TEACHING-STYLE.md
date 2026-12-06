@@ -33,6 +33,8 @@ On GitHub, use expandable answer reveals:
 
 Use these often enough to keep the reader active, but do not add a meaningless activity after every paragraph.
 
+A GitHub `<details>` reveal is a useful, lightweight interaction, but it is not an automatic quiz. Do not describe a chapter as fully interactive when it only contains answer reveals. When a book needs instant answer checking, hints that respond to a learner's attempt or adaptive practice, build a small accessible HTML/JavaScript activity and link to it from the lesson. Keep the explanation and a no-script fallback in the book itself.
+
 ## 3. Keep chapters focused
 
 - Merge closely related topics when teaching them together makes the idea clearer.
@@ -63,6 +65,8 @@ Do not say only “carry the 1” or “borrow from the next column”. Explain 
 
 - Questions should test different kinds of understanding, not repeat the same calculation with changed numbers.
 - Include explanation, error-spotting, method choice, practical problems and new situations.
+- Organise a large set into clear levels such as core practice, fluency, reasoning and challenge.
+- Do not keep a question merely to reach a target count; every question should teach, test or deepen something.
 - Keep the problem set separate from hints, answers and full solutions.
 - The learner should be able to attempt all questions before opening any help.
 - Full solutions should show the important step, but should not become another long chapter.
