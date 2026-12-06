@@ -543,6 +543,20 @@ round to nearby hundreds:
 
 Your exact answer should be near 6,700. If you get 670 or 67,000, stop and check.
 
+You can estimate a difference in the same way. For:
+
+\[
+6,203-2,088,
+\]
+
+round to nearby hundreds:
+
+\[
+6,200-2,100=4,100.
+\]
+
+The exact difference is 4,115, which is close to the estimate.
+
 After subtracting, check by adding the answer to the number you subtracted.
 
 Example:
