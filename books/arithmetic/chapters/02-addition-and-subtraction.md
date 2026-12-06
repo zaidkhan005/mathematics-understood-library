@@ -392,8 +392,6 @@ The value is still 532. Now subtract one place at a time:
 - Tens: 12 − 7 = 5.
 - Hundreds: 4 − 1 = 3.
 
-So the answer is 354.
-
 Therefore:
 
 \[
