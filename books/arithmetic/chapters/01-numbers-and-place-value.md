@@ -85,6 +85,10 @@ So:
 
 This is called **expanded form**. It simply shows what each digit adds to the number.
 
+![Place-value chart showing the value of each digit in 4,582](../figures/ch01-place-value.svg)
+
+*Figure 1. Each position is worth ten times the position immediately to its right.*
+
 ### Try it now
 
 Write 3,407 as thousands, hundreds, tens and ones.
@@ -149,6 +153,10 @@ Example:
 \]
 
 The first three digits match. At the hundreds place, the first number has 0 and the second has 9. So 56,900 is greater.
+
+![Place-value comparison of 56,090 and 56,900, highlighting the first different digit](../figures/ch01-compare-place-value.svg)
+
+*Figure 2. Compare from the left and stop at the first place where the digits differ.*
 
 ### Your turn
 
@@ -245,6 +253,10 @@ So:
 \]
 
 to the nearest hundred.
+
+![Number line showing 1,250 halfway between 1,200 and 1,300](../figures/ch01-rounding-numberline.svg)
+
+*Figure 3. The two distances are equal. Under round half up, the midpoint goes to 1,300.*
 
 This does not change the number 1,250. It tells us which nearby value to use as an approximation. Other rounding conventions are used in some areas of computing and technical work. We will compare them when we study accuracy and rounding in more detail.
 
@@ -472,6 +484,12 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 
 **60.** A person says that 7,980 is exactly 8,000. Are they correct? Explain.
 
+**61.** Draw a place-value chart for 5,042. Show each digit and the value it contributes to the number.
+
+**62.** Draw a number line from 1,200 to 1,300. Mark 1,250 and explain why it is exactly halfway between the two endpoints.
+
+**63.** Use a number line or interval sketch to show every whole number that rounds to 250 to the nearest ten under round half up. Explain why one endpoint is included and the other is not.
+
 ---
 
 # Hints
@@ -536,6 +554,9 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 58. The rounding place tells the reader how much detail has been kept.
 59. Think of a quick budget or time estimate.
 60. Compare the exact value with the rounded value.
+61. Put the digits 5, 0, 4 and 2 in the thousands, hundreds, tens and ones columns. Then write the value contributed by each digit.
+62. Place 1,200 at the left, 1,300 at the right and 1,250 exactly in the middle. Label both distances as 50.
+63. Mark 245 and 255 as the halfway boundaries. Under round half up, 245 rounds to 250 but 255 rounds to 260.
 
 ---
 
@@ -601,6 +622,9 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 58. The rounding place tells us how precise the estimate is. “Nearest thousand” means the answer has been rounded in steps of 1,000; “nearest ten” keeps more detail.
 59. Estimating the cost of a shopping basket before reaching the checkout.
 60. No. 7,980 is close to 8,000, but it is not exactly equal to 8,000.
+61. The chart shows 5,000 + 0 + 40 + 2 = 5,042. The zero marks an empty hundreds place.
+62. 1,250 is 50 greater than 1,200 and 50 less than 1,300. It is the midpoint.
+63. The whole numbers are 245 through 254. The lower endpoint is included because 245 rounds up to 250. The upper endpoint is excluded because 255 rounds up to 260.
 
 ---
 
@@ -725,6 +749,12 @@ Questions are grouped by topic. Within each topic, complete Level 1 before Level
 **59.** Example: estimating a shopping total helps you check whether you have enough money before paying.
 
 **60.** No. 7,980 is 20 less than 8,000. It may be rounded to 8,000 at a suitable place, but it is not exactly 8,000.
+
+**61.** The place-value chart has 5 in the thousands column, 0 in the hundreds column, 4 in the tens column and 2 in the ones column. Their values are 5,000, 0, 40 and 2. Adding them gives 5,042.
+
+**62.** A number line from 1,200 to 1,300 has a midpoint at 1,250. The distance from 1,200 to 1,250 is 50, and the distance from 1,250 to 1,300 is also 50. Therefore 1,250 is exactly halfway.
+
+**63.** The numbers that round to 250 are 245, 246, ..., 254. The number 245 is included because round half up sends it to 250. The number 255 is not included because it is halfway between 250 and 260 and rounds up to 260. Thus the interval of whole numbers is 245 through 254.
 
 
 ---
