@@ -6,7 +6,7 @@ This catalog is a navigational index, not a claim that every listed book is comp
 
 | Subject | Planned focus | Status |
 |---|---|---|
-| [Arithmetic](../books/arithmetic/README.md) | Number representation, calculation, divisibility, fractions, decimals, ratios, rates, measurement and quantitative reasoning | In progress; three combined introductory chapters drafted |
+| [Arithmetic](../books/arithmetic/README.md) | Number representation, calculation, divisibility, fractions, decimals, ratios, rates, measurement and quantitative reasoning | In progress; three introductory chapters drafted with embedded visual figures and diagram-based practice |
 | Number Theory | Integers, divisibility, primes, congruences, Diophantine problems and deeper structures of whole numbers | Planned |
 | Pre-Algebra | Variables, expressions, equality, patterns and the transition from arithmetic to symbolic reasoning | Planned |
 | Algebra | Expressions, equations, inequalities, functions, polynomials, structures and proof | Planned |
