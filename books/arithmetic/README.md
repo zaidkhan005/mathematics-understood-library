@@ -54,7 +54,7 @@ This is a working map. Topics may be moved when doing so gives the reader a clea
 
 ### Chapter 1 — Numbers, place value and estimation
 
-This chapter brings together number notation, place value, zero, reading large numbers, comparing numbers, rounding and estimation. Three labelled figures show place value, comparing numbers by their first differing place and rounding on a number line. Its revised problem set has 43 questions, including diagram-drawing tasks.
+This chapter brings together number notation, place value, zero, reading large numbers, comparing numbers, rounding and estimation. Three labelled figures show place value, comparing numbers by their first differing place and rounding on a number line. Its revised problem set has 38 questions, including diagram-drawing tasks.
 
 ### Chapter 2 — Addition and subtraction
 
