@@ -464,6 +464,26 @@ Try every question before looking at the hints or answers.
 
 **50.** Create your own rounding question. State the number, the place to round to and the answer.
 
+**51.** Round 2,345 to the nearest ten.
+
+**52.** Round 3,450 to the nearest hundred.
+
+**53.** Round 2,499 to the nearest thousand.
+
+**54.** Round 2,500 to the nearest thousand.
+
+**55.** Round 50,050 to the nearest thousand.
+
+**56.** Round 50,500 to the nearest thousand.
+
+**57.** Estimate 5,040 + 2,970 by rounding both numbers to the nearest thousand.
+
+**58.** Find the exact answer to Question 57.
+
+**59.** A person says that 7,980 is exactly 8,000. Are they correct? Explain.
+
+**60.** Give two different whole numbers that both round to 1,200 to the nearest hundred.
+
 ---
 
 # Hints
@@ -518,6 +538,16 @@ Try every question before looking at the hints or answers.
 48. Think of a quick budget or time estimate.
 49. Think of paying a bill or recording an exact count.
 50. Choose any number and a rounding place.
+51. Look at the ones digit.
+52. Look at the tens digit.
+53. Look at the hundreds digit.
+54. This is exactly halfway between 2,000 and 3,000.
+55. The hundreds digit decides.
+56. This is exactly halfway between two thousands.
+57. Round to 5,000 and 3,000.
+58. Use the original numbers.
+59. Compare the exact value with the rounded value.
+60. The interval begins at the halfway point below 1,200; the upper halfway point is not included.
 
 ---
 
@@ -573,6 +603,16 @@ Try every question before looking at the hints or answers.
 48. Estimating the cost of a shopping basket before reaching the checkout.
 49. Paying the exact bill or recording an exact inventory count.
 50. Answers vary; check that the answer follows the stated rounding rule.
+51. 2,350.
+52. 3,500.
+53. 2,000.
+54. 3,000.
+55. 50,000.
+56. 51,000.
+57. About 8,000.
+58. 8,010.
+59. No. 7,980 is close to 8,000, but it is not exactly equal to 8,000.
+60. For example, 1,150 and 1,249.
 
 ---
 
@@ -586,7 +626,7 @@ Try every question before looking at the hints or answers.
 
 **4.** \(30,000+400+7=30,407\).
 
-**5.** The zero is a place holder. It shows there are no tens, so the 5 stays in the hundreds place.
+**5.** The zero is a placeholder. It shows there are no tens, so the 5 stays in the hundreds place.
 
 **6.** Yes. Both mean forty-two as ordinary numbers. A code may keep the zeros, but a calculation does not need them.
 
@@ -677,6 +717,26 @@ Try every question before looking at the hints or answers.
 **49.** Example: a shop must calculate the exact amount due on a bill, not merely an estimate.
 
 **50.** Answers vary. Example: round 684 to the nearest hundred. The tens digit is 8, so the answer is 700.
+
+**51.** The ones digit is 5, so round up: 2,345 becomes 2,350.
+
+**52.** The tens digit is 5, so 3,450 rounds up to 3,500.
+
+**53.** The hundreds digit is 4, so keep the thousands digit: 2,499 becomes 2,000.
+
+**54.** 2,500 is halfway between 2,000 and 3,000. This book rounds halfway cases up, so the answer is 3,000.
+
+**55.** The hundreds digit is 0, so 50,050 rounds to 50,000.
+
+**56.** The hundreds digit is 5, so 50,500 rounds up to 51,000.
+
+**57.** 5,040 rounds to 5,000 and 2,970 rounds to 3,000. The estimate is 8,000.
+
+**58.** The exact sum is 5,040 + 2,970 = 8,010.
+
+**59.** No. 7,980 is 20 less than 8,000. It may be rounded to 8,000 at a suitable place, but it is not exactly 8,000.
+
+**60.** To round to 1,200 to the nearest hundred, a whole number can range from 1,150 through 1,249. Examples include 1,150 and 1,249.
 
 ---
 
