@@ -395,7 +395,7 @@ The groups after the first must have three digit places. Empty places are writte
 
 Use one grouping convention consistently in a piece of writing. Do not mix international and Indian commas in a way that makes a number hard to interpret.
 
-For technical work, a space may be used as a thousands separator in some standards and publications. Whatever convention is selected, define it and apply it consistently.
+In the SI style, groups of three digits may be separated by spaces, not by commas or dots inserted between the groups (BIPM, 2026, §5.4.4). This is a formatting convention; specialised contexts such as financial statements, engineering drawings and computer-readable strings may use other conventions. Whatever convention is selected, define it and apply it consistently.
 
 ---
 
