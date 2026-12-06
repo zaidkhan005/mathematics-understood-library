@@ -6,16 +6,18 @@
 ## Checks performed
 
 - Checked addition as combining and subtraction as taking away, comparing and finding a missing amount.
-- Checked the part-whole and number-line models used to introduce the operations. Added labelled SVG versions of both models and checked their mathematical labels, alternative text, captions and Markdown references.
+- Checked that addition and subtraction are introduced through coins, pencils, part-whole relationships and number-line movement before written column methods.
+- Added seven labelled SVG figures tied to real situations: one-rupee coins, pencil boxes, number-line movement, a negative wallet balance, notebook stock, and base-ten exchanges for 532 − 178 and 502 − 278. Checked their viewBoxes, captions, alternative text, object counts and text placement coordinates.
 - Checked the inverse relationship between addition and subtraction.
 - Recomputed the place-value addition examples and the regrouping explanation. Added a labelled regrouping figure for 438 + 276 and checked that the exchanged values and final sum are correct.
-- Rechecked subtraction exchanges, including the exchange across zero in 502 − 278 and 703 − 458. Added a four-step place-value figure for 502 − 278 and checked that it preserves the total before subtraction.
-- Checked the explanation that 20 − 7 = 13 while 7 − 20 = −13.
+- Rechecked subtraction exchanges, including 532 − 178, 502 − 278 and 703 − 458. Added four-step base-ten block figures for 532 − 178 and 502 − 278; the exchange sequence and final results were checked.
+- Checked the explanation that 20 − 7 = 13 while 7 − 20 = −13. Added the ₹7 − ₹20 example to explain −₹13 as an amount owed and linked an interactive balance question.
 - Recomputed the mental methods, unit conversions, addition estimate and subtraction estimate.
 - Checked the open-ended addition and subtraction investigations and the revised error-spotting questions.
-- Grouped the 63 exercise questions by topic, with Basic, Intermediate and Challenge levels inside each topic. The three additional questions ask learners to draw a number line, make a part-whole diagram and show a subtraction exchange.
+- Grouped the 63 exercise questions by topic, with Core practice, Independent practice and Challenges inside each topic. The three additional questions ask learners to draw a number line, make a part-whole diagram and show a subtraction exchange.
 - Checked that all 63 questions, 63 hints, 63 answer-key entries and 63 full solutions are present and remain matched.
-- Checked the expandable lesson activities for matching prompts and answers.
+- Added self-directed investigations to make ₹100 in different ways and travel from 100 to 37 using different subtraction routes.
+- Added a standalone Chapter 2 HTML activity with error spotting, a negative-balance question, a three-way make-100 experiment and a two-route subtraction experiment. Checked form IDs, feedback targets, script pairing and no-script fallbacks.
 
 ## Limitations
 
