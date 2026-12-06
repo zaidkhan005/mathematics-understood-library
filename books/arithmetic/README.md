@@ -23,7 +23,7 @@ The following sequence is a production map and may be revised when the full scop
 ### Part A — Numbers and representation
 1. [Numbers, quantities and the decimal place-value system](chapters/01-numbers-and-place-value.md)
 2. [Estimation, rounding and numerical reasonableness](chapters/02-estimation-and-rounding.md)
-3. Addition and the structure of combining quantities
+3. [Addition and the structure of combining quantities](chapters/03-addition-and-regrouping.md)
 4. Subtraction, difference and inverse reasoning
 5. Multiplication, scaling and repeated groups
 6. Division, quotients, remainders and fair sharing
@@ -70,6 +70,10 @@ Introduces the distinction between quantities, numbers, numerals and digits; pla
 
 Develops rounding conventions, halfway cases, carrying, estimates for sums and differences, the effect of rounding intermediate values, rounding intervals and the use of estimation to judge numerical plausibility.
 
+### Chapter 3 — [Addition and the structure of combining quantities](chapters/03-addition-and-regrouping.md)
+
+Develops addition as combining and movement, the commutative and associative properties, the additive identity, place-value algorithms, regrouping, mental strategies, missing addends, compatible units and reasonableness checks.
+
 ## Standard chapter structure
 
 The normal order is:
@@ -85,8 +89,8 @@ The problem set is kept separate from the hints and answers. The target for a ma
 ## Status
 
 - Scope: working scope established; subject-wide review remains necessary.
-- Chapters 1–2: initial full drafts present.
+- Chapters 1–3: initial full drafts present.
 - Remaining chapters: not yet written.
-- Initial author self-check records: [Chapter 1](../../verification/arithmetic-chapter-01.md) and [Chapter 2](../../verification/arithmetic-chapter-02.md).
+- Initial author self-check records: [Chapter 1](../../verification/arithmetic-chapter-01.md), [Chapter 2](../../verification/arithmetic-chapter-02.md) and [Chapter 3](../../verification/arithmetic-chapter-03.md).
 
 A chapter marked as drafted is not automatically externally reviewed or learner-tested.
