@@ -52,7 +52,7 @@ This distinction is useful because a representation can change while the mathema
 
 ### 1.2 A numeral is a representation of a number
 
-A **numeral** is a written or spoken symbol system used to express a number.
+A **numeral** is a symbol or group of symbols used to represent a number.
 
 The symbols **8**, **VIII** and **1000₂** are different numerals. The first two both represent eight in their respective systems; the third also represents eight because \(1\times 2^3=8\). The base subscript tells us how to interpret the numeral.
 
