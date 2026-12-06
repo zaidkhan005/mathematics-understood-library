@@ -21,8 +21,8 @@ There is also a boundary with **Pre-Algebra**. Arithmetic may use symbols to exp
 The following sequence is a production map and may be revised when the full scope is audited.
 
 ### Part A — Numbers and representation
-1. Numbers, quantities and the decimal place-value system
-2. Estimation, rounding and numerical reasonableness
+1. [Numbers, quantities and the decimal place-value system](chapters/01-numbers-and-place-value.md)
+2. [Estimation, rounding and numerical reasonableness](chapters/02-estimation-and-rounding.md)
 3. Addition and the structure of combining quantities
 4. Subtraction, difference and inverse reasoning
 5. Multiplication, scaling and repeated groups
@@ -60,11 +60,15 @@ The following sequence is a production map and may be revised when the full scop
 
 This map is not a substitute for the finished book. Each chapter must be written and verified.
 
-## Chapter 1: current manuscript
+## Current manuscripts
 
-[Chapter 1 — Numbers, quantities and the decimal place-value system](chapters/01-numbers-and-place-value.md)
+### Chapter 1 — [Numbers, quantities and the decimal place-value system](chapters/01-numbers-and-place-value.md)
 
-The chapter introduces the distinction between quantities, numbers, numerals and digits; place value in base ten; zero as a number and placeholder; expanded notation; comparison; grouping conventions; and a first encounter with other bases.
+Introduces the distinction between quantities, numbers, numerals and digits; place value in base ten; zero as a number and placeholder; expanded notation; comparison; grouping conventions; and a first encounter with other bases.
+
+### Chapter 2 — [Estimation, rounding and numerical reasonableness](chapters/02-estimation-and-rounding.md)
+
+Develops rounding conventions, halfway cases, carrying, estimates for sums and differences, the effect of rounding intermediate values, rounding intervals and the use of estimation to judge numerical plausibility.
 
 ## Standard chapter structure
 
@@ -81,8 +85,8 @@ The problem set is kept separate from the hints and answers. The target for a ma
 ## Status
 
 - Scope: working scope established; subject-wide review remains necessary.
-- Chapter 1: initial full draft present.
+- Chapters 1–2: initial full drafts present.
 - Remaining chapters: not yet written.
-- Mathematical and editorial verification: see the [chapter 1 verification note](../../verification/arithmetic-chapter-01.md).
+- Initial author self-check records: [Chapter 1](../../verification/arithmetic-chapter-01.md) and [Chapter 2](../../verification/arithmetic-chapter-02.md).
 
 A chapter marked as drafted is not automatically externally reviewed or learner-tested.
