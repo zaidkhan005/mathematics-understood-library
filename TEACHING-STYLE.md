@@ -74,6 +74,8 @@ Do not say only “carry the 1” or “borrow from the next column”. Explain 
 - Keep each question's hint, answer and worked solution matched when questions are reordered.
 - Put the topic heading before the difficulty levels so learners can practise one topic at a time.
 - Use difficulty levels within each topic; do not mix unrelated topics into a single difficulty block.
+- There is no fixed target number of questions. Include enough practice for understanding, fluency and transfer, but never pad a chapter to reach a count.
+- Include questions that ask learners to draw, label, interpret, compare or correct diagrams when those representations are part of the idea.
 - Do not keep a question merely to reach a target count; every question should teach, test or deepen something.
 - Keep the problem set separate from hints, answers and full solutions.
 - The learner should be able to attempt all questions before opening any help.
@@ -83,9 +85,19 @@ Do not say only “carry the 1” or “borrow from the next column”. Explain 
 
 The learner should be invited to predict, test, disagree, check and explain. Never ask them to accept a rule just because the book says so. Show why it works and when it can be used.
 
-## 8. Use visuals when they help
+## 8. Teach visually
 
-Use number lines, place-value charts, diagrams, tables and simple drawings when they make an idea easier to see. A visual must add understanding, not decoration.
+Mathematics is not only a subject to read. Learners need to see relationships, build representations and move between pictures, diagrams, words and symbols.
+
+- Visual teaching is a core part of every chapter, not an optional decoration.
+- For each important idea that has a useful visual representation, include a clear figure near the explanation. There is no fixed number of figures; use as many as the mathematics genuinely needs.
+- Choose the representation that explains the idea: number lines, place-value charts, part-whole diagrams, arrays, area models, fraction bars, geometric constructions, coordinate diagrams, tables, charts and graphs.
+- Refer to the figure in the lesson and explain what the learner should notice. Do not place unexplained pictures in the chapter or collect all figures at the end.
+- Ask learners to draw, label, complete, interpret or critique diagrams themselves when doing so strengthens understanding.
+- Prefer editable SVG for precise mathematical figures and labels. Use Mermaid for suitable relationships or processes. Keep figure source files in the relevant book's `figures/` directory.
+- Every figure needs useful alternative text and a caption. Labels, units, axes, scales and plotted values must be mathematically accurate and legible on a phone screen.
+- Use photographs or decorative illustrations only when they contribute meaning. A picture must not replace a precise mathematical diagram when precision matters.
+- Where a diagram is difficult to read in plain text, include a textual or numerical explanation as well so the idea is not locked inside the image.
 
 ## 9. Be honest
 
