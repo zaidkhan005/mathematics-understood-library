@@ -9,14 +9,16 @@
 - Rechecked place-value, expanded-form, Indian and international grouping examples.
 - Checked the comparison rule, including the instruction to ignore leading zeros before counting digits.
 - Recomputed the rounding examples using the round-half-up convention for positive whole numbers, and checked that the chapter explains why a tie-breaking convention is needed.
-- Reworked the Challenge-level rounding items to test midpoint reasoning, the round-half-up convention and error analysis rather than relying only on routine rounding calculations.
+- Reworked the Challenges-level rounding items to test midpoint reasoning, the round-half-up convention and error analysis rather than relying only on routine rounding calculations. Replaced one repeated nearest-ten calculation with a distance-comparison question.
 - Checked the new rounding intervals, including 245–254 for 250 to the nearest ten and 31,500–32,499 for 32,000 to the nearest thousand.
 - Checked the individual-number estimation examples and removed estimates of sums and differences from this chapter so those are taught after the operations in Chapter 2.
 - Added three labelled SVG figures: a place-value chart for 4,582, a visual comparison of 56,090 and 56,900, and a number line for the 1,250 midpoint case. Checked their mathematical labels, alternative text, captions and Markdown references.
 - Added three diagram-based questions asking learners to construct a place-value chart, mark a midpoint on a number line and represent a rounding interval.
-- Grouped the 63 exercise questions by topic, with Basic, Intermediate and Challenge levels inside each topic. The three additional questions practise drawing and interpreting diagrams.
+- Grounded the place-value chart and number comparison in a library book-count context, and the midpoint number line in a shop-bill example.
+- Grouped the 63 exercise questions by topic, with Core practice, Independent practice and Challenges inside each topic. The question count is not a target; each item should add practice, reasoning or a new representation.
 - Checked that all 63 questions, 63 hints, 63 answer-key entries and 63 full solutions are present and remain matched.
-- Checked the expandable lesson activities for matching prompts and answers.
+- Added a standalone Chapter 1 HTML activity with a prediction question about place value and an interactive rounding choice, each with immediate feedback and a no-script explanation.
+- Checked the activity file for unique target IDs, matching labels and controls, one script block, no-script fallbacks and responsive CSS. The activity has not yet been browser-tested or learner-tested.
 
 ## Limitations
 
